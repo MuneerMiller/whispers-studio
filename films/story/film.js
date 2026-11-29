@@ -67,7 +67,8 @@
   const headTop = (y, s) => y - 470 * s; // roughly the top of a standing person's head
 
   // ---------- backgrounds ----------
-  function streetBg(ctx, warm = 0) {
+  function streetBg(ctx) { return Scenes.bg.street(ctx); }
+  function _oldStreetBg(ctx, warm = 0) {
     const g = ctx.createLinearGradient(0, 0, 0, H);
     g.addColorStop(0, '#F3C9A4'); g.addColorStop(0.55, '#F8E6CF'); g.addColorStop(1, '#E9D8BF');
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
@@ -81,7 +82,8 @@
 
   // ---------- shots ----------
   // where the episode happens (episode.place): the opening and the ending follow it
-  function beachBg(ctx, sunset = false) {
+  function beachBg(ctx, sunset = false) { return Scenes.bg.beach(ctx, sunset); }
+  function _oldBeachBg(ctx, sunset = false) {
     const g = ctx.createLinearGradient(0, 0, 0, H);
     if (sunset) { g.addColorStop(0, '#3E2C5C'); g.addColorStop(0.45, '#E0745A'); g.addColorStop(0.62, '#F6B76A'); }
     else { g.addColorStop(0, '#8FC6E8'); g.addColorStop(0.55, '#D8EEF6'); g.addColorStop(0.62, '#E8F4F6'); }
@@ -94,12 +96,14 @@
     G.line(ctx, [[160, 1520], [200, 1180]], { color: '#5A4636', lw: 8, seed: 510 });
     G.poly(ctx, [[40, 1210], [200, 1110], [360, 1210]], { fill: '#D9483B', lw: 5, seed: 511 });
   }
-  const busBg = (ctx) => {
+  const busBg = (ctx) => Scenes.bg.bus(ctx);
+  const _old_busBg = (ctx) => {
     streetBg(ctx);
     G.rrect(ctx, -80, 820, 1240, 760, 40, { fill: '#E7B23B', lw: 6, seed: 40, hatch: { color: 'rgba(0,0,0,0.12)', gap: 9 } });
     for (let x = 0; x < 1100; x += 260) G.rrect(ctx, x, 880, 220, 200, 12, { fill: '#BFD6E6', lw: 5, seed: 41 + x });
   };
-  const carBg = (ctx) => {
+  const carBg = (ctx) => Scenes.bg.car(ctx);
+  const _old_carBg = (ctx) => {
     streetBg(ctx);
     G.rrect(ctx, 520, 1180, 620, 260, 60, { fill: '#C2453E', lw: 6, seed: 50, hatch: { color: 'rgba(0,0,0,0.15)', gap: 8 } });
     G.rrect(ctx, 600, 1090, 400, 140, 40, { fill: '#C2453E', lw: 6, seed: 51 });
@@ -108,34 +112,39 @@
     // the dent
     G.line(ctx, [[560, 1260], [600, 1300], [580, 1340], [620, 1370]], { color: '#5E1E1A', lw: 6, seed: 54 });
   };
-  const parkBg = (ctx) => {
+  const parkBg = (ctx) => Scenes.bg.park(ctx);
+  const _old_parkBg = (ctx) => {
     const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#BFD9E6'); g.addColorStop(1, '#EAF1E2');
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
     for (const [x, r] of [[120, 260], [930, 300]]) { G.rrect(ctx, x - 30, 1000, 60, 520, 10, { fill: '#7A5A40', lw: 5, seed: x }); G.ellipse(ctx, x, 900, r, r * 0.9, { fill: '#5E9A62', lw: 6, seed: x + 1, hatch: { color: 'rgba(0,0,0,0.15)', gap: 9 } }); }
     G.poly(ctx, [[-50, GROUND], [W + 50, GROUND], [W + 50, H + 50], [-50, H + 50]], { fill: '#86B06E', lw: 5, seed: 60, hatch: { color: 'rgba(0,0,0,0.12)', gap: 9 } });
   };
 
-  const officeBg = (ctx) => {
+  const officeBg = (ctx) => Scenes.bg.office(ctx);
+  const _old_officeBg = (ctx) => {
     ctx.fillStyle = '#DCE3E6'; ctx.fillRect(0, 0, W, H);
     for (let x = 60; x < W; x += 330) G.rrect(ctx, x, 380, 260, 420, 6, { fill: '#BFD6E6', lw: 5, seed: x });
     G.rrect(ctx, -40, 1250, W + 80, 120, 6, { fill: '#8A6E52', lw: 6, seed: 401 });
     G.rrect(ctx, 640, 1080, 260, 180, 10, { fill: '#2F3445', lw: 5, seed: 402 });
     G.poly(ctx, [[-50, GROUND], [W + 50, GROUND], [W + 50, H + 50], [-50, H + 50]], { fill: '#9AA3A8', lw: 5, seed: 403 });
   };
-  const cafeBg = (ctx) => {
+  const cafeBg = (ctx) => Scenes.bg.cafe(ctx);
+  const _old_cafeBg = (ctx) => {
     ctx.fillStyle = '#E9D2B4'; ctx.fillRect(0, 0, W, H);
     G.rrect(ctx, -40, 1200, W + 80, 360, 6, { fill: '#6B4A35', lw: 6, seed: 411, hatch: { color: 'rgba(0,0,0,0.18)', gap: 9 } });
     for (let x = 80; x < W; x += 250) { G.line(ctx, [[x, -20], [x, 300]], { color: '#2A2320', lw: 4, seed: x }); G.ellipse(ctx, x, 330, 50, 34, { fill: '#F2C14E', lw: 4, seed: x + 1 }); }
     G.rrect(ctx, 120, 520, 820, 300, 10, { fill: '#2F3A33', lw: 6, seed: 412 });
   };
-  const classBg = (ctx) => {
+  const classBg = (ctx) => Scenes.bg.classroom(ctx);
+  const _old_classBg = (ctx) => {
     ctx.fillStyle = '#E8E1CF'; ctx.fillRect(0, 0, W, H);
     G.rrect(ctx, 80, 420, 920, 520, 10, { fill: '#2F4A3A', lw: 8, seed: 421 });
     G.line(ctx, [[160, 560], [520, 560]], { color: 'rgba(255,255,255,0.6)', lw: 5, seed: 422 });
     G.line(ctx, [[160, 640], [700, 640]], { color: 'rgba(255,255,255,0.6)', lw: 5, seed: 423 });
     G.poly(ctx, [[-50, GROUND], [W + 50, GROUND], [W + 50, H + 50], [-50, H + 50]], { fill: '#B59B78', lw: 5, seed: 424, hatch: { color: 'rgba(0,0,0,0.12)', gap: 10 } });
   };
-  function kitchenBg(ctx) {
+  function kitchenBg(ctx) { return Scenes.bg.kitchen(ctx); }
+  function _oldKitchenBg(ctx) {
     ctx.fillStyle = '#3B3350'; ctx.fillRect(0, 0, W, H);
     G.rrect(ctx, 600, 520, 340, 420, 6, { fill: '#141833', lw: 6, seed: 80 });
     G.line(ctx, [[770, 520], [770, 940]], { color: '#4A3527', lw: 12, seed: 81 });
@@ -155,7 +164,8 @@
   CAST.neighbour_old = { skin: SK[1], hair: '#E4E0DA', hairStyle: 'bun', outfit: 'dress', shirt: '#D9A13B', bottoms: 'skirt', shorts: '#5A4A30', glasses: 'round' };
 
   // ---------- more places for stories ----------
-  function bedroomBg(ctx) {
+  function bedroomBg(ctx) { return Scenes.bg.bedroom(ctx); }
+  function _oldBedroomBg(ctx) {
     ctx.fillStyle = '#34304A'; ctx.fillRect(0, 0, W, H);
     G.rrect(ctx, 120, 420, 340, 420, 6, { fill: '#141833', lw: 6, seed: 700 });
     G.line(ctx, [[290, 420], [290, 840]], { color: '#4A3527', lw: 10, seed: 701 });
@@ -163,7 +173,8 @@
     G.rrect(ctx, 540, 1000, 180, 80, 20, { fill: '#D9D6CE', lw: 5, seed: 703 });
     G.poly(ctx, [[-50, GROUND], [W + 50, GROUND], [W + 50, H + 50], [-50, H + 50]], { fill: '#4A3A34', lw: 5, seed: 704 });
   }
-  function doorBg(ctx) {
+  function doorBg(ctx) { return Scenes.bg.door(ctx); }
+  function _oldDoorBg(ctx) {
     ctx.fillStyle = '#5A5470'; ctx.fillRect(0, 0, W, H);
     for (let y = 100; y < H; y += 70) G.line(ctx, [[-100, y], [W + 100, y + 4]], { color: 'rgba(0,0,0,0.2)', lw: 3, seed: y });
     G.rrect(ctx, W / 2 - 250, 400, 500, 1120, 6, { fill: '#4A3527', lw: 6, seed: 710 });

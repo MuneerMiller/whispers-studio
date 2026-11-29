@@ -46,6 +46,7 @@ if (post.composition === 'BingoCard') {
 const FILMS = { SecretsFilm: 'secrets', StoryFilm: 'story' };
 if (FILMS[post.composition]) {
   const name = FILMS[post.composition], dir = path.resolve('films', name);
+  fs.copyFileSync(path.resolve('films', 'shared', 'scenes.js'), path.join(dir, 'scenes.js')); // the detailed places
   fs.writeFileSync(path.join(dir, 'episode.js'), `(function(){const E=${JSON.stringify(post.props)};if(typeof module!=='undefined')module.exports=E;else globalThis.EPISODE=E;})();\n`);
   try {
     execFileSync('node', ['song.js'], { cwd: dir, stdio: 'inherit', env: { ...process.env, LUFS: '-14' } });
