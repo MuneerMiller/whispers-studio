@@ -15,4 +15,5 @@ phone/app/local.properties
 *.apk
 films/*/out/
 films/*/episode.js
-films/*/look.js
+films/secrets/look.js
+films/story/look.js
