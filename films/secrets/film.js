@@ -49,26 +49,15 @@
   }
   function note(ctx, x, y, t, n, { s = 1, seed = 1, folded = false, size = 46, w = 420 } = {}) {
     const bob = Math.sin(t * 1.6 + seed) * 10;
-    const open = folded ? 0 : ease.outBack(clamp((t - n.at) / 0.35), 1.8);
-    ctx.save(); ctx.translate(x, y + bob); ctx.scale(s, s); ctx.rotate(Math.sin(t * 0.9 + seed) * 0.04);
-    if (open <= 0.02) {
-      // folded: a small square of paper with a crease
-      G.rrect(ctx, -38, -30, 76, 60, 4, { fill: '#F6F0E2', lw: 4, seed });
-      G.line(ctx, [[-38, 0], [38, 0]], { color: 'rgba(0,0,0,0.25)', lw: 3, seed: seed + 1 });
-    } else {
-      const fam = 'Gochi Hand';
-      const lines = wrapLines(ctx, n.text, size, w - 60, fam);
-      const h = lines.length * size * 1.15 + 50;
-      ctx.scale(open, open);
-      G.tornPaper(ctx, -w / 2, -h / 2, w, h, { fill: '#F6F0E2', seed, tear: 3 });
-      lines.forEach((ln, i) => G.text(ctx, ln, 0, -h / 2 + 30 + size * 0.9 + i * size * 1.15, { size, fam, weight: 400, color: '#2A2320', align: 'center', boil: 0.5 }));
-    }
-    ctx.restore();
+    const open = folded ? 0 : clamp((t - n.at) / 0.4);
+    if (open <= 0.02) { Look.folded(ctx, x, y + bob, { s, seed }); return; }
+    Look.whisper(ctx, n.text, x, y + bob, { w: w * 1.12 * s, size: size * 0.92 * s, label: n.label || 'whisper', pop: open, seed });
   }
   const headTop = (y, s) => y - 470 * s; // roughly the top of a standing person's head
 
   // ---------- backgrounds ----------
-  function streetBg(ctx, warm = 0) {
+  function streetBg(ctx) { return Look.bg.street(ctx); }
+  function _oldStreetBg(ctx, warm = 0) {
     const g = ctx.createLinearGradient(0, 0, 0, H);
     g.addColorStop(0, '#F3C9A4'); g.addColorStop(0.55, '#F8E6CF'); g.addColorStop(1, '#E9D8BF');
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
@@ -83,7 +72,8 @@
   // ---------- shots ----------
   // where the episode happens (episode.place): the opening and the ending follow it
   const PLACE = ['city', 'holiday', 'work'].includes(S.E.place) ? S.E.place : 'city';
-  function beachBg(ctx, sunset = false) {
+  function beachBg(ctx, sunset = false) { return Look.bg.beach(ctx, sunset); }
+  function _oldBeachBg(ctx, sunset = false) {
     const g = ctx.createLinearGradient(0, 0, 0, H);
     if (sunset) { g.addColorStop(0, '#3E2C5C'); g.addColorStop(0.45, '#E0745A'); g.addColorStop(0.62, '#F6B76A'); }
     else { g.addColorStop(0, '#8FC6E8'); g.addColorStop(0.55, '#D8EEF6'); g.addColorStop(0.62, '#E8F4F6'); }
@@ -118,12 +108,14 @@
       note(ctx, x, headTop(y, s) - 150, t, n, { seed: 30, size: 52, w: 520 });
     });
   }
-  const busBg = (ctx) => {
+  const busBg = (ctx) => Look.bg.bus(ctx);
+  const _old_busBg = (ctx) => {
     streetBg(ctx);
     G.rrect(ctx, -80, 820, 1240, 760, 40, { fill: '#E7B23B', lw: 6, seed: 40, hatch: { color: 'rgba(0,0,0,0.12)', gap: 9 } });
     for (let x = 0; x < 1100; x += 260) G.rrect(ctx, x, 880, 220, 200, 12, { fill: '#BFD6E6', lw: 5, seed: 41 + x });
   };
-  const carBg = (ctx) => {
+  const carBg = (ctx) => Look.bg.car(ctx);
+  const _old_carBg = (ctx) => {
     streetBg(ctx);
     G.rrect(ctx, 520, 1180, 620, 260, 60, { fill: '#C2453E', lw: 6, seed: 50, hatch: { color: 'rgba(0,0,0,0.15)', gap: 8 } });
     G.rrect(ctx, 600, 1090, 400, 140, 40, { fill: '#C2453E', lw: 6, seed: 51 });
@@ -132,27 +124,31 @@
     // the dent
     G.line(ctx, [[560, 1260], [600, 1300], [580, 1340], [620, 1370]], { color: '#5E1E1A', lw: 6, seed: 54 });
   };
-  const parkBg = (ctx) => {
+  const parkBg = (ctx) => Look.bg.park(ctx);
+  const _old_parkBg = (ctx) => {
     const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#BFD9E6'); g.addColorStop(1, '#EAF1E2');
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
     for (const [x, r] of [[120, 260], [930, 300]]) { G.rrect(ctx, x - 30, 1000, 60, 520, 10, { fill: '#7A5A40', lw: 5, seed: x }); G.ellipse(ctx, x, 900, r, r * 0.9, { fill: '#5E9A62', lw: 6, seed: x + 1, hatch: { color: 'rgba(0,0,0,0.15)', gap: 9 } }); }
     G.poly(ctx, [[-50, GROUND], [W + 50, GROUND], [W + 50, H + 50], [-50, H + 50]], { fill: '#86B06E', lw: 5, seed: 60, hatch: { color: 'rgba(0,0,0,0.12)', gap: 9 } });
   };
 
-  const officeBg = (ctx) => {
+  const officeBg = (ctx) => Look.bg.office(ctx);
+  const _old_officeBg = (ctx) => {
     ctx.fillStyle = '#DCE3E6'; ctx.fillRect(0, 0, W, H);
     for (let x = 60; x < W; x += 330) G.rrect(ctx, x, 380, 260, 420, 6, { fill: '#BFD6E6', lw: 5, seed: x });
     G.rrect(ctx, -40, 1250, W + 80, 120, 6, { fill: '#8A6E52', lw: 6, seed: 401 });
     G.rrect(ctx, 640, 1080, 260, 180, 10, { fill: '#2F3445', lw: 5, seed: 402 });
     G.poly(ctx, [[-50, GROUND], [W + 50, GROUND], [W + 50, H + 50], [-50, H + 50]], { fill: '#9AA3A8', lw: 5, seed: 403 });
   };
-  const cafeBg = (ctx) => {
+  const cafeBg = (ctx) => Look.bg.cafe(ctx);
+  const _old_cafeBg = (ctx) => {
     ctx.fillStyle = '#E9D2B4'; ctx.fillRect(0, 0, W, H);
     G.rrect(ctx, -40, 1200, W + 80, 360, 6, { fill: '#6B4A35', lw: 6, seed: 411, hatch: { color: 'rgba(0,0,0,0.18)', gap: 9 } });
     for (let x = 80; x < W; x += 250) { G.line(ctx, [[x, -20], [x, 300]], { color: '#2A2320', lw: 4, seed: x }); G.ellipse(ctx, x, 330, 50, 34, { fill: '#F2C14E', lw: 4, seed: x + 1 }); }
     G.rrect(ctx, 120, 520, 820, 300, 10, { fill: '#2F3A33', lw: 6, seed: 412 });
   };
-  const classBg = (ctx) => {
+  const classBg = (ctx) => Look.bg.classroom(ctx);
+  const _old_classBg = (ctx) => {
     ctx.fillStyle = '#E8E1CF'; ctx.fillRect(0, 0, W, H);
     G.rrect(ctx, 80, 420, 920, 520, 10, { fill: '#2F4A3A', lw: 8, seed: 421 });
     G.line(ctx, [[160, 560], [520, 560]], { color: 'rgba(255,255,255,0.6)', lw: 5, seed: 422 });
@@ -181,7 +177,8 @@
 
   function revealBg(ctx) {
     if (PLACE === 'holiday') return beachBg(ctx, true);
-    if (PLACE === 'work') {
+    if (PLACE === 'work') { Look.bg.officeLate(ctx); return; }
+    if (false) {
       ctx.fillStyle = '#2C3140'; ctx.fillRect(0, 0, W, H);
       for (let x = 60; x < W; x += 330) { G.rrect(ctx, x, 380, 260, 420, 6, { fill: '#121628', lw: 5, seed: x + 600 }); for (let k = 0; k < 6; k++) G.rrect(ctx, x + 30 + (k % 3) * 70, 440 + Math.floor(k / 3) * 150, 40, 50, 3, { fill: U.hash(x, k) > 0.5 ? '#F2D58A' : '#20253A', lw: 0, seed: x + k }); }
       G.line(ctx, [[W / 2 - 120, -50], [W / 2 - 120, 300]], { color: '#1A1420', lw: 5, seed: 610 });
@@ -190,7 +187,8 @@
     }
     kitchenBg(ctx);
   }
-  function kitchenBg(ctx) {
+  function kitchenBg(ctx) { return Look.bg.kitchen(ctx); }
+  function _oldKitchenBg(ctx) {
     ctx.fillStyle = '#3B3350'; ctx.fillRect(0, 0, W, H);
     G.rrect(ctx, 600, 520, 340, 420, 6, { fill: '#141833', lw: 6, seed: 80 });
     G.line(ctx, [[770, 520], [770, 940]], { color: '#4A3527', lw: 12, seed: 81 });
@@ -231,62 +229,26 @@
         G.ellipse(ctx, x + 260, y - 40, 60, 22, { fill: '#E9E2D6', lw: 4, seed: 85 }); // a mug
       }
       const n = notes.mom;
-      note(ctx, x, y - 156 * s - 340, t, n, { seed: 90, size: 50, w: 560, folded: t < n.at });
+      note(ctx, x, y - 156 * s - 430, t, n, { seed: 90, size: 50, w: 560, folded: t < n.at });
     });
     kitchenLight(ctx);
   }
 
   function readNote(ctx, t) {
-    // close on mom's note: the words appear one by one, as if you're reading them
-    ctx.fillStyle = '#2A2238'; ctx.fillRect(0, 0, W, H);
+    Look.waves(ctx, t);
     const words = notes.mom.text.split(' ');
-    const k = clamp((t - ev.read - 0.3) / 2.6) * words.length;
-    const shown = words.slice(0, Math.ceil(k)).join(' ');
-    const z = lerp(1.0, 1.06, clamp((t - ev.read) / 3.6));
-    withCam(ctx, W / 2, H / 2, z, () => {
-      G.tornPaper(ctx, 90, 560, W - 180, 760, { fill: '#F6F0E2', seed: 95, tear: 4 });
-      const fam = 'Gochi Hand', size = 88;
-      const lines = wrapLines(ctx, notes.mom.text, size, W - 340, fam);
-      let left = shown.length;
-      lines.forEach((ln, i) => {
-        const part = ln.slice(0, Math.max(0, left)); left -= ln.length + 1;
-        if (part) G.text(ctx, part, W / 2, 760 + i * size * 1.25, { size, fam, weight: 400, color: '#2A2320', align: 'center', boil: 0.5 });
-      });
-    });
-    kitchenLight(ctx);
+    const k = clamp((t - ev.read - 0.3) / 2.6);
+    const z = lerp(1.0, 1.05, clamp((t - ev.read) / 3.6));
+    withCam(ctx, W / 2, H / 2, z, () => { Look.whisper(ctx, notes.mom.text, CX, H * 0.47, { w: SAFE.w - 30, size: 76, label: 'whisper', reveal: k, seed: 95 }); });
   }
+  function askCard(ctx, t) { Look.endCard(ctx, t, S.ask.q, { t0: S.ask.t, safe: SAFE }); }
 
-  function askCard(ctx, t) {
-    const a = S.ask;
-    ctx.fillStyle = { tender: '#2A2238', funny: '#3A2A48', sad: '#1C2236', creepy: '#0C100E', twist: '#14101C', guilty: '#241C2A' }[S.TONE] || '#2A2238'; ctx.fillRect(0, 0, W, H);
-    // a few folded notes drifting up, softly
-    for (let i = 0; i < 9; i++) {
-      const x = 80 + U.hash(i, 1) * (W - 160), sp = 40 + U.hash(i, 2) * 50;
-      const y = H + 100 - ((t - a.t) * sp + U.hash(i, 3) * H) % (H + 200);
-      ctx.save(); ctx.globalAlpha = 0.35; ctx.translate(x, y); ctx.rotate(Math.sin(t + i) * 0.2);
-      G.rrect(ctx, -30, -24, 60, 48, 4, { fill: '#F6F0E2', lw: 3, seed: 200 + i }); ctx.restore();
-    }
-    const size = 70, lines = wrapLines(ctx, a.q, size, SAFE.w - 20, 'Inter');
-    const y0 = SAFE.y + SAFE.h * 0.42 - (lines.length - 1) * size * 0.6;
-    const p = ease.outBack(clamp((t - a.t) / 0.4), 1.6);
-    ctx.save(); ctx.translate(CX, y0); ctx.scale(p, p);
-    lines.forEach((ln, i) => G.text(ctx, ln, 0, i * size * 1.2, { size, fam: 'Inter', weight: 800, color: '#F6F0E2', align: 'center', boil: 0 }));
-    ctx.restore();
-  }
-
-  // ---------- captions: white, centred, near the top so they never cover faces or notes ----------
   function captions(ctx, t) {
     for (const c of S.captions) {
       if (t < c.t || t >= c.end) continue;
       const a = Math.min(c.t === 0 ? 1 : clamp((t - c.t) / 0.18), clamp((c.end - t) / 0.2));
-      const size = 64, lines = wrapLines(ctx, c.text, size, SAFE.w - 120, 'Inter');
-      const low = t >= S.ev.read + 3.6 && t < S.ev.end; // over the table in mom's close-ups
-      const y0 = low ? SAFE.y + SAFE.h - 200 - (lines.length - 1) * size * 1.2 : SAFE.y + 110;
-      const bot = y0 + (lines.length - 1) * size * 1.2 + size * 0.6;
-      const gb = ctx.createLinearGradient(0, y0 - 140, 0, bot + 70);
-      gb.addColorStop(0, 'rgba(20,14,28,0)'); gb.addColorStop(0.35, `rgba(20,14,28,${0.55 * a})`); gb.addColorStop(0.75, `rgba(20,14,28,${0.55 * a})`); gb.addColorStop(1, 'rgba(20,14,28,0)');
-      ctx.fillStyle = gb; ctx.fillRect(0, y0 - 140, W, bot - y0 + 210);
-      lines.forEach((ln, i) => G.text(ctx, ln, CX, y0 + i * size * 1.2, { size, fam: 'Inter', weight: 800, color: '#FFFFFF', align: 'center', alpha: a, boil: 0, stroke: 'rgba(20,14,28,0.8)', strokeW: 10 }));
+      const low = t >= S.ev.read + 3.6 && t < S.ev.end; // over the table in the close-ups
+      Look.caption(ctx, c.text, { cx: CX, y: low ? SAFE.y + SAFE.h - 230 : SAFE.y + 120, maxW: SAFE.w - 90, alpha: a });
     }
   }
 
