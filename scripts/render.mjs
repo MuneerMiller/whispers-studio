@@ -43,20 +43,21 @@ if (post.composition === 'BingoCard') {
 
 // Hand-drawn story films (films/<name>, engine from the MIT-licensed animation-studio plugin). The episode's
 // words go into films/<name>/episode.js; the film draws and scores itself from them. Takes about 6 minutes.
-if (post.composition === 'SecretsFilm') {
-  const dir = path.resolve('films', 'secrets');
+const FILMS = { SecretsFilm: 'secrets', StoryFilm: 'story' };
+if (FILMS[post.composition]) {
+  const name = FILMS[post.composition], dir = path.resolve('films', name);
   fs.writeFileSync(path.join(dir, 'episode.js'), `(function(){const E=${JSON.stringify(post.props)};if(typeof module!=='undefined')module.exports=E;else globalThis.EPISODE=E;})();\n`);
   try {
     execFileSync('node', ['song.js'], { cwd: dir, stdio: 'inherit', env: { ...process.env, LUFS: '-14' } });
     execFileSync('node', ['engine/render.js', 'video'], { cwd: dir, stdio: 'inherit' });
     execFileSync('node', ['engine/render.js', 'mux'], { cwd: dir, stdio: 'inherit' });
-    fs.copyFileSync(path.join(dir, 'out', 'secrets.mp4'), path.resolve('work', `${code}.mp4`));
+    fs.copyFileSync(path.join(dir, 'out', `${name}.mp4`), path.resolve('work', `${code}.mp4`));
   } finally {
     fs.rmSync(path.join(dir, 'out'), { recursive: true, force: true });
     fs.rmSync(path.join(dir, 'episode.js'), { force: true });
   }
   fs.writeFileSync(path.join('work', `${code}.txt`), post.caption);
-  fs.writeFileSync(path.join('work', `${code}.cover`), String(post.cover_seconds ? post.cover_seconds * 1000 : 29500)); // the note close-up
+  fs.writeFileSync(path.join('work', `${code}.cover`), String(post.cover_seconds ? post.cover_seconds * 1000 : name === 'secrets' ? 29500 : 9000)); // a note close-up
   console.log(`rendered work/${code}.mp4 (film)`);
   process.exit(0);
 }

@@ -37,7 +37,7 @@ for (const p of q) {
     if (!/dramatised story/i.test(p.caption ?? '')) problems.push(`${where}: chat stories must say "Dramatised story" in the caption`);
     if (/\p{Extended_Pictographic}/u.test(JSON.stringify(pr))) problems.push(`${where}: no emoji inside the video text (they don't render); use them in the caption only`);
   }
-  const FICTION = ['ChatReel', 'NotesReel', 'TwistReel', 'VoiceStory', 'SecretsFilm'];
+  const FICTION = ['ChatReel', 'NotesReel', 'TwistReel', 'VoiceStory', 'SecretsFilm', 'StoryFilm'];
   if ((FICTION.includes(p.composition) || p.props?.tag) && !/dramatised story/i.test(p.caption ?? '')) problems.push(`${where}: fiction formats must say "Dramatised story." in the caption`);
   if (!FICTION.includes(p.composition) && !p.props?.tag && /dramatised/i.test(p.caption ?? '')) problems.push(`${where}: only chat stories are dramatised; prompt posts must not invent stories`);
   const pr2 = p.props ?? {};
@@ -52,6 +52,29 @@ for (const p of q) {
     if (!TONES.includes(e.tone)) problems.push(`${where}: film needs a tone: ${TONES}`);
     if (rv.react && !REACTS.includes(rv.react)) problems.push(`${where}: reveal.react must be one of ${REACTS}`);
     if (!HOME.includes(rv.cast) || long(rv.setup, 40) || long(rv.note, 72) || long(rv.after, 45) || long(rv.look, 45)) problems.push(`${where}: film reveal needs cast in ${HOME}, setup (<=40), note (<=72), after (<=45), look (<=45)`);
+  }
+  if (p.composition === 'StoryFilm') {
+    const e = pr2, TONES = ['tender', 'funny', 'sad', 'creepy', 'twist', 'guilty', 'mystery'], PLACES = ['street', 'home', 'kitchen', 'bedroom', 'door', 'office', 'cafe', 'park', 'beach', 'sunset', 'classroom', 'bus'];
+    const WHO = ['you', 'a', 'b', 'c', 'driver', 'neighbour', 'friend', 'teacher', 'boss', 'barista', 'coach', 'nurse', 'cousin', 'classmate', 'stranger', 'mom', 'dad', 'grandma', 'grandpa', 'sister', 'brother', 'partner', 'roommate', 'colleague', 'neighbour_old'];
+    const FACES = ['calm', 'happy', 'laugh', 'nervous', 'scared', 'sad', 'shock', 'suspicious', 'shy'];
+    const B = e.beats ?? [];
+    if (!TONES.includes(e.tone)) problems.push(`${where}: story needs a tone: ${TONES}`);
+    if (!p.series || !(p.part >= 1 && p.part <= 4)) problems.push(`${where}: story needs "series" (name) and "part" (1-4)`);
+    if (!(B.length >= 6 && B.length <= 12)) problems.push(`${where}: story needs 6-12 beats`);
+    if (B[0]?.kind !== 'scene' || !B[0]?.caption) problems.push(`${where}: the first beat must be a scene with a caption (the hook on frame 0)`);
+    if (B[B.length - 1]?.kind !== 'card') problems.push(`${where}: the last beat must be a card (the cliffhanger, or the ending in part 4)`);
+    B.forEach((b, i) => {
+      const at = `${where} beat ${i + 1}`;
+      if (!['scene', 'note', 'card'].includes(b.kind)) problems.push(`${at}: kind must be scene, note or card`);
+      if (b.kind === 'scene' && !PLACES.includes(b.place)) problems.push(`${at}: place must be one of ${PLACES}`);
+      if (b.caption && b.caption.length > 70) problems.push(`${at}: caption over 70 characters`);
+      if (b.kind === 'note' && (!b.text || b.text.length > 90)) problems.push(`${at}: note text missing or over 90 characters`);
+      if (b.kind === 'card' && (!b.text || b.text.length > 80)) problems.push(`${at}: card text missing or over 80 characters`);
+      if (b.paper && (!b.paper.text || b.paper.text.length > 64)) problems.push(`${at}: taped note over 64 characters`);
+      if ((b.cast ?? []).some((c) => !WHO.includes(c.who) || (c.mood && !FACES.includes(c.mood)))) problems.push(`${at}: cast who must be in ${WHO}, mood in ${FACES}`);
+      if ((b.cast ?? []).length > 2) problems.push(`${at}: at most 2 people in a scene`);
+      if (b.dur && (b.dur < 2.5 || b.dur > 6)) problems.push(`${at}: dur between 2.5 and 6 seconds`);
+    });
   }
   if (p.composition === 'TierList' && (!(pr2.items?.length >= 4 && pr2.items.length <= 8) || pr2.items.some((x) => !'SABCD'.includes(x.tier) || x.text.length > 40))) problems.push(`${where}: tier list needs 4-8 items, tier S/A/B/C/D, each up to 40 characters`);
   if (p.composition === 'NotesReel' && (!(pr2.lines?.length >= 3 && pr2.lines.length <= 7) || pr2.lines.some((x) => x.length > 70))) problems.push(`${where}: notes need 3-7 lines, each up to 70 characters`);
