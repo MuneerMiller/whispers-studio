@@ -294,9 +294,9 @@
       const y0 = low ? SAFE.y + SAFE.h - 200 - (lines.length - 1) * size * 1.2 : SAFE.y + 110;
       const bot = y0 + (lines.length - 1) * size * 1.2 + size * 0.6;
       const gb = ctx.createLinearGradient(0, y0 - 140, 0, bot + 70);
-      gb.addColorStop(0, 'rgba(20,14,28,0)'); gb.addColorStop(0.35, `rgba(20,14,28,${0.55 * a})`); gb.addColorStop(0.75, `rgba(20,14,28,${0.55 * a})`); gb.addColorStop(1, 'rgba(20,14,28,0)');
+      gb.addColorStop(0, 'rgba(20,14,28,0)'); gb.addColorStop(0.35, `rgba(20,14,28,${0.2 * a})`); gb.addColorStop(0.75, `rgba(20,14,28,${0.2 * a})`); gb.addColorStop(1, 'rgba(20,14,28,0)');
       ctx.fillStyle = gb; ctx.fillRect(0, y0 - 140, W, bot - y0 + 210);
-      lines.forEach((ln, i) => G.text(ctx, ln, CX, y0 + i * size * 1.2, { size, fam: 'Inter', weight: 800, color: '#FFFFFF', align: 'center', alpha: a, boil: 0, stroke: 'rgba(20,14,28,0.8)', strokeW: 10 }));
+      lines.forEach((ln, i) => G.text(ctx, ln, CX, y0 + i * size * 1.2, { size, fam: 'Inter', weight: 800, color: '#FFFFFF', align: 'center', alpha: a, boil: 0, stroke: 'rgba(20,14,28,0.55)', strokeW: 7 }));
     }
   }
 

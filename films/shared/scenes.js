@@ -72,7 +72,7 @@
   bg.street = (ctx) => {
     const t = T();
     sky(ctx, [[0, '#F3C9A4'], [0.55, '#F8E6CF'], [1, '#E9D8BF']]);
-    G.ellipse(ctx, 880, 520, 70, 70, { fill: '#FFE3A0', lw: 4, seed: 1001 }); glow(ctx, 880, 520, 260, 0.35); // the sun
+    G.ellipse(ctx, 900, 640, 70, 70, { fill: '#FFE3A0', lw: 4, seed: 1001 }); glow(ctx, 900, 640, 260, 0.35); // the sun
     clouds(ctx, t, 260);
     building(ctx, -40, 900, 300, '#C98F78', 11); building(ctx, 240, 760, 280, '#B87A6A', 12); building(ctx, 500, 860, 260, '#D3A07F', 13); building(ctx, 740, 700, 380, '#A9726B', 14);
     G.line(ctx, [[-20, 640], [W + 20, 590]], { color: '#3A3530', lw: 3, seed: 1002 }); // power line
