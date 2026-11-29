@@ -43,133 +43,90 @@
         "after": "She doesn't know you can read it.",
         "look": "Then she looks up. At yours."
       },
-      "ask": "What would yours say?"
+      "ask": "What would yours say?",
+      "tone": "tender",
+      "place": "city"
     },
     "caption": "everyone's biggest secret, floating above their head for one day. what would yours say? no names, just tell us in the comments. Dramatised story.\n\n#secrets #wholesome #animation #family #storytime"
   },
   {
     "code": "igb-sec-02",
     "account": "brand",
-    "format": "Story film",
+    "format": "Story film (funny)",
     "content_type": "Story",
     "composition": "SecretsFilm",
     "props": {
+      "tone": "funny",
       "hook": "One morning, everyone's biggest secret is floating above their head.",
       "street": [
-        "I've never seen snow.",
-        "I talk to my plants.",
-        "I cried at a cartoon last week."
+        "I've never finished a gym contract.",
+        "I clap when the plane lands.",
+        "I rehearse arguments in the shower."
       ],
       "people": [
         {
-          "label": "Your teacher.",
-          "cast": "teacher",
-          "bg": "classroom",
-          "note": "I almost quit the year I met you.",
-          "mood": "calm"
+          "label": "The receptionist.",
+          "cast": "barista",
+          "bg": "office",
+          "note": "I send your calls to voicemail.",
+          "mood": "shy"
         },
         {
           "label": "Your boss.",
           "cast": "boss",
           "bg": "office",
-          "note": "I have no idea what I'm doing.",
-          "mood": "nervous"
+          "note": "I'm on mute in every meeting. On purpose.",
+          "mood": "shy"
         },
         {
-          "label": "Your cousin.",
-          "cast": "cousin",
-          "bg": "street",
-          "note": "I broke grandma's vase. Not you.",
+          "label": "The IT guy.",
+          "cast": "neighbour",
+          "bg": "office",
+          "note": "I can see your screen. I'm sorry.",
           "mood": "nervous"
         }
       ],
       "you": "You don't look up. You don't want to read yours.",
       "reveal": {
-        "cast": "dad",
-        "setup": "Dad's still up, fixing the kettle.",
-        "note": "I'm sorry I missed so much. I think about it every day.",
-        "after": "He doesn't know you can read it.",
-        "look": "Then he looks up. At yours."
+        "cast": "colleague",
+        "setup": "Your desk mate is still here.",
+        "note": "I've been eating your lunch from the fridge. For a year.",
+        "after": "She doesn't know you can read it.",
+        "look": "Then she looks up. At yours."
       },
-      "ask": "What would yours say?"
+      "ask": "What would yours say?",
+      "place": "work"
     },
-    "caption": "one day where every secret floats above people's heads. dad's was the one that got me. what would yours say? no names in the comments. Dramatised story.\n\n#secrets #wholesome #animation #family #storytime"
+    "caption": "the office, the day everyone's secret floated above their head. your desk mate's was the worst. what would yours say? no names in the comments. Dramatised story.\n\n#funny #work #office #relatable #animation"
   },
   {
     "code": "igb-sec-03",
     "account": "brand",
-    "format": "Story film",
+    "format": "Story film (sad)",
     "content_type": "Story",
     "composition": "SecretsFilm",
     "props": {
+      "tone": "sad",
       "hook": "One morning, everyone's biggest secret is floating above their head.",
       "street": [
-        "I'm scared of birds.",
-        "I never learned to ride a bike.",
-        "I still have my baby blanket."
+        "I eat lunch in my car.",
+        "Nobody's called me in a week.",
+        "I still have my dad's voicemail."
       ],
       "people": [
         {
-          "label": "The barista.",
-          "cast": "barista",
-          "bg": "cafe",
-          "note": "I've never tasted coffee.",
-          "mood": "shy"
-        },
-        {
-          "label": "Your old coach.",
-          "cast": "coach",
-          "bg": "park",
-          "note": "I still talk about your last game.",
-          "mood": "proud"
-        },
-        {
-          "label": "The quiet girl from class.",
-          "cast": "classmate",
-          "bg": "classroom",
-          "note": "I sat alone every lunch.",
+          "label": "The old man at the bus stop.",
+          "cast": "stranger",
+          "bg": "street",
+          "note": "Nobody has said my name in weeks.",
           "mood": "sad"
-        }
-      ],
-      "you": "You don't look up. You don't want to read yours.",
-      "reveal": {
-        "cast": "grandma",
-        "setup": "Gran's waiting with tea.",
-        "note": "I remember every single thing you've ever told me.",
-        "after": "She doesn't know you can read it.",
-        "look": "Then she looks up. At yours."
-      },
-      "ask": "What would yours say?"
-    },
-    "caption": "if secrets floated above our heads for a day, gran's would say this. what would yours say? tell us in the comments, no names. Dramatised story.\n\n#secrets #wholesome #animation #family #storytime"
-  },
-  {
-    "code": "igb-sec-04",
-    "account": "brand",
-    "format": "Story film",
-    "content_type": "Story",
-    "composition": "SecretsFilm",
-    "props": {
-      "hook": "One morning, everyone's biggest secret is floating above their head.",
-      "street": [
-        "I pretend to text when I'm nervous.",
-        "I've never had a birthday party.",
-        "I sing in the car. Badly."
-      ],
-      "people": [
+        },
         {
           "label": "The nurse next door.",
           "cast": "nurse",
           "bg": "street",
           "note": "I cry in the car after every shift.",
           "mood": "sad"
-        },
-        {
-          "label": "Your neighbour.",
-          "cast": "neighbour",
-          "bg": "car",
-          "note": "I water your plants when you're away.",
-          "mood": "shy"
         },
         {
           "label": "Your best friend.",
@@ -181,159 +138,218 @@
       ],
       "you": "You don't look up. You don't want to read yours.",
       "reveal": {
-        "cast": "sister",
-        "setup": "Your sister's up late again.",
-        "note": "I copied everything you did. I still do.",
-        "after": "She doesn't know you can read it.",
-        "look": "Then she looks up. At yours."
-      },
-      "ask": "What would yours say?"
-    },
-    "caption": "a day where everybody's secret floats above their head. your sister's might surprise you. what would yours say? no names in the comments. Dramatised story.\n\n#secrets #wholesome #animation #family #storytime"
-  },
-  {
-    "code": "igb-sec-05",
-    "account": "brand",
-    "format": "Story film",
-    "content_type": "Story",
-    "composition": "SecretsFilm",
-    "props": {
-      "hook": "One morning, everyone's biggest secret is floating above their head.",
-      "street": [
-        "I can't whistle.",
-        "I named my car.",
-        "I've read the same book nine times."
-      ],
-      "people": [
-        {
-          "label": "The bus driver.",
-          "cast": "driver",
-          "bg": "bus",
-          "note": "I know every regular's name.",
-          "mood": "proud"
-        },
-        {
-          "label": "The old man at the bus stop.",
-          "cast": "stranger",
-          "bg": "street",
-          "note": "Nobody has said my name in weeks.",
-          "mood": "sad"
-        },
-        {
-          "label": "Your boss.",
-          "cast": "boss",
-          "bg": "office",
-          "note": "I keep your thank-you card in my drawer.",
-          "mood": "shy"
-        }
-      ],
-      "you": "You don't look up. You don't want to read yours.",
-      "reveal": {
-        "cast": "grandpa",
-        "setup": "Grandpa's still awake.",
-        "note": "I practise saying I love you. I just never say it.",
+        "cast": "dad",
+        "setup": "Dad's sitting in the dark again.",
+        "note": "I lost my job in March. I still leave every morning.",
         "after": "He doesn't know you can read it.",
         "look": "Then he looks up. At yours."
       },
-      "ask": "What would yours say?"
+      "ask": "What would yours say?",
+      "place": "city"
     },
-    "caption": "grandpa practises one sentence every night and never says it. in a world where secrets float above our heads, what would yours say? no names below. Dramatised story.\n\n#secrets #wholesome #animation #family #storytime"
+    "caption": "dad still leaves the house at 7 every morning. some secrets are heavy. what would yours say? no names in the comments. Dramatised story.\n\n#sad #family #dads #animation #secrets"
   },
   {
-    "code": "igb-sec-06",
+    "code": "igb-sec-04",
     "account": "brand",
-    "format": "Story film",
+    "format": "Story film (creepy)",
     "content_type": "Story",
     "composition": "SecretsFilm",
     "props": {
+      "tone": "creepy",
       "hook": "One morning, everyone's biggest secret is floating above their head.",
       "street": [
-        "I still can't swim.",
-        "I've never been on a plane.",
-        "I eat cereal for dinner."
+        "There's an extra stair at night.",
+        "I hear knocking inside the wall.",
+        "I haven't slept since Tuesday."
       ],
       "people": [
         {
-          "label": "Your old teacher.",
-          "cast": "teacher",
-          "bg": "classroom",
-          "note": "You were my favourite. Don't tell.",
-          "mood": "shy"
-        },
-        {
-          "label": "Your cousin.",
-          "cast": "cousin",
-          "bg": "street",
-          "note": "I've always been jealous of you.",
-          "mood": "nervous"
+          "label": "Your neighbour.",
+          "cast": "neighbour",
+          "bg": "car",
+          "note": "I have a key to your house.",
+          "mood": "calm"
         },
         {
           "label": "The barista.",
           "cast": "barista",
           "bg": "cafe",
-          "note": "I start your order when I see you.",
-          "mood": "proud"
+          "note": "I know where you live.",
+          "mood": "calm"
+        },
+        {
+          "label": "The old man at the bus stop.",
+          "cast": "stranger",
+          "bg": "street",
+          "note": "I watch you walk home every night.",
+          "mood": "calm"
+        }
+      ],
+      "you": "You don't look up. You don't want to read yours.",
+      "reveal": {
+        "cast": "mom",
+        "setup": "Mom's still up, watching the hallway.",
+        "note": "You never had a sister. Who do you keep talking to?",
+        "after": "She doesn't know you can read it.",
+        "look": "Then she reads yours. And smiles."
+      },
+      "ask": "What would yours say?",
+      "place": "city"
+    },
+    "caption": "the day everyone's secret floated above their head, mom's made the whole house go quiet. what would yours say? no names. Dramatised story.\n\n#creepy #horror #scary #animation #secrets"
+  },
+  {
+    "code": "igb-sec-05",
+    "account": "brand",
+    "format": "Story film (twist)",
+    "content_type": "Story",
+    "composition": "SecretsFilm",
+    "props": {
+      "tone": "twist",
+      "hook": "One morning, everyone's biggest secret is floating above their head.",
+      "street": [
+        "I read the last page first.",
+        "I wear my ex's hoodie to sleep.",
+        "I've never told anyone my real name."
+      ],
+      "people": [
+        {
+          "label": "The lifeguard.",
+          "cast": "coach",
+          "bg": "beach",
+          "note": "I can't swim.",
+          "mood": "nervous"
+        },
+        {
+          "label": "The waiter.",
+          "cast": "barista",
+          "bg": "beach",
+          "note": "I'm saving up to leave this island.",
+          "mood": "sad"
+        },
+        {
+          "label": "Your best friend.",
+          "cast": "friend",
+          "bg": "beach",
+          "note": "I'm the one who told everyone.",
+          "mood": "nervous"
+        }
+      ],
+      "you": "You don't look up. You don't want to read yours.",
+      "reveal": {
+        "cast": "partner",
+        "setup": "Last night of the holiday.",
+        "note": "I read yours this morning. I already know.",
+        "after": "They knew before you sat down.",
+        "look": "Then they look up. At yours.",
+        "react": "cry"
+      },
+      "ask": "What would yours say?",
+      "place": "holiday"
+    },
+    "caption": "last night of the holiday, and everyone's secret is floating above their head. theirs was about yours. what would yours say? no names. Dramatised story.\n\n#plottwist #holiday #relationships #animation #secrets"
+  },
+  {
+    "code": "igb-sec-06",
+    "account": "brand",
+    "format": "Story film (guilty)",
+    "content_type": "Story",
+    "composition": "SecretsFilm",
+    "props": {
+      "tone": "guilty",
+      "hook": "One morning, everyone's biggest secret is floating above their head.",
+      "street": [
+        "I took the last biscuit. Every time.",
+        "I never returned that library book.",
+        "I faked being sick for a week."
+      ],
+      "people": [
+        {
+          "label": "Your teacher.",
+          "cast": "teacher",
+          "bg": "classroom",
+          "note": "I saw who cheated. I let it go.",
+          "mood": "calm"
+        },
+        {
+          "label": "Your cousin.",
+          "cast": "cousin",
+          "bg": "street",
+          "note": "I broke grandma's vase. Not you.",
+          "mood": "nervous"
+        },
+        {
+          "label": "The coach.",
+          "cast": "coach",
+          "bg": "park",
+          "note": "I benched you to make my son look good.",
+          "mood": "sad"
         }
       ],
       "you": "You don't look up. You don't want to read yours.",
       "reveal": {
         "cast": "brother",
         "setup": "Your brother's still up.",
-        "note": "I only fight with you because I'm going to miss you.",
-        "after": "He doesn't know you can read it.",
-        "look": "Then he looks up. At yours."
+        "note": "I took the blame in 2014 so you wouldn't. I'd do it again.",
+        "after": "He never told you.",
+        "look": "Then he looks up. At yours.",
+        "react": "smile"
       },
-      "ask": "What would yours say?"
+      "ask": "What would yours say?",
+      "place": "city"
     },
-    "caption": "brothers never say it out loud, so here's what his secret would say. what would yours say? tell us in the comments, no names. Dramatised story.\n\n#secrets #wholesome #animation #family #storytime"
+    "caption": "your brother took the blame for you years ago and never said a word. what would yours say? no names below. Dramatised story.\n\n#siblings #brothers #guilt #animation #secrets"
   },
   {
     "code": "igb-sec-07",
     "account": "brand",
-    "format": "Story film",
+    "format": "Story film (funny)",
     "content_type": "Story",
     "composition": "SecretsFilm",
     "props": {
+      "tone": "funny",
       "hook": "One morning, everyone's biggest secret is floating above their head.",
       "street": [
-        "I'm afraid of the dark.",
-        "I've never won anything.",
-        "I keep every birthday card."
+        "I've never finished a film awake.",
+        "I talk to the dog in an accent.",
+        "I googled how to boil an egg. Today."
       ],
       "people": [
         {
-          "label": "Your best friend.",
-          "cast": "friend",
-          "bg": "park",
-          "note": "I think about our old house a lot.",
-          "mood": "sad"
-        },
-        {
-          "label": "The coach.",
-          "cast": "coach",
-          "bg": "park",
-          "note": "I was cut from the team at your age.",
-          "mood": "calm"
-        },
-        {
-          "label": "Your neighbour.",
-          "cast": "neighbour",
-          "bg": "car",
-          "note": "I listen to you practise. It's good.",
+          "label": "The waiter.",
+          "cast": "barista",
+          "bg": "beach",
+          "note": "I spell your name wrong on purpose.",
           "mood": "shy"
+        },
+        {
+          "label": "The surf teacher.",
+          "cast": "coach",
+          "bg": "beach",
+          "note": "I've never actually surfed.",
+          "mood": "nervous"
+        },
+        {
+          "label": "The bus driver.",
+          "cast": "driver",
+          "bg": "bus",
+          "note": "I take the long way. I like the view.",
+          "mood": "proud"
         }
       ],
       "you": "You don't look up. You don't want to read yours.",
       "reveal": {
-        "cast": "mom",
-        "setup": "Mom fell asleep on the couch.",
-        "note": "I'm scared of the day you won't need me anymore.",
+        "cast": "grandma",
+        "setup": "Gran's on her phone again.",
+        "note": "I'm the anonymous account that likes all your posts.",
         "after": "She doesn't know you can read it.",
-        "look": "Then she wakes up. And reads yours."
+        "look": "Then she looks up. At yours."
       },
-      "ask": "What would yours say?"
+      "ask": "What would yours say?",
+      "place": "holiday"
     },
-    "caption": "mom fell asleep on the couch with her secret floating right there. read it, then tell us: what would yours say? no names. Dramatised story.\n\n#secrets #wholesome #animation #family #storytime"
+    "caption": "family holiday, and gran's secret is floating right above her sunhat. turns out you're her favourite. what would yours say? no names in the comments. Dramatised story.\n\n#funny #grandma #holiday #wholesome #animation"
   },
   {
     "code": "ig-hot-01",

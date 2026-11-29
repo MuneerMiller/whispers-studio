@@ -50,18 +50,27 @@
   ];
   const ask = { t: ev.end, q: E.ask };
 
-  // ---------- music: soft keys and strings, no drums ----------
-  const { chords, chordAt } = makeChords(clock, {
-    F: { notes: ['F3', 'A3', 'C4', 'E4'], bass: 'F2' },
-    C: { notes: ['E3', 'G3', 'C4', 'D4'], bass: 'C2' },
-    Dm: { notes: ['D3', 'F3', 'A3', 'C4'], bass: 'D2' },
-    Bb: { notes: ['D3', 'F3', 'Bb3', 'C4'], bass: 'Bb1' },
-  }, [
-    [0, 0, 4, 'F'], [1, 0, 4, 'C'], [2, 0, 4, 'Dm'], [3, 0, 4, 'Bb'],
-    [4, 0, 4, 'F'], [5, 0, 4, 'C'], [6, 0, 2.75, 'Bb'],
-    [7, 0, 4, 'Dm'], [8, 0, 4, 'Bb'], [9, 0, 4, 'F'], [10, 0, 4, 'C'],
-    [11, 0, 4, 'Bb'], [12, 0, 4, 'F'], [13, 0, 4, 'F'],
-  ]);
+  // ---------- music: the episode's tone picks the harmony (tender, funny, sad, creepy, twist, guilty) ----------
+  const TONE = ['tender', 'funny', 'sad', 'creepy', 'twist', 'guilty'].includes(E.tone) ? E.tone : 'tender';
+  const CHORDS = {
+    F: { notes: ['F3', 'A3', 'C4', 'E4'], bass: 'F2' }, C: { notes: ['E3', 'G3', 'C4', 'D4'], bass: 'C2' },
+    Dm: { notes: ['D3', 'F3', 'A3', 'C4'], bass: 'D2' }, Bb: { notes: ['D3', 'F3', 'Bb3', 'C4'], bass: 'Bb1' },
+    G: { notes: ['D3', 'G3', 'B3', 'D4'], bass: 'G2' }, Am: { notes: ['C3', 'E3', 'A3', 'C4'], bass: 'A1' },
+    E7: { notes: ['D3', 'E3', 'G#3', 'B3'], bass: 'E2' }, Fmaj: { notes: ['C3', 'F3', 'A3', 'C4'], bass: 'F1' },
+    Dmb: { notes: ['D3', 'F3', 'Ab3', 'C4'], bass: 'D2' }, Bbm: { notes: ['Db3', 'F3', 'Bb3', 'C4'], bass: 'Bb1' },
+  };
+  const PROG = {
+    tender: ['F', 'C', 'Dm', 'Bb'], twist: ['F', 'C', 'Dm', 'Bb'], funny: ['C', 'F', 'G', 'C'],
+    sad: ['Am', 'Fmaj', 'C', 'E7'], guilty: ['Dm', 'Bb', 'F', 'C'], creepy: ['Dmb', 'Dmb', 'Bbm', 'Dmb'],
+  }[TONE];
+  // after the cut to home the twist turns minor and uneasy
+  const PROG2 = TONE === 'twist' ? ['Dmb', 'Bbm', 'Dmb', 'Bbm'] : PROG;
+  const rows = [];
+  for (let b = 0; b < 14; b++) {
+    if (b === 6) { rows.push([6, 0, 2.75, PROG[(6) % 4]]); continue; }
+    rows.push([b, 0, 4, (b < 7 ? PROG : PROG2)[b % 4]]);
+  }
+  const { chords, chordAt } = makeChords(clock, CHORDS, rows);
   // a pluck for every note that pops open (the picture plays the melody)
   const pops = [...notes.street.map((n) => n.at), notes.driver.at, notes.neighbour.at, notes.friend.at];
   const popMidi = ['C5', 'E5', 'G5', 'A5', 'F5', 'D5'].map(m);
@@ -74,6 +83,6 @@
     endHit: { t: ev.end, sync: 'av' }, // cut to the ask + bell
   };
 
-  const SCORE = { E, FPS, FORMAT, W, H, SAFE, WIDE, DURATION, clock, T, BEAT, m, ev, notes, captions, ask, chords, chordAt, pops, popMidi, markers };
+  const SCORE = { E, TONE, FPS, FORMAT, W, H, SAFE, WIDE, DURATION, clock, T, BEAT, m, ev, notes, captions, ask, chords, chordAt, pops, popMidi, markers };
   if (node) module.exports = SCORE; else globalThis.SCORE = SCORE;
 })();

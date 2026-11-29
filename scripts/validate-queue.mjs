@@ -42,12 +42,15 @@ for (const p of q) {
   if (!FICTION.includes(p.composition) && !p.props?.tag && /dramatised/i.test(p.caption ?? '')) problems.push(`${where}: only chat stories are dramatised; prompt posts must not invent stories`);
   const pr2 = p.props ?? {};
   if (p.composition === 'SecretsFilm') {
-    const e = pr2, CASTS = ['driver', 'neighbour', 'friend', 'teacher', 'boss', 'barista', 'coach', 'nurse', 'cousin', 'classmate', 'stranger'], HOME = ['mom', 'dad', 'grandma', 'grandpa', 'sister', 'brother'], BGS = ['bus', 'car', 'park', 'street', 'office', 'cafe', 'classroom'], MOODS = ['calm', 'nervous', 'shy', 'sad', 'proud'];
+    const e = pr2, CASTS = ['driver', 'neighbour', 'friend', 'teacher', 'boss', 'barista', 'coach', 'nurse', 'cousin', 'classmate', 'stranger'], HOME = ['mom', 'dad', 'grandma', 'grandpa', 'sister', 'brother', 'partner', 'roommate', 'friend', 'colleague', 'boss'], PLACES = ['city', 'holiday', 'work'], TONES = ['tender', 'funny', 'sad', 'creepy', 'twist', 'guilty'], REACTS = ['smile', 'laugh', 'cry', 'shock', 'stare'], BGS = ['bus', 'car', 'park', 'street', 'office', 'cafe', 'classroom', 'beach'], MOODS = ['calm', 'nervous', 'shy', 'sad', 'proud'];
     const long = (s, n) => typeof s !== 'string' || !s.trim() || s.length > n;
     if (long(e.hook, 80) || long(e.you, 60) || long(e.ask, 40)) problems.push(`${where}: film needs hook (<=80), you (<=60) and ask (<=40)`);
     if (!Array.isArray(e.street) || e.street.length !== 3 || e.street.some((s) => long(s, 36))) problems.push(`${where}: film needs 3 street notes, each up to 36 characters`);
     if (!Array.isArray(e.people) || e.people.length !== 3 || e.people.some((x) => long(x.label, 32) || long(x.note, 48) || !CASTS.includes(x.cast) || !BGS.includes(x.bg) || !MOODS.includes(x.mood))) problems.push(`${where}: film needs 3 people with label (<=32), note (<=48), cast in ${CASTS}, bg in ${BGS}, mood in ${MOODS}`);
     const rv = e.reveal ?? {};
+    if (e.place && !PLACES.includes(e.place)) problems.push(`${where}: place must be one of ${PLACES}`);
+    if (!TONES.includes(e.tone)) problems.push(`${where}: film needs a tone: ${TONES}`);
+    if (rv.react && !REACTS.includes(rv.react)) problems.push(`${where}: reveal.react must be one of ${REACTS}`);
     if (!HOME.includes(rv.cast) || long(rv.setup, 40) || long(rv.note, 72) || long(rv.after, 45) || long(rv.look, 45)) problems.push(`${where}: film reveal needs cast in ${HOME}, setup (<=40), note (<=72), after (<=45), look (<=45)`);
   }
   if (p.composition === 'TierList' && (!(pr2.items?.length >= 4 && pr2.items.length <= 8) || pr2.items.some((x) => !'SABCD'.includes(x.tier) || x.text.length > 40))) problems.push(`${where}: tier list needs 4-8 items, tier S/A/B/C/D, each up to 40 characters`);

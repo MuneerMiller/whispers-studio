@@ -33,6 +33,9 @@
     grandpa: { skin: SK[4], hair: '#E4E0DA', hairStyle: 'bald', facialHair: 'mustache', outfit: 'shirt', shirt: '#8A7A5A', bottoms: 'pants', shorts: '#3A3428', glasses: 'round' },
     sister: { skin: SK[2], hair: '#1A120E', hairStyle: 'long', outfit: 'hoodie', shirt: '#C77DA0', bottoms: 'pants', shorts: '#2F3A52' },
     brother: { skin: SK[2], hair: '#1A120E', hairStyle: 'curlytop', outfit: 'tee', shirt: '#5B8C5A', bottoms: 'pants', shorts: '#2E3340' },
+    partner: { skin: SK[1], hair: '#3B2416', hairStyle: 'long', outfit: 'hoodie', shirt: '#D98F6B', bottoms: 'pants', shorts: '#2E3340' },
+    colleague: { skin: SK[3], hair: '#2A1C14', hairStyle: 'bun', outfit: 'shirt', shirt: '#C9D6E2', bottoms: 'pants', shorts: '#2F3445', glasses: 'bold' },
+    roommate: { skin: SK[4], hair: '#0E0A08', hairStyle: 'curlytop', outfit: 'tee', shirt: '#6B7FBF', bottoms: 'pants', shorts: '#2E2A28', glasses: 'bold' },
   };
   globalThis.CAST = CAST;
 
@@ -78,8 +81,25 @@
   }
 
   // ---------- shots ----------
+  // where the episode happens (episode.place): the opening and the ending follow it
+  const PLACE = ['city', 'holiday', 'work'].includes(S.E.place) ? S.E.place : 'city';
+  function beachBg(ctx, sunset = false) {
+    const g = ctx.createLinearGradient(0, 0, 0, H);
+    if (sunset) { g.addColorStop(0, '#3E2C5C'); g.addColorStop(0.45, '#E0745A'); g.addColorStop(0.62, '#F6B76A'); }
+    else { g.addColorStop(0, '#8FC6E8'); g.addColorStop(0.55, '#D8EEF6'); g.addColorStop(0.62, '#E8F4F6'); }
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    G.ellipse(ctx, sunset ? W * 0.68 : W * 0.8, sunset ? 1060 : 620, sunset ? 130 : 90, sunset ? 130 : 90, { fill: sunset ? '#FFD27A' : '#FFF2B0', lw: 4, seed: 501 });
+    G.poly(ctx, [[-50, 1080], [W + 50, 1080], [W + 50, 1300], [-50, 1300]], { fill: sunset ? '#4A5C8C' : '#3E8FB8', lw: 5, seed: 502, hatch: { color: 'rgba(255,255,255,0.18)', gap: 14, angle: 0 } });
+    for (let i = 0; i < 5; i++) G.line(ctx, [[80 + i * 210, 1150 + (i % 2) * 60], [160 + i * 210, 1150 + (i % 2) * 60]], { color: 'rgba(255,255,255,0.7)', lw: 4, seed: 503 + i });
+    G.poly(ctx, [[-50, 1280], [W + 50, 1250], [W + 50, H + 50], [-50, H + 50]], { fill: sunset ? '#C8946A' : '#EBD2A0', lw: 5, seed: 509, hatch: { color: 'rgba(0,0,0,0.08)', gap: 8 } });
+    // an umbrella
+    G.line(ctx, [[160, 1520], [200, 1180]], { color: '#5A4636', lw: 8, seed: 510 });
+    G.poly(ctx, [[40, 1210], [200, 1110], [360, 1210]], { fill: '#D9483B', lw: 5, seed: 511 });
+  }
+  function openingBg(ctx) { if (PLACE === 'holiday') beachBg(ctx); else if (PLACE === 'work') officeBg(ctx); else streetBg(ctx); }
+
   function street(ctx, t) {
-    streetBg(ctx);
+    openingBg(ctx);
     const people = [['a', 130, 85, 0.9], ['b', 560, 70, 0.95], ['c', -150, 70, 0.9]];
     people.forEach(([who, x0, speed, s], i) => {
       const wk = Ch.walk(t, { x0, speed, t0: 0, s });
@@ -139,7 +159,7 @@
     G.line(ctx, [[160, 640], [700, 640]], { color: 'rgba(255,255,255,0.6)', lw: 5, seed: 423 });
     G.poly(ctx, [[-50, GROUND], [W + 50, GROUND], [W + 50, H + 50], [-50, H + 50]], { fill: '#B59B78', lw: 5, seed: 424, hatch: { color: 'rgba(0,0,0,0.12)', gap: 10 } });
   };
-  const BGS = { bus: busBg, car: carBg, park: parkBg, street: (ctx) => streetBg(ctx), office: officeBg, cafe: cafeBg, classroom: classBg };
+  const BGS = { beach: (ctx) => beachBg(ctx), bus: busBg, car: carBg, park: parkBg, street: (ctx) => streetBg(ctx), office: officeBg, cafe: cafeBg, classroom: classBg };
   const MOODS = {
     calm: { eyes: 'normal', mouth: 'flat', look: -0.3 },
     nervous: { eyes: 'normal', mouth: 'wavy', sweat: true, look: 0.5, brows: 'worried' },
@@ -159,6 +179,17 @@
     note(ctx, wk.x, headTop(y, 1.3) - 110, t, { text: '', at: 999 }, { seed: 70, folded: true });
   }
 
+  function revealBg(ctx) {
+    if (PLACE === 'holiday') return beachBg(ctx, true);
+    if (PLACE === 'work') {
+      ctx.fillStyle = '#2C3140'; ctx.fillRect(0, 0, W, H);
+      for (let x = 60; x < W; x += 330) { G.rrect(ctx, x, 380, 260, 420, 6, { fill: '#121628', lw: 5, seed: x + 600 }); for (let k = 0; k < 6; k++) G.rrect(ctx, x + 30 + (k % 3) * 70, 440 + Math.floor(k / 3) * 150, 40, 50, 3, { fill: U.hash(x, k) > 0.5 ? '#F2D58A' : '#20253A', lw: 0, seed: x + k }); }
+      G.line(ctx, [[W / 2 - 120, -50], [W / 2 - 120, 300]], { color: '#1A1420', lw: 5, seed: 610 });
+      G.rrect(ctx, W / 2 - 240, 300, 240, 40, 8, { fill: '#DDE6F0', lw: 4, seed: 611 }); // strip light
+      return;
+    }
+    kitchenBg(ctx);
+  }
   function kitchenBg(ctx) {
     ctx.fillStyle = '#3B3350'; ctx.fillRect(0, 0, W, H);
     G.rrect(ctx, 600, 520, 340, 420, 6, { fill: '#141833', lw: 6, seed: 80 });
@@ -166,21 +197,39 @@
     G.line(ctx, [[W / 2 - 120, -50], [W / 2 - 120, 330]], { color: '#1A1420', lw: 5, seed: 82 });
     G.poly(ctx, [[W / 2 - 210, 410], [W / 2 - 160, 330], [W / 2 - 80, 330], [W / 2 - 30, 410]], { fill: '#C9A15A', lw: 5, seed: 83 });
   }
+  // the light at home sets the tone: warm, bright, cold, sickly green
+  const LIGHT = { tender: ['#FFF1D6', '#C9A9A8', '#2A2238'], funny: ['#FFF6E0', '#E6CFB8', '#4A3A50'], sad: ['#DDE8F2', '#8E9AB4', '#1A1E30'], creepy: ['#E2F0D8', '#7C8C80', '#0C100E'], twist: ['#FFF1D6', '#9A8AA0', '#14101C'], guilty: ['#F2E4D0', '#A89290', '#221C28'] };
   function kitchenLight(ctx) {
     ctx.save(); ctx.globalCompositeOperation = 'multiply';
     const g = ctx.createRadialGradient(W / 2 - 120, 420, 60, W / 2, H * 0.55, H * 0.8);
-    g.addColorStop(0, '#FFF1D6'); g.addColorStop(0.5, '#C9A9A8'); g.addColorStop(1, '#2A2238');
+    const L = LIGHT[S.TONE] || LIGHT.tender;
+    g.addColorStop(0, L[0]); g.addColorStop(0.5, L[1]); g.addColorStop(1, L[2]);
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore();
   }
   function momScene(ctx, t, { zoom = 1, cy = H / 2, look = 0, smile = 0 } = {}) {
     withCam(ctx, W / 2, cy, zoom, () => {
-      kitchenBg(ctx);
+      revealBg(ctx);
       const x = CX, y = 1330, s = 1.5;
-      const eyes = look > 0.5 ? (smile > 0.5 ? 'happy' : 'wide') : 'normal';
-      Ch.person(ctx, { x, y, pose: 'sit', s, style: CAST[S.E.reveal.cast] || CAST.mom, eyes, lookY: look > 0.5 ? -1 : 0.6, mouth: smile > 0.5 ? 'smile' : 'flat', brows: look > 0.5 && smile < 0.5 ? 'up' : 'neutral', blush: smile * 0.8, handL: [x - 150, y - 40], handR: [x + 150, y - 40] });
+      // how they react when they read yours (episode.reveal.react, or the tone's default)
+      const react = S.E.reveal.react || { tender: 'smile', funny: 'laugh', sad: 'cry', creepy: 'stare', twist: 'shock', guilty: 'cry' }[S.TONE] || 'smile';
+      const FACE = {
+        smile: { eyes: 'happy', mouth: 'smile', brows: 'neutral', blush: 0.8 },
+        laugh: { eyes: 'happy', mouth: 'open', brows: 'up', blush: 0.6 },
+        cry: { eyes: 'normal', mouth: 'wavy', brows: 'worried', blush: 0.3 },
+        shock: { eyes: 'wide', mouth: 'o', brows: 'up', blush: 0 },
+        stare: { eyes: 'wide', mouth: 'smirk', brows: 'neutral', blush: 0 },
+      }[react];
+      const after = smile > 0.5 ? FACE : look > 0.5 ? { eyes: 'wide', mouth: 'flat', brows: 'up', blush: 0 } : { eyes: 'normal', mouth: 'flat', brows: 'neutral', blush: 0 };
+      Ch.person(ctx, { x, y, pose: 'sit', s, style: CAST[S.E.reveal.cast] || CAST.mom, ...after, lookY: look > 0.5 ? -1 : 0.6, handL: [x - 150, y - 40], handR: [x + 150, y - 40] });
       // the table in front of her
-      G.rrect(ctx, -60, y - 30, W + 120, 600, 8, { fill: '#6B4A35', lw: 6, seed: 84, hatch: { color: 'rgba(0,0,0,0.2)', gap: 9 } });
-      G.ellipse(ctx, x + 260, y - 40, 60, 22, { fill: '#E9E2D6', lw: 4, seed: 85 }); // a mug
+      if (PLACE === 'holiday') {
+        G.poly(ctx, [[-60, y - 10], [W + 60, y - 40], [W + 60, H + 60], [-60, H + 60]], { fill: '#B98A62', lw: 6, seed: 84, hatch: { color: 'rgba(0,0,0,0.12)', gap: 9 } }); // the sand in front
+        G.rrect(ctx, x - 300, y - 30, 600, 70, 10, { fill: '#3E8FB8', lw: 5, seed: 86 }); // a towel
+      } else {
+        G.rrect(ctx, -60, y - 30, W + 120, 600, 8, { fill: PLACE === 'work' ? '#8A8F9A' : '#6B4A35', lw: 6, seed: 84, hatch: { color: 'rgba(0,0,0,0.2)', gap: 9 } });
+        if (PLACE === 'work') G.rrect(ctx, x - 420, y - 200, 260, 180, 10, { fill: '#1F2433', lw: 5, seed: 87 }); // a laptop
+        G.ellipse(ctx, x + 260, y - 40, 60, 22, { fill: '#E9E2D6', lw: 4, seed: 85 }); // a mug
+      }
       const n = notes.mom;
       note(ctx, x, y - 156 * s - 340, t, n, { seed: 90, size: 50, w: 560, folded: t < n.at });
     });
@@ -209,7 +258,7 @@
 
   function askCard(ctx, t) {
     const a = S.ask;
-    ctx.fillStyle = '#2A2238'; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = { tender: '#2A2238', funny: '#3A2A48', sad: '#1C2236', creepy: '#0C100E', twist: '#14101C', guilty: '#241C2A' }[S.TONE] || '#2A2238'; ctx.fillRect(0, 0, W, H);
     // a few folded notes drifting up, softly
     for (let i = 0; i < 9; i++) {
       const x = 80 + U.hash(i, 1) * (W - 160), sp = 40 + U.hash(i, 2) * 50;
