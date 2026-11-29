@@ -217,7 +217,7 @@
       ctx.save(); ctx.globalAlpha = 0.35; ctx.translate(x, y); ctx.rotate(Math.sin(t + i) * 0.2);
       G.rrect(ctx, -30, -24, 60, 48, 4, { fill: '#F6F0E2', lw: 3, seed: 200 + i }); ctx.restore();
     }
-    const size = 74, lines = wrapLines(ctx, a.q, size, SAFE.w - 100, 'Inter');
+    const size = 70, lines = wrapLines(ctx, a.q, size, SAFE.w - 20, 'Inter');
     const y0 = SAFE.y + SAFE.h * 0.42 - (lines.length - 1) * size * 0.6;
     const p = ease.outBack(clamp((t - a.t) / 0.4), 1.6);
     ctx.save(); ctx.translate(CX, y0); ctx.scale(p, p);
