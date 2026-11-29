@@ -48,15 +48,26 @@
   }
   function note(ctx, x, y, t, n, { s = 1, seed = 1, folded = false, size = 46, w = 420 } = {}) {
     const bob = Math.sin(t * 1.6 + seed) * 10;
-    const open = folded ? 0 : clamp((t - n.at) / 0.4);
-    if (open <= 0.02) { Look.folded(ctx, x, y + bob, { s, seed }); return; }
-    Look.whisper(ctx, n.text, x, y + bob, { w: w * 1.12 * s, size: size * 0.92 * s, label: n.label || 'whisper', pop: open, seed });
+    const open = folded ? 0 : ease.outBack(clamp((t - n.at) / 0.35), 1.8);
+    ctx.save(); ctx.translate(x, y + bob); ctx.scale(s, s); ctx.rotate(Math.sin(t * 0.9 + seed) * 0.04);
+    if (open <= 0.02) {
+      // folded: a small square of paper with a crease
+      G.rrect(ctx, -38, -30, 76, 60, 4, { fill: '#F6F0E2', lw: 4, seed });
+      G.line(ctx, [[-38, 0], [38, 0]], { color: 'rgba(0,0,0,0.25)', lw: 3, seed: seed + 1 });
+    } else {
+      const fam = 'Gochi Hand';
+      const lines = wrapLines(ctx, n.text, size, w - 60, fam);
+      const h = lines.length * size * 1.15 + 50;
+      ctx.scale(open, open);
+      G.tornPaper(ctx, -w / 2, -h / 2, w, h, { fill: '#F6F0E2', seed, tear: 3 });
+      lines.forEach((ln, i) => G.text(ctx, ln, 0, -h / 2 + 30 + size * 0.9 + i * size * 1.15, { size, fam, weight: 400, color: '#2A2320', align: 'center', boil: 0.5 }));
+    }
+    ctx.restore();
   }
   const headTop = (y, s) => y - 470 * s; // roughly the top of a standing person's head
 
   // ---------- backgrounds ----------
-  function streetBg(ctx) { return Look.bg.street(ctx); }
-  function _oldStreetBg(ctx, warm = 0) {
+  function streetBg(ctx, warm = 0) {
     const g = ctx.createLinearGradient(0, 0, 0, H);
     g.addColorStop(0, '#F3C9A4'); g.addColorStop(0.55, '#F8E6CF'); g.addColorStop(1, '#E9D8BF');
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
@@ -70,8 +81,7 @@
 
   // ---------- shots ----------
   // where the episode happens (episode.place): the opening and the ending follow it
-  function beachBg(ctx, sunset = false) { return Look.bg.beach(ctx, sunset); }
-  function _oldBeachBg(ctx, sunset = false) {
+  function beachBg(ctx, sunset = false) {
     const g = ctx.createLinearGradient(0, 0, 0, H);
     if (sunset) { g.addColorStop(0, '#3E2C5C'); g.addColorStop(0.45, '#E0745A'); g.addColorStop(0.62, '#F6B76A'); }
     else { g.addColorStop(0, '#8FC6E8'); g.addColorStop(0.55, '#D8EEF6'); g.addColorStop(0.62, '#E8F4F6'); }
@@ -84,14 +94,12 @@
     G.line(ctx, [[160, 1520], [200, 1180]], { color: '#5A4636', lw: 8, seed: 510 });
     G.poly(ctx, [[40, 1210], [200, 1110], [360, 1210]], { fill: '#D9483B', lw: 5, seed: 511 });
   }
-  const busBg = (ctx) => Look.bg.bus(ctx);
-  const _old_busBg = (ctx) => {
+  const busBg = (ctx) => {
     streetBg(ctx);
     G.rrect(ctx, -80, 820, 1240, 760, 40, { fill: '#E7B23B', lw: 6, seed: 40, hatch: { color: 'rgba(0,0,0,0.12)', gap: 9 } });
     for (let x = 0; x < 1100; x += 260) G.rrect(ctx, x, 880, 220, 200, 12, { fill: '#BFD6E6', lw: 5, seed: 41 + x });
   };
-  const carBg = (ctx) => Look.bg.car(ctx);
-  const _old_carBg = (ctx) => {
+  const carBg = (ctx) => {
     streetBg(ctx);
     G.rrect(ctx, 520, 1180, 620, 260, 60, { fill: '#C2453E', lw: 6, seed: 50, hatch: { color: 'rgba(0,0,0,0.15)', gap: 8 } });
     G.rrect(ctx, 600, 1090, 400, 140, 40, { fill: '#C2453E', lw: 6, seed: 51 });
@@ -100,39 +108,34 @@
     // the dent
     G.line(ctx, [[560, 1260], [600, 1300], [580, 1340], [620, 1370]], { color: '#5E1E1A', lw: 6, seed: 54 });
   };
-  const parkBg = (ctx) => Look.bg.park(ctx);
-  const _old_parkBg = (ctx) => {
+  const parkBg = (ctx) => {
     const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#BFD9E6'); g.addColorStop(1, '#EAF1E2');
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
     for (const [x, r] of [[120, 260], [930, 300]]) { G.rrect(ctx, x - 30, 1000, 60, 520, 10, { fill: '#7A5A40', lw: 5, seed: x }); G.ellipse(ctx, x, 900, r, r * 0.9, { fill: '#5E9A62', lw: 6, seed: x + 1, hatch: { color: 'rgba(0,0,0,0.15)', gap: 9 } }); }
     G.poly(ctx, [[-50, GROUND], [W + 50, GROUND], [W + 50, H + 50], [-50, H + 50]], { fill: '#86B06E', lw: 5, seed: 60, hatch: { color: 'rgba(0,0,0,0.12)', gap: 9 } });
   };
 
-  const officeBg = (ctx) => Look.bg.office(ctx);
-  const _old_officeBg = (ctx) => {
+  const officeBg = (ctx) => {
     ctx.fillStyle = '#DCE3E6'; ctx.fillRect(0, 0, W, H);
     for (let x = 60; x < W; x += 330) G.rrect(ctx, x, 380, 260, 420, 6, { fill: '#BFD6E6', lw: 5, seed: x });
     G.rrect(ctx, -40, 1250, W + 80, 120, 6, { fill: '#8A6E52', lw: 6, seed: 401 });
     G.rrect(ctx, 640, 1080, 260, 180, 10, { fill: '#2F3445', lw: 5, seed: 402 });
     G.poly(ctx, [[-50, GROUND], [W + 50, GROUND], [W + 50, H + 50], [-50, H + 50]], { fill: '#9AA3A8', lw: 5, seed: 403 });
   };
-  const cafeBg = (ctx) => Look.bg.cafe(ctx);
-  const _old_cafeBg = (ctx) => {
+  const cafeBg = (ctx) => {
     ctx.fillStyle = '#E9D2B4'; ctx.fillRect(0, 0, W, H);
     G.rrect(ctx, -40, 1200, W + 80, 360, 6, { fill: '#6B4A35', lw: 6, seed: 411, hatch: { color: 'rgba(0,0,0,0.18)', gap: 9 } });
     for (let x = 80; x < W; x += 250) { G.line(ctx, [[x, -20], [x, 300]], { color: '#2A2320', lw: 4, seed: x }); G.ellipse(ctx, x, 330, 50, 34, { fill: '#F2C14E', lw: 4, seed: x + 1 }); }
     G.rrect(ctx, 120, 520, 820, 300, 10, { fill: '#2F3A33', lw: 6, seed: 412 });
   };
-  const classBg = (ctx) => Look.bg.classroom(ctx);
-  const _old_classBg = (ctx) => {
+  const classBg = (ctx) => {
     ctx.fillStyle = '#E8E1CF'; ctx.fillRect(0, 0, W, H);
     G.rrect(ctx, 80, 420, 920, 520, 10, { fill: '#2F4A3A', lw: 8, seed: 421 });
     G.line(ctx, [[160, 560], [520, 560]], { color: 'rgba(255,255,255,0.6)', lw: 5, seed: 422 });
     G.line(ctx, [[160, 640], [700, 640]], { color: 'rgba(255,255,255,0.6)', lw: 5, seed: 423 });
     G.poly(ctx, [[-50, GROUND], [W + 50, GROUND], [W + 50, H + 50], [-50, H + 50]], { fill: '#B59B78', lw: 5, seed: 424, hatch: { color: 'rgba(0,0,0,0.12)', gap: 10 } });
   };
-  function kitchenBg(ctx) { return Look.bg.kitchen(ctx); }
-  function _oldKitchenBg(ctx) {
+  function kitchenBg(ctx) {
     ctx.fillStyle = '#3B3350'; ctx.fillRect(0, 0, W, H);
     G.rrect(ctx, 600, 520, 340, 420, 6, { fill: '#141833', lw: 6, seed: 80 });
     G.line(ctx, [[770, 520], [770, 940]], { color: '#4A3527', lw: 12, seed: 81 });
@@ -152,8 +155,7 @@
   CAST.neighbour_old = { skin: SK[1], hair: '#E4E0DA', hairStyle: 'bun', outfit: 'dress', shirt: '#D9A13B', bottoms: 'skirt', shorts: '#5A4A30', glasses: 'round' };
 
   // ---------- more places for stories ----------
-  function bedroomBg(ctx) { return Look.bg.bedroom(ctx); }
-  function _oldBedroomBg(ctx) {
+  function bedroomBg(ctx) {
     ctx.fillStyle = '#34304A'; ctx.fillRect(0, 0, W, H);
     G.rrect(ctx, 120, 420, 340, 420, 6, { fill: '#141833', lw: 6, seed: 700 });
     G.line(ctx, [[290, 420], [290, 840]], { color: '#4A3527', lw: 10, seed: 701 });
@@ -161,8 +163,7 @@
     G.rrect(ctx, 540, 1000, 180, 80, 20, { fill: '#D9D6CE', lw: 5, seed: 703 });
     G.poly(ctx, [[-50, GROUND], [W + 50, GROUND], [W + 50, H + 50], [-50, H + 50]], { fill: '#4A3A34', lw: 5, seed: 704 });
   }
-  function doorBg(ctx) { return Look.bg.door(ctx); }
-  function _oldDoorBg(ctx) {
+  function doorBg(ctx) {
     ctx.fillStyle = '#5A5470'; ctx.fillRect(0, 0, W, H);
     for (let y = 100; y < H; y += 70) G.line(ctx, [[-100, y], [W + 100, y + 4]], { color: 'rgba(0,0,0,0.2)', lw: 3, seed: y });
     G.rrect(ctx, W / 2 - 250, 400, 500, 1120, 6, { fill: '#4A3527', lw: 6, seed: 710 });
@@ -212,22 +213,47 @@
       }
     });
     if (b.night && b.place === 'street') { ctx.save(); ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = '#585E92'; ctx.fillRect(0, 0, W, H); ctx.restore(); }
-    if (NIGHT[b.place] || b.night) { ctx.save(); ctx.globalCompositeOperation = 'multiply'; ctx.globalAlpha = S.TONE === 'creepy' ? 0.55 : 0.3; const g = ctx.createRadialGradient(W / 2, H * 0.4, 80, W / 2, H * 0.55, H * 0.8); const L = LIGHT[S.TONE] || LIGHT.twist; g.addColorStop(0, L[0]); g.addColorStop(0.5, L[1]); g.addColorStop(1, L[2]); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore(); }
+    if (NIGHT[b.place] || b.night) { ctx.save(); ctx.globalCompositeOperation = 'multiply'; const g = ctx.createRadialGradient(W / 2, H * 0.4, 80, W / 2, H * 0.55, H * 0.8); const L = LIGHT[S.TONE] || LIGHT.twist; g.addColorStop(0, L[0]); g.addColorStop(0.5, L[1]); g.addColorStop(1, L[2]); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore(); }
   }
   function noteBeat(ctx, t, b) {
-    Look.waves(ctx, t);
-    const k = clamp((t - b.t0 - 0.3) / Math.max(1.2, b.dur - 1.6));
-    withCam(ctx, W / 2, H / 2, lerp(1.0, 1.05, clamp((t - b.t0) / b.dur)), () => {
-      Look.whisper(ctx, b.text, CX, H * 0.47, { w: SAFE.w - 30, size: 74, label: b.label || 'whisper', reveal: k, pop: clamp((t - b.t0) / 0.3), seed: 95 + b.i });
+    ctx.fillStyle = '#2A2238'; ctx.fillRect(0, 0, W, H);
+    const words = b.text.split(' ');
+    const k = clamp((t - b.t0 - 0.3) / Math.max(1.2, b.dur - 1.6)) * words.length;
+    const shown = words.slice(0, Math.ceil(k)).join(' ');
+    withCam(ctx, W / 2, H / 2, lerp(1.0, 1.06, clamp((t - b.t0) / b.dur)), () => {
+      G.tornPaper(ctx, 90, 540, W - 180, 800, { fill: '#F6F0E2', seed: 95 + b.i, tear: 4 });
+      const fam = 'Gochi Hand', size = 84;
+      const lines = wrapLines(ctx, b.text, size, W - 340, fam);
+      let left = shown.length;
+      const y0 = 940 - (lines.length - 1) * size * 0.62;
+      lines.forEach((ln, i) => {
+        const part = ln.slice(0, Math.max(0, left)); left -= ln.length + 1;
+        if (part) G.text(ctx, part, W / 2, y0 + i * size * 1.25, { size, fam, weight: 400, color: '#2A2320', align: 'center', boil: 0.5 });
+      });
+    });
+    kitchenLight(ctx);
+  }
+  function cardBeat(ctx, t, b) {
+    ctx.fillStyle = '#07060B'; ctx.fillRect(0, 0, W, H);
+    const size = 76, lines = wrapLines(ctx, b.text, size, SAFE.w - 80, 'Inter');
+    const y0 = SAFE.y + SAFE.h * 0.42 - (lines.length - 1) * size * 0.6;
+    lines.forEach((ln, i) => {
+      const a = clamp((t - b.t0 - 0.15 - i * 0.35) / 0.3);
+      G.text(ctx, ln, CX, y0 + i * size * 1.2, { size, fam: 'Inter', weight: 800, color: '#F6F0E2', align: 'center', alpha: a, boil: 0 });
     });
   }
-  function cardBeat(ctx, t, b) { Look.endCard(ctx, t, b.text, { t0: b.t0, safe: SAFE }); }
 
   function captions(ctx, t) {
     for (const c of S.captions) {
       if (t < c.t || t >= c.end) continue;
       const a = Math.min(c.t === 0 ? 1 : clamp((t - c.t) / 0.18), clamp((c.end - t) / 0.2));
-      Look.caption(ctx, c.text, { cx: CX, y: SAFE.y + 120, maxW: SAFE.w - 90, alpha: a });
+      const size = 64, lines = wrapLines(ctx, c.text, size, SAFE.w - 120, 'Inter');
+      const y0 = SAFE.y + 110;
+      const bot = y0 + (lines.length - 1) * size * 1.2 + size * 0.6;
+      const gb = ctx.createLinearGradient(0, y0 - 140, 0, bot + 70);
+      gb.addColorStop(0, 'rgba(20,14,28,0)'); gb.addColorStop(0.35, `rgba(20,14,28,${0.55 * a})`); gb.addColorStop(0.75, `rgba(20,14,28,${0.55 * a})`); gb.addColorStop(1, 'rgba(20,14,28,0)');
+      ctx.fillStyle = gb; ctx.fillRect(0, y0 - 140, W, bot - y0 + 210);
+      lines.forEach((ln, i) => G.text(ctx, ln, CX, y0 + i * size * 1.2, { size, fam: 'Inter', weight: 800, color: '#FFFFFF', align: 'center', alpha: a, boil: 0, stroke: 'rgba(20,14,28,0.8)', strokeW: 10 }));
     }
   }
 

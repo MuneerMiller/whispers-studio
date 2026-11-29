@@ -9,8 +9,6 @@
     ['Patrick Hand', 'engine/fonts/PatrickHand-Regular.ttf', '400'],
     ['Gochi Hand', 'engine/fonts/GochiHand-Regular.ttf', '400'],
     // a clean sans for captions, subtitles and UI text that looks the same on every machine
-    ['Newsreader', 'engine/fonts/Newsreader.woff2', '200 800'],
-    ['Instrument Sans', 'engine/fonts/InstrumentSans.woff2', '400 700'],
     ['Inter', 'engine/fonts/Inter-400.ttf', '400'],
     ['Inter', 'engine/fonts/Inter-700.ttf', '700'],
     ['Inter', 'engine/fonts/Inter-800.ttf', '800'],

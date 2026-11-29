@@ -15,4 +15,3 @@ phone/app/local.properties
 *.apk
 films/*/out/
 films/*/episode.js
-films/*/look.js
