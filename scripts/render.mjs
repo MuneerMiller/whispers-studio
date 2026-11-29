@@ -41,6 +41,26 @@ if (post.composition === 'BingoCard') {
   process.exit(0);
 }
 
+// Hand-drawn story films (films/<name>, engine from the MIT-licensed animation-studio plugin). The episode's
+// words go into films/<name>/episode.js; the film draws and scores itself from them. Takes about 6 minutes.
+if (post.composition === 'SecretsFilm') {
+  const dir = path.resolve('films', 'secrets');
+  fs.writeFileSync(path.join(dir, 'episode.js'), `(function(){const E=${JSON.stringify(post.props)};if(typeof module!=='undefined')module.exports=E;else globalThis.EPISODE=E;})();\n`);
+  try {
+    execFileSync('node', ['song.js'], { cwd: dir, stdio: 'inherit', env: { ...process.env, LUFS: '-14' } });
+    execFileSync('node', ['engine/render.js', 'video'], { cwd: dir, stdio: 'inherit' });
+    execFileSync('node', ['engine/render.js', 'mux'], { cwd: dir, stdio: 'inherit' });
+    fs.copyFileSync(path.join(dir, 'out', 'secrets.mp4'), path.resolve('work', `${code}.mp4`));
+  } finally {
+    fs.rmSync(path.join(dir, 'out'), { recursive: true, force: true });
+    fs.rmSync(path.join(dir, 'episode.js'), { force: true });
+  }
+  fs.writeFileSync(path.join('work', `${code}.txt`), post.caption);
+  fs.writeFileSync(path.join('work', `${code}.cover`), String(post.cover_seconds ? post.cover_seconds * 1000 : 29500)); // the note close-up
+  console.log(`rendered work/${code}.mp4 (film)`);
+  process.exit(0);
+}
+
 // Carousels are stills, one JPEG per slide (Instagram only takes JPEG), into work/<code>/.
 if (post.composition === 'MemeCarousel') {
   const dir = path.resolve('work', code);

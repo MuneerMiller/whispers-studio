@@ -13,3 +13,5 @@ phone/app/**/build/
 phone/app/.gradle/
 phone/app/local.properties
 *.apk
+films/*/out/
+films/*/episode.js

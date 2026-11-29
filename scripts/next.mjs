@@ -1,12 +1,15 @@
 // Print the code of the next post for an account: the first queue entry that isn't posted yet.
 //   node scripts/next.mjs stories   ->  ig-fin-01   (prints nothing if the queue is used up)
+//   node scripts/next.mjs brand film   ->  the next story film (igb-sec-01)
 // "Posted" is read from Instagram itself (the account's recent captions), plus log/posts.jsonl if present,
 // so a run doesn't need to push anything back to GitHub to remember what it posted.
 import fs from 'node:fs';
 import { account, ig } from './lib.mjs';
 
 const name = process.argv[2];
-const queue = JSON.parse(fs.readFileSync('plan/queue.json', 'utf8')).filter((p) => p.account === name);
+// Story films have their own lane: `node scripts/next.mjs brand film` gives the next film; without "film" films are skipped.
+const lane = process.argv[3] === 'film';
+const queue = JSON.parse(fs.readFileSync('plan/queue.json', 'utf8')).filter((p) => p.account === name && (p.composition === 'SecretsFilm') === lane);
 const done = new Set((fs.existsSync('log/posts.jsonl') ? fs.readFileSync('log/posts.jsonl', 'utf8').split('\n').filter(Boolean) : []).map((l) => JSON.parse(l).code));
 
 // Compare the start of the caption only, so small changes Instagram makes at the end (hashtags) don't matter.
