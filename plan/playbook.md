@@ -167,6 +167,7 @@ Scout run 2026-11-30 (our 140 posts to 29 Nov, focus on 23–29 Nov; research fr
 
 ## Log of experiments
 Each line gives the date, what was tried and what happened. The scout appends here.
+- 2026-11-30: **music trial.** From the 20:40 run on 30 Nov, every scored post gets one real instrument played quietly (solo piano, or acoustic guitar for nostalgic, hopeful and relatable), with background colours set by the mood. Before that the music was synthesised. Muneer: trial and error it. Compare on 3 Dec and again on 7 Dec: median `avg_watch_s`, `skip_rate` and views for posts published before vs after 2026-11-30 20:40 on each account, and piano vs guitar among the new ones. If a mood or instrument clearly underperforms, change that mood's recipe in `audio/quote_score.js` (one change at a time) and log it here.
 - 2026-11-18: cut from 10 to 3 posts a day per account; queue reordered to the winning formats; losers parked; watch time and skip rate now tracked. Compare median views on 2026-11-25.
 - 2026-11-17: storyboards and the pause challenge introduced. Results pending.
 - 2026-11-17: identity-statement storyboards ("Not everyone who…": ig-sb-09, igb-sb-05). Results pending.

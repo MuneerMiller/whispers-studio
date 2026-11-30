@@ -153,5 +153,5 @@ Read `plan/playbook.md` first and follow its "Right now" section. Write 12 new p
 
 ## 5. Save and report
 1. `node scripts/save.mjs "Run <date> <time>: <what happened>"` saves `log/` and `plan/` to GitHub. If it fails, report the error; don't retry by other means.
-2. On the 07:40 run, also compare the spoken-hook test: median `skip_rate`, `avg_watch_s` and views for posted entries with `"ab": "voice"` against `"ab": "silent"` (match codes in `plan/queue.json` to `log/metrics.json`), and add one line to the report.
+2. On the 07:40 run, also compare the spoken-hook test: median `skip_rate`, `avg_watch_s` and views for posted entries with `"ab": "voice"` against `"ab": "silent"` (match codes in `plan/queue.json` to `log/metrics.json`), and add one line to the report. Also the music trial (plan/playbook.md, log of experiments, 30 Nov): median `avg_watch_s`, `skip_rate` and views for posts published before vs after 2026-11-30 20:40, and solo piano vs guitar after it (the instrument follows `props.music.mood`: nostalgic, hopeful and relatable are guitar). One line.
 3. Report: anything URGENT from comments first; then for each account, the code, format and post link (or why it was skipped), and the number of comments replied to and skipped; whether the queue was refilled; and, on the 07:40 run, the top 3 formats by comments per post. Keep it short.
