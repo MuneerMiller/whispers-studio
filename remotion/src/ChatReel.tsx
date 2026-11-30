@@ -25,7 +25,7 @@ export const chatTimeline = (messages: ChatMsg[]) => {
 };
 export const chatReelMeta = ({props}: {props: ChatReelProps}) => {
   const tl = chatTimeline(props.messages);
-  return {durationInFrames: Math.round((tl[tl.length - 1].end + 3.2) * 30)};
+  return {durationInFrames: Math.round((tl[tl.length - 1].end + 1.6) * 30)};
 };
 
 export const ChatReel: React.FC<ChatReelProps> = ({hook, contact, messages, question, audio}) => {
@@ -70,7 +70,7 @@ export const ChatReel: React.FC<ChatReelProps> = ({hook, contact, messages, ques
           </div>
         )}
       </div>
-      {t >= endAt && (
+      {false && t >= endAt && (
         <AbsoluteFill style={{background: `rgba(0,0,0,${0.75 * q})`, justifyContent: 'center', alignItems: 'center', padding: 80}}>
           <div style={{transform: `scale(${q})`, background: '#f6efe2', borderRadius: 40, padding: '56px 50px', textAlign: 'center'}}>
             <div style={{fontFamily: sans, fontWeight: 700, fontSize: 70, lineHeight: 1.12, color: INK}}>{question}</div>

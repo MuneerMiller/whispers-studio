@@ -40,7 +40,7 @@ for (const p of q) {
     if (!/dramatised story/i.test(p.caption ?? '')) problems.push(`${where}: chat stories must say "Dramatised story" in the caption`);
     if (/\p{Extended_Pictographic}/u.test(JSON.stringify(pr))) problems.push(`${where}: no emoji inside the video text (they don't render); use them in the caption only`);
   }
-  const FICTION = ['ChatReel', 'NotesReel', 'TwistReel', 'VoiceStory', 'SecretsFilm', 'StoryFilm'];
+  const FICTION = ['ChatReel', 'NotesReel', 'TwistReel', 'VoiceStory', 'SecretsFilm', 'StoryFilm', 'SaidReel'];
   if ((FICTION.includes(p.composition) || p.props?.tag) && !/dramatised story/i.test(p.caption ?? '')) problems.push(`${where}: fiction formats must say "Dramatised story." in the caption`);
   if (!FICTION.includes(p.composition) && !p.props?.tag && /dramatised/i.test(p.caption ?? '')) problems.push(`${where}: only chat stories are dramatised; prompt posts must not invent stories`);
   const pr2 = p.props ?? {};
@@ -57,11 +57,18 @@ for (const p of q) {
     if (!HOME.includes(rv.cast) || long(rv.setup, 40) || long(rv.note, 72) || long(rv.after, 45) || long(rv.look, 45)) problems.push(`${where}: film reveal needs cast in ${HOME}, setup (<=40), note (<=72), after (<=45), look (<=45)`);
   }
   // every new post with a music bed gets its own score (Muneer, 30 Nov)
-  if (['TextReel', 'TierList', 'ChatReel', 'TwistReel'].includes(p.composition) && !pr2.voice && !POSTED.has(p.code)) {
+  if (['TextReel', 'TierList', 'ChatReel', 'TwistReel', 'SaidReel'].includes(p.composition) && !pr2.voice && !POSTED.has(p.code)) {
     const MOODS = ['tender', 'ache', 'lonely', 'nostalgic', 'hopeful', 'relatable', 'awkward', 'uneasy', 'longing', 'bold'];
     const mu = pr2.music ?? {};
     if (!MOODS.includes(mu.mood)) problems.push(`${where}: needs props.music.mood, one of ${MOODS} (see RUN.md "Music")`);
     if (mu.ending && !['resolve', 'hang'].includes(mu.ending)) problems.push(`${where}: music.ending is "resolve" or "hang"`);
+  }
+  if (!POSTED.has(p.code) && ['TwistReel', 'TierList'].includes(p.composition)) problems.push(`${where}: no new ${p.composition} (Muneer, 30 Nov: no Guess the ending; tier lists became SaidReel)`);
+  if (p.composition === 'SaidReel') {
+    const e = pr2, long = (s, n) => typeof s !== 'string' || !s.trim() || s.length > n;
+    if (long(e.label, 60)) problems.push(`${where}: SaidReel needs a label (who says it, up to 60 characters)`);
+    if (!Array.isArray(e.lines) || e.lines.length < 3 || e.lines.length > 6 || e.lines.some((l) => long(l, 40))) problems.push(`${where}: SaidReel needs 3-6 ordinary lines, each up to 40 characters`);
+    if (long(e.last, 80)) problems.push(`${where}: SaidReel needs the last line (the one that cuts), up to 80 characters`);
   }
   if (p.composition === 'StoryFilm') {
     const e = pr2, TONES = ['tender', 'funny', 'sad', 'creepy', 'twist', 'guilty', 'mystery'], PLACES = ['street', 'home', 'kitchen', 'bedroom', 'door', 'office', 'cafe', 'park', 'beach', 'sunset', 'classroom', 'bus'];

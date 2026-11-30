@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { saidT } from '../remotion/src/said-timing.mjs';
 
 const code = process.argv[2];
 const queue = JSON.parse(fs.readFileSync('plan/queue.json', 'utf8'));
@@ -81,15 +82,16 @@ if (post.composition === 'MemeCarousel') {
 const audio = `bed-${code}.wav`;
 const audioPath = path.join('remotion', 'public', audio);
 // Chat stories: length comes from the messages (same timing as ChatReel.tsx).
-const chatSeconds = (msgs) => { let t = 1.6; for (const m of msgs) { const at = t + (m.from === 'them' ? 0.9 : 0.35); t = at + Math.min(3.2, 0.9 + m.text.length * 0.045); } return t + 3.2; };
+const chatSeconds = (msgs) => { let t = 1.6; for (const m of msgs) { const at = t + (m.from === 'them' ? 0.9 : 0.35); t = at + Math.min(3.2, 0.9 + m.text.length * 0.045); } return t + 1.6; };
 // Lengths for the other timed templates (same formulas as MoreReels.tsx, plus the 3.2s question card).
 const P = post.props ?? {};
 const lengths = {
   ChatReel: () => chatSeconds(P.messages),
-  TierList: () => 1.3 + P.items.length * 1.25 + 0.6 + 3.2,
-  NotesReel: () => P.lines.reduce((t, l) => t + 0.5 + l.length * 0.05, 1.2) + 1.2 + 3.2,
-  SearchReel: () => 1.4 + P.query.length * 0.07 + 0.4 + P.suggestions.length * 0.55 + 1.8 + 3.2,
-  TwistReel: () => P.setup.reduce((t, l) => t + 1 + l.length * 0.05, 1.4) + 0.3 + 3.3 + 1.6 + P.ending.length * 0.045 + 3.2,
+  TierList: () => 1.3 + P.items.length * 1.25 + 0.6 + 1.6,
+  NotesReel: () => P.lines.reduce((t, l) => t + 0.5 + l.length * 0.05, 1.2) + 1.2 + 1.6,
+  SearchReel: () => 1.4 + P.query.length * 0.07 + 0.4 + P.suggestions.length * 0.55 + 1.8 + 1.6,
+  SaidReel: () => saidT(P.lines).end,
+  TwistReel: () => P.setup.reduce((t, l) => t + 1 + l.length * 0.05, 1.4) + 0.3 + 3.3 + 1.6 + P.ending.length * 0.045 + 1.6,
 };
 // Voice stories: narrate first (Kokoro TTS), then the video length follows the narration.
 let voice = null;

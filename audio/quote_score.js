@@ -92,25 +92,27 @@ const breathIn = turnAt - Math.min(0.5, beat * 0.6);
 const quiet = (t) => t >= breathIn && t < turnAt;
 
 // ---------- before the turn: the progression, played for this mood ----------
+const QUIET = !!M.quiet_before; // ordinary lines first: keep the music almost nothing until the line that cuts
 const preChordAt = (t) => P.pre[Math.floor(t / (bar / 2)) % P.pre.length]; // a chord every half bar: it moves with the words
 for (let t = 0; t < turnAt; t += bar / 2) {
   const c = preChordAt(t), dur = Math.min(bar / 2, turnAt - t);
   // the bed: a soft pad under everything except the brightest moods
-  if (!['relatable', 'awkward', 'bold'].includes(mood)) for (const m of c.slice(1)) addSt(pad, I.padNote(m - 12, dur + 0.4, { cutoff: mood === 'uneasy' ? 700 : 1100, attack: 0.9, release: 1.2, seed: m }), t, 0.035, 0.4);
+  if (!QUIET && !['relatable', 'awkward', 'bold'].includes(mood)) for (const m of c.slice(1)) addSt(pad, I.padNote(m - 12, dur + 0.4, { cutoff: mood === 'uneasy' ? 700 : 1100, attack: 0.9, release: 1.2, seed: m }), t, 0.035, 0.4);
   // the bass note
-  if (mood === 'relatable' || mood === 'awkward') add(low, I.pizz(c[0] + 12), t + jitter(), vel(0.5), 0, 0.15);
+  if (mood === 'relatable') add(low, I.marimba(c[0] + 12, { decay: 0.5 }), t + jitter(), vel(0.4), 0, 0.15);
+  else if (mood === 'awkward') add(low, felt(c[0] + 12, { v: vel(0.6), decay: 0.9 }), t + jitter(), 1, 0, 0.2);
   else if (mood === 'bold') { add(low, I.bass(c[0] + 12, dur * 0.9, { bright: 0.5, sub: 0.8 }), t, 0.32, 0, 0.05); }
   else if (mood !== 'lonely' || t === 0) add(low, felt(c[0], { v: vel(0.85), decay: 3.2 }), t + jitter(), 1, -0.1, 0.35);
   // the figure in the right hand
-  const steps = mood === 'relatable' || mood === 'bold' ? 4 : mood === 'awkward' ? 3 : mood === 'lonely' ? 1 : 2;
+  const steps = QUIET ? 1 : mood === 'relatable' || mood === 'bold' ? 4 : mood === 'awkward' ? 3 : mood === 'lonely' ? 1 : 2;
   for (let k = 0; k < steps; k++) {
     const tt = t + (k * (bar / 2)) / steps + jitter();
     if (tt >= turnAt || quiet(tt)) continue;
     const m = c[1 + ((k + Math.floor(t / bar)) % (c.length - 1))];
     if (mood === 'relatable') add(keys, I.marimba(m, { decay: 0.32 }), tt, vel(0.42), k % 2 ? 0.25 : -0.25, 0.15);
-    else if (mood === 'awkward') add(keys, I.pizz(m), tt + (k === 2 ? beat * 0.25 : 0), vel(0.4), k % 2 ? 0.3 : -0.3, 0.1);
+    else if (mood === 'awkward') add(keys, felt(m + 12, { v: vel(0.45), decay: 0.7, bright: 0.3 }), tt + (k === 2 ? beat * 0.25 : 0), 1, k % 2 ? 0.3 : -0.3, 0.25);
     else if (mood === 'longing') add(keys, I.epiano(m, beat * 1.6, { index: 0.9, decay: 1.6 }), tt, vel(0.26), k % 2 ? 0.2 : -0.2, 0.3);
-    else if (mood === 'uneasy') add(keys, I.pulse(m - 12, beat * 0.35, { duty: 0.3, decay: 0.2 }), tt, vel(0.08), 0, 0.2);
+    else if (mood === 'uneasy') add(keys, felt(m - 12, { v: vel(0.5), decay: 1.4, bright: 0.25 }), tt, 1, 0, 0.35);
     else if (mood === 'bold') add(keys, I.strings(m, beat * 0.4, { attack: 0.01, release: 0.12, bright: 0.8, seed: m }).L, tt, vel(0.12), k % 2 ? 0.3 : -0.3, 0.15);
     else add(keys, felt(m + (mood === 'lonely' ? 12 : 0), { v: vel(mood === 'lonely' ? 0.55 : 0.6), decay: mood === 'lonely' ? 4 : 2.4 }), tt, 1, k % 2 ? 0.2 : -0.15, mood === 'lonely' ? 0.6 : 0.35);
   }
@@ -123,41 +125,41 @@ if (mood === 'nostalgic' || mood === 'longing') perc.addMono(I.vinyl(DUR, { crac
 
 // ---------- the turn: the music moves as the line lands ----------
 const tc = P.turn;
-add(low, mood === 'relatable' || mood === 'awkward' ? I.pizz(tc[0] + 12) : felt(tc[0], { v: 1, decay: 4 }), turnAt, mood === 'relatable' || mood === 'awkward' ? 0.6 : 1.05, 0, 0.5);
+add(low, mood === 'relatable' ? I.marimba(tc[0] + 12, { decay: 0.8 }) : felt(tc[0], { v: 1, decay: 4 }), turnAt, mood === 'relatable' ? 0.5 : 1.05, 0, 0.5);
 tc.slice(1).forEach((m, i) => {
   const tt = turnAt + i * (mood === 'ache' || mood === 'lonely' ? 0.09 : 0.03); // a rolled chord for the sad ones
   if (mood === 'relatable') add(keys, I.marimba(m, { decay: 0.5 }), tt, 0.5, (i - 1) * 0.3, 0.3);
-  else if (mood === 'awkward') add(keys, I.pizz(m), tt, 0.45, (i - 1) * 0.3, 0.3);
+  else if (mood === 'awkward') add(keys, felt(m, { v: 0.6, decay: 2 }), tt, 1, (i - 1) * 0.3, 0.4);
   else if (mood === 'longing') add(keys, I.epiano(m, 2.5, { index: 1.1, decay: 2.4 }), tt, 0.3, (i - 1) * 0.25, 0.45);
   else add(keys, felt(m, { v: 0.85, decay: 4.5 }), tt, 1, (i - 1) * 0.25, 0.5);
 });
+if (QUIET) { add(low, felt(tc[0] - 12, { v: 1, decay: 6 }), turnAt, 0.9, 0, 0.6); for (const m of tc) addSt(top, I.strings(m, DUR - turnAt, { attack: 2.2, release: 1.8, bright: 0.4, seed: m + 11 }), turnAt + 0.2, 0.07, 0.6); }
 // the voice that answers the line: what carries the feeling
 const topNote = tc[tc.length - 1] + 12;
 if (P.top === 'musicbox') [0.35, 0.95, 1.6].forEach((d, i) => add(top, I.musicBox(topNote - [0, 2, 5][i], { decay: 1.8 }), turnAt + d, 0.22, 0.3, 0.6));
 if (P.top === 'strings' || mood === 'ache') for (const m of tc.slice(1)) addSt(top, I.strings(m - 12, DUR - turnAt, { attack: 1.4, release: 1.5, bright: 0.35, seed: m }), turnAt, 0.06, 0.5);
 if (P.top === 'high') add(top, felt(topNote + 12, { v: 0.5, decay: 5 }), turnAt + 0.5, 1, 0.35, 0.9);
-if (P.top === 'pulse') { add(perc, I.subBoom(2.2), turnAt, 0.35, 0, 0.1); for (const m of tc.slice(1)) addSt(top, I.strings(m, DUR - turnAt, { attack: 0.05, release: 1.2, bright: 0.5, seed: m }), turnAt, 0.05, 0.4); }
+if (P.top === 'pulse') { add(perc, I.subBoom(2.2), turnAt, 0.25, 0, 0.1); for (const m of tc.slice(1)) addSt(top, I.strings(m, DUR - turnAt, { attack: 0.05, release: 1.2, bright: 0.5, seed: m }), turnAt, 0.05, 0.4); }
 if (P.top === 'marimba') add(perc, I.woodTick(1.2), turnAt - beat * 0.5, 0.25, 0, 0.1);
-if (P.top === 'pizz') add(perc, I.woodTick(0.9), turnAt + beat, 0.2, 0.2, 0.1);
+
 if (P.top === 'rhodes') echo.addMono(I.epiano(topNote, 1.2, { index: 1.4, decay: 2 }), turnAt + 0.4, 0.2, 0.2);
 if (P.top === 'drums') { perc.addMono(I.kick({ punch: 1.2 }), turnAt, 0.7); perc.addMono(I.crash ? I.crash() : I.subBoom(1.5), turnAt, 0.18); }
 
 // ---------- after the words: resolve (comfort) or hang (leave it open) ----------
 const ec = ending === 'resolve' ? P.resolve : P.hang;
 const endAt = Math.min(Math.max(settleAt, turnAt + bar / 2), DUR - 1.4);
-add(low, mood === 'relatable' || mood === 'awkward' ? I.pizz(ec[0] + 12) : felt(ec[0], { v: 0.9, decay: 5 }), endAt + jitter(), mood === 'relatable' || mood === 'awkward' ? 0.5 : 1, 0, 0.5);
+add(low, mood === 'relatable' ? I.marimba(ec[0] + 12, { decay: 0.8 }) : felt(ec[0], { v: 0.9, decay: 5 }), endAt + jitter(), mood === 'relatable' ? 0.45 : 1, 0, 0.5);
 ec.slice(1).forEach((m, i) => {
   const tt = endAt + 0.06 * i + jitter(8);
   if (mood === 'relatable') add(keys, I.marimba(m, { decay: 0.6 }), tt, 0.42, (i - 1) * 0.3, 0.35);
-  else if (mood === 'awkward') add(keys, I.pizz(m), tt, 0.36, (i - 1) * 0.3, 0.35);
+  else if (mood === 'awkward') add(keys, felt(m, { v: 0.55, decay: 3 }), tt, 1, (i - 1) * 0.3, 0.45);
   else if (mood === 'longing') add(keys, I.epiano(m, 3, { index: 0.8, decay: 3 }), tt, 0.26, (i - 1) * 0.25, 0.5);
   else add(keys, felt(m, { v: 0.7, decay: 5 }), tt, 1, (i - 1) * 0.25, 0.6);
 });
 // the light moods keep a soft groove on the last chord until the fade, so the answer time isn't silent
 if (['relatable', 'awkward'].includes(mood)) for (let t = endAt + bar / 2, k = 0; t < DUR - 0.8; t += beat / 2, k++) {
   const m = ec[1 + (k % (ec.length - 1))];
-  add(keys, mood === 'relatable' ? I.marimba(m, { decay: 0.3 }) : I.pizz(m), t + jitter(), vel(0.22), k % 2 ? 0.25 : -0.25, 0.2);
-  if (k % 4 === 0) add(low, I.pizz(ec[0] + 12), t, 0.3, 0, 0.1);
+  add(keys, mood === 'relatable' ? I.marimba(m, { decay: 0.3 }) : felt(m + 12, { v: vel(0.35), decay: 0.8, bright: 0.3 }), t + jitter(), mood === 'relatable' ? vel(0.22) : 1, k % 2 ? 0.25 : -0.25, 0.2);
 }
 if (ending === 'hang' && !['relatable', 'awkward'].includes(mood)) add(top, felt(ec[ec.length - 1] + 12, { v: 0.35, decay: 6 }), endAt + 1.1, 1, 0.4, 1); // one high note left in the air
 if (!['relatable', 'awkward', 'bold'].includes(mood)) for (const m of ec.slice(1)) addSt(pad, I.padNote(m - 12, DUR - endAt, { cutoff: 900, attack: 0.6, release: 1.5, seed: m + 3 }), endAt, 0.03, 0.5);

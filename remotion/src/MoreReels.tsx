@@ -17,8 +17,9 @@ const pop = (t: number, at: number, d = 0.22) => interpolate(t, [at, at + d], [0
 const fade = (t: number, at: number, d = 0.3) => interpolate(t, [at, at + d], [0, 1], clamp);
 const Bed: React.FC<{audio?: string; volume?: number}> = ({audio, volume = 1}) => (audio ? <Audio src={staticFile(audio)} volume={volume} /> : null);
 
+// Muneer, 30 Nov: no question at the end of a video (it reads as farming). The card draws nothing now.
 const QuestionCard: React.FC<{t: number; at: number; question: string; label?: string}> = ({t, at, question, label}) => {
-  if (t < at) return null;
+  if (t < at || true) return null;
   const q = pop(t, at, 0.35);
   return (
     <AbsoluteFill style={{background: `rgba(0,0,0,${0.7 * fade(t, at)})`, justifyContent: 'center', alignItems: 'center', padding: 80}}>
@@ -35,7 +36,7 @@ export type TierItem = {text: string; tier: 'S' | 'A' | 'B' | 'C' | 'D'};
 export type TierListProps = {title: string; items: TierItem[]; question: string; audio?: string};
 const TIERS = [['S', '#e5626b'], ['A', '#f0956b'], ['B', '#e2b964'], ['C', '#7fd1a8'], ['D', '#5fb3c4']] as const;
 const tierT = (n: number) => ({each: 1.25, start: 1.3, end: 1.3 + n * 1.25 + 0.6});
-export const tierListMeta = ({props}: {props: TierListProps}) => ({durationInFrames: Math.round((tierT(props.items.length).end + 3.2) * 30)});
+export const tierListMeta = ({props}: {props: TierListProps}) => ({durationInFrames: Math.round((tierT(props.items.length).end + 1.6) * 30)});
 export const TierList: React.FC<TierListProps> = ({title, items, question, audio}) => {
   const t = useCurrentFrame() / 30;
   const {each, start, end} = tierT(items.length);
@@ -73,7 +74,7 @@ const notesT = (lines: string[]) => {
   const at = lines.map((l) => { const a = t; t += 0.5 + l.length * 0.05; return a; });
   return {at, end: t + 1.2};
 };
-export const notesReelMeta = ({props}: {props: NotesReelProps}) => ({durationInFrames: Math.round((notesT(props.lines).end + 3.2) * 30)});
+export const notesReelMeta = ({props}: {props: NotesReelProps}) => ({durationInFrames: Math.round((notesT(props.lines).end + 1.6) * 30)});
 export const NotesReel: React.FC<NotesReelProps> = ({title, lines, question, audio}) => {
   const t = useCurrentFrame() / 30;
   const {at, end} = notesT(lines);
@@ -104,7 +105,7 @@ const searchT = (q: string, n: number) => {
   const typed = 1.4 + q.length * 0.07;
   return {typed, sugg: (i: number) => typed + 0.4 + i * 0.55, end: typed + 0.4 + n * 0.55 + 1.8};
 };
-export const searchReelMeta = ({props}: {props: SearchReelProps}) => ({durationInFrames: Math.round((searchT(props.query, props.suggestions.length).end + 3.2) * 30)});
+export const searchReelMeta = ({props}: {props: SearchReelProps}) => ({durationInFrames: Math.round((searchT(props.query, props.suggestions.length).end + 1.6) * 30)});
 export const SearchReel: React.FC<SearchReelProps> = ({hook, query, suggestions, question, audio}) => {
   const t = useCurrentFrame() / 30;
   const {typed, sugg, end} = searchT(query, suggestions.length);
@@ -139,7 +140,7 @@ const twistT = (setup: string[], ending: string) => {
   const reveal = guess + 3.3;
   return {at, guess, reveal, end: reveal + 1.6 + ending.length * 0.045};
 };
-export const twistReelMeta = ({props}: {props: TwistReelProps}) => ({durationInFrames: Math.round((twistT(props.setup, props.ending).end + 3.2) * 30)});
+export const twistReelMeta = ({props}: {props: TwistReelProps}) => ({durationInFrames: Math.round((twistT(props.setup, props.ending).end + 1.6) * 30)});
 export const TwistReel: React.FC<TwistReelProps> = ({hook, setup, ending, question, bg = 'plain', audio}) => {
   const frame = useCurrentFrame();
   const t = frame / 30;

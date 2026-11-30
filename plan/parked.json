@@ -2192,5 +2192,732 @@
     },
     "caption": "a stranger paid for my coffee on my worst day and left a note on the cup \ud83e\udd79 would you pass it on?\n\nDramatised story.\n\n#kindness #wholesome #storytime #payitforward",
     "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "ig-tier-06",
+    "account": "stories",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "'Is it cheating?' moments, ranked",
+      "items": [
+        {
+          "text": "following their ex's mom",
+          "tier": "C"
+        },
+        {
+          "text": "liking an ex's old photo",
+          "tier": "B"
+        },
+        {
+          "text": "a close friends story you're not on",
+          "tier": "B"
+        },
+        {
+          "text": "'goodnight' texts to someone else",
+          "tier": "A"
+        },
+        {
+          "text": "saving someone under a fake name",
+          "tier": "S"
+        },
+        {
+          "text": "a second account you found by accident",
+          "tier": "S"
+        }
+      ],
+      "question": "Wrong tier? Argue below",
+      "music": {
+        "mood": "awkward",
+        "turn_at": 7.55
+      }
+    },
+    "caption": "is it cheating? moments ranked from 'fine' to 'pack your bags'. which tier would you move? send it to the friend who always defends them \ud83d\udc47\n\n#redflags #relationships #cheating #couples",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "ig-twist-03",
+    "account": "stories",
+    "format": "Guess the ending",
+    "content_type": "Dramatised",
+    "composition": "TwistReel",
+    "props": {
+      "hook": "Guess the ending",
+      "setup": [
+        "My roommate always locks her door when she leaves.",
+        "Today she forgot.",
+        "I went in for a charger. Her wall was covered in photos of me..."
+      ],
+      "ending": "...she's been planning my surprise birthday for 4 months. With a spreadsheet. I just ruined it.",
+      "question": "Do you tell her you saw?",
+      "bg": "plain",
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "turn_at": 14.55
+      }
+    },
+    "caption": "my roommate's wall was covered in photos of me\u2026 guess why. do you tell her you saw it?\n\nDramatised story.\n\n#roommates #storytime #surprise #guesstheending",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "ig-tier-07",
+    "account": "stories",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Texts that live in my head rent free, ranked",
+      "items": [
+        {
+          "text": "'haha'",
+          "tier": "C"
+        },
+        {
+          "text": "'wyd' at 2am",
+          "tier": "B"
+        },
+        {
+          "text": "seen, no reply",
+          "tier": "A"
+        },
+        {
+          "text": "'lol ok'",
+          "tier": "A"
+        },
+        {
+          "text": "'we need to talk'",
+          "tier": "S"
+        },
+        {
+          "text": "'ok.' with a full stop",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one ruins your whole day?",
+      "music": {
+        "mood": "relatable",
+        "turn_at": 7.55
+      }
+    },
+    "caption": "texts that live in my head rent free, ranked by how much they ruin my day. which one gets you? send it to the person who sends 'ok.'\n\n#overthinking #texting #relatable #funny",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "ig-twist-04",
+    "account": "stories",
+    "format": "Guess the ending",
+    "content_type": "Dramatised",
+    "composition": "TwistReel",
+    "props": {
+      "hook": "Guess the ending",
+      "setup": [
+        "My dad has kept a locked box in the garage for 20 years.",
+        "Nobody is allowed to touch it.",
+        "Tonight he finally opened it in front of all of us..."
+      ],
+      "ending": "...every drawing I ever made him, labelled with my age. Even the terrible ones. Especially those.",
+      "question": "Did you guess it?",
+      "bg": "plain",
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "turn_at": 14.95
+      }
+    },
+    "caption": "my dad kept a locked box in the garage for 20 years and nobody was allowed near it. guess what was inside. send it to your dad \ud83e\udd0d\n\nDramatised story.\n\n#dads #family #wholesome #guesstheending",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "ig-tier-08",
+    "account": "stories",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Things I swore I'd stop doing this year, ranked by how badly I failed",
+      "items": [
+        {
+          "text": "drinking more water",
+          "tier": "C"
+        },
+        {
+          "text": "sleeping at a normal time",
+          "tier": "B"
+        },
+        {
+          "text": "buying things at 2am",
+          "tier": "A"
+        },
+        {
+          "text": "saying 'I'm fine'",
+          "tier": "A"
+        },
+        {
+          "text": "checking their profile",
+          "tier": "S"
+        },
+        {
+          "text": "'on my way' from bed",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one did you actually quit?",
+      "music": {
+        "mood": "relatable",
+        "turn_at": 7.55
+      }
+    },
+    "caption": "things i swore i'd stop doing this year, ranked by how badly i failed. which one did you actually quit? send it to the friend who's still 'on the way'\n\n#newyearsresolutions #relatable #yearend #funny",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "ig-tier-02",
+    "account": "stories",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Texting habits, ranked by how annoying they are",
+      "items": [
+        {
+          "text": "Replying 'k'",
+          "tier": "S"
+        },
+        {
+          "text": "5 minute voice notes",
+          "tier": "A"
+        },
+        {
+          "text": "'lol' and nothing else",
+          "tier": "B"
+        },
+        {
+          "text": "Double texting",
+          "tier": "C"
+        },
+        {
+          "text": "Using full stops.",
+          "tier": "D"
+        }
+      ],
+      "question": "Wrong tier? Fix it below",
+      "music": {
+        "mood": "relatable",
+        "turn_at": 6.3
+      }
+    },
+    "caption": "Texting habits, ranked by how annoying they are. Wrong tier? Fix it below \ud83d\udc47\n\n#relatable #dating #relationships #funny #whispers",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "igb-tier-09",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Things that are hard to say, ranked by how hard",
+      "items": [
+        {
+          "text": "'I need help'",
+          "tier": "A"
+        },
+        {
+          "text": "'I was wrong'",
+          "tier": "A"
+        },
+        {
+          "text": "'I'm not okay'",
+          "tier": "S"
+        },
+        {
+          "text": "'I miss you'",
+          "tier": "B"
+        },
+        {
+          "text": "'I'm proud of you'",
+          "tier": "B"
+        },
+        {
+          "text": "'No'",
+          "tier": "C"
+        }
+      ],
+      "question": "Which one is hardest for you?",
+      "music": {
+        "mood": "ache",
+        "ending": "hang",
+        "turn_at": 7.55
+      }
+    },
+    "caption": "things that are hard to say out loud, ranked by how hard they are. which one would you move up? send it to someone you need to say one to \ud83e\udd0d\n\n#honesty #feelings #friendship #relationships",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "igb-tier-10",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Texts that fix a bad day, ranked",
+      "items": [
+        {
+          "text": "a meme with no context",
+          "tier": "C"
+        },
+        {
+          "text": "'how did it go?'",
+          "tier": "B"
+        },
+        {
+          "text": "'thinking of you'",
+          "tier": "A"
+        },
+        {
+          "text": "'I'm outside'",
+          "tier": "A"
+        },
+        {
+          "text": "'I'm proud of you'",
+          "tier": "S"
+        },
+        {
+          "text": "'I saw this and thought of you'",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one do you need today?",
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "turn_at": 7.55
+      }
+    },
+    "caption": "texts that can fix a whole bad day, ranked. which one do you need today? send the S tier one to someone right now \ud83e\udd0d\n\n#friendship #kindness #texting #wholesome",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "igb-tier-11",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Things I stopped doing this year, ranked by how much lighter I feel",
+      "items": [
+        {
+          "text": "checking who viewed my story",
+          "tier": "C"
+        },
+        {
+          "text": "saying yes to every plan",
+          "tier": "B"
+        },
+        {
+          "text": "explaining myself twice",
+          "tier": "A"
+        },
+        {
+          "text": "chasing people who don't text back",
+          "tier": "A"
+        },
+        {
+          "text": "waiting to feel 'ready'",
+          "tier": "S"
+        },
+        {
+          "text": "apologising for having feelings",
+          "tier": "S"
+        }
+      ],
+      "question": "What did you stop doing?",
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "turn_at": 7.55
+      }
+    },
+    "caption": "things i stopped doing this year, ranked by how much lighter i feel. what did you stop doing? send it to the friend who helped you stop \ud83e\udd0d\n\n#selfgrowth #lettinggo #yearend #healing",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "igb-tier-12",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Apologies, ranked by how much they actually fix",
+      "items": [
+        {
+          "text": "'sorry you feel that way'",
+          "tier": "D"
+        },
+        {
+          "text": "'my bad'",
+          "tier": "C"
+        },
+        {
+          "text": "a long text at 3am",
+          "tier": "B"
+        },
+        {
+          "text": "'I'm sorry, I was wrong'",
+          "tier": "A"
+        },
+        {
+          "text": "showing up to say it",
+          "tier": "S"
+        },
+        {
+          "text": "changing what you did",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one have you never had?",
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "turn_at": 7.55
+      }
+    },
+    "caption": "apologies, ranked by how much they actually fix. which one have you never had? send it to someone who owes you the S tier \ud83d\udc47\n\n#apology #relationships #honesty #friendship",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "igb-tier-13",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Small kindnesses from strangers, ranked",
+      "items": [
+        {
+          "text": "holding the lift",
+          "tier": "C"
+        },
+        {
+          "text": "'you dropped this'",
+          "tier": "B"
+        },
+        {
+          "text": "letting you go first in the queue",
+          "tier": "B"
+        },
+        {
+          "text": "telling you your tag is out",
+          "tier": "A"
+        },
+        {
+          "text": "a compliment out of nowhere",
+          "tier": "S"
+        },
+        {
+          "text": "a smile on a really bad day",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one made your year?",
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "turn_at": 7.55
+      }
+    },
+    "caption": "small kindnesses from strangers, ranked by how long they stayed with you. which one made your year? send it to someone who does these \ud83e\udd0d\n\n#kindness #wholesome #strangers #smallthings",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "igb-tier-14",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "December plans, ranked by how likely we are to do them",
+      "items": [
+        {
+          "text": "start the gym before January",
+          "tier": "D"
+        },
+        {
+          "text": "finally reply to everyone",
+          "tier": "D"
+        },
+        {
+          "text": "sort out my sleep",
+          "tier": "C"
+        },
+        {
+          "text": "see the friends I keep saying I'll see",
+          "tier": "B"
+        },
+        {
+          "text": "call my grandparents more",
+          "tier": "A"
+        },
+        {
+          "text": "rest without feeling guilty",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one are you actually doing?",
+      "music": {
+        "mood": "relatable",
+        "turn_at": 7.55
+      }
+    },
+    "caption": "december plans, ranked by how likely we are to actually do them. which one are you doing for real? send it to the friend you keep saying you'll see\n\n#december #relatable #yearend #friendship",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "igb-tier-15",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Reasons to text someone you miss, ranked",
+      "items": [
+        {
+          "text": "you heard 'your' song",
+          "tier": "C"
+        },
+        {
+          "text": "you passed 'your' place",
+          "tier": "B"
+        },
+        {
+          "text": "you saw an old photo",
+          "tier": "B"
+        },
+        {
+          "text": "they crossed your mind for no reason",
+          "tier": "A"
+        },
+        {
+          "text": "life is short",
+          "tier": "S"
+        },
+        {
+          "text": "they're probably missing you too",
+          "tier": "S"
+        }
+      ],
+      "question": "Who did you think of?",
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "turn_at": 7.55
+      }
+    },
+    "caption": "reasons to text someone you miss, ranked. you thought of someone just now, didn't you? send it to them \ud83e\udd0d\n\n#missingyou #friendship #feelings #texting",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "igb-tier-04",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "Tier list",
+    "composition": "TierList",
+    "props": {
+      "title": "Small wins, ranked by how good they feel",
+      "items": [
+        {
+          "text": "green lights all the way home",
+          "tier": "D"
+        },
+        {
+          "text": "money in an old jacket",
+          "tier": "C"
+        },
+        {
+          "text": "your bed after a long day",
+          "tier": "B"
+        },
+        {
+          "text": "someone knows your usual order",
+          "tier": "A"
+        },
+        {
+          "text": "laughing until you cry",
+          "tier": "S"
+        }
+      ],
+      "question": "What's your S tier small win?",
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "turn_at": 6.3
+      }
+    },
+    "caption": "small wins, ranked by how good they feel. what's your S tier small win, and why? \ud83d\udc47\n\n#smallwins #goodvibes #wholesome #relatable",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "igb-tier-05",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "Tier list",
+    "composition": "TierList",
+    "props": {
+      "title": "First-date green flags, ranked",
+      "items": [
+        {
+          "text": "asks one question back",
+          "tier": "D"
+        },
+        {
+          "text": "shows up on time",
+          "tier": "C"
+        },
+        {
+          "text": "kind to the waiter",
+          "tier": "B"
+        },
+        {
+          "text": "remembers what you said earlier",
+          "tier": "A"
+        },
+        {
+          "text": "makes you feel safe being weird",
+          "tier": "S"
+        }
+      ],
+      "question": "What's missing from S tier?",
+      "music": {
+        "mood": "longing",
+        "ending": "resolve",
+        "turn_at": 6.3
+      }
+    },
+    "caption": "first-date green flags, ranked. what's missing from S tier? tell us why \ud83d\udc47\n\n#greenflags #dating #firstdate #relationships",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "igb-tier-06",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "Tier list",
+    "composition": "TierList",
+    "props": {
+      "title": "Ways to make up after a fight, ranked",
+      "items": [
+        {
+          "text": "'whatever.'",
+          "tier": "D"
+        },
+        {
+          "text": "acting like nothing happened",
+          "tier": "C"
+        },
+        {
+          "text": "sending a funny meme",
+          "tier": "B"
+        },
+        {
+          "text": "'can we start over?'",
+          "tier": "A"
+        },
+        {
+          "text": "a hug mid-sentence",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one works on you?",
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "turn_at": 6.3
+      }
+    },
+    "caption": "ways to make up after a fight, ranked. which one actually works on you, and why? \ud83d\udc47\n\n#relationships #makeup #communication #wholesome",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "igb-tier-07",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "Tier list",
+    "composition": "TierList",
+    "props": {
+      "title": "Friend group roles, ranked",
+      "items": [
+        {
+          "text": "never replies in the chat",
+          "tier": "D"
+        },
+        {
+          "text": "always '5 minutes away'",
+          "tier": "C"
+        },
+        {
+          "text": "the group photographer",
+          "tier": "B"
+        },
+        {
+          "text": "plans every trip",
+          "tier": "A"
+        },
+        {
+          "text": "checks on everyone quietly",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one are you? Be honest",
+      "music": {
+        "mood": "relatable",
+        "turn_at": 6.3
+      }
+    },
+    "caption": "friend group roles, ranked. which one are you, be honest? send it to your S tier friend \ud83e\udd0d\n\n#friendgroup #friendship #bestfriend #relatable",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
+  },
+  {
+    "code": "ig-tier-05",
+    "account": "stories",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Excuses for not replying, ranked by how believable they are",
+      "items": [
+        {
+          "text": "'My phone died' (for 3 days)",
+          "tier": "D"
+        },
+        {
+          "text": "'Didn't see it' (posted a story)",
+          "tier": "D"
+        },
+        {
+          "text": "'I've been so busy'",
+          "tier": "C"
+        },
+        {
+          "text": "'I replied in my head'",
+          "tier": "B"
+        },
+        {
+          "text": "'I fell asleep'",
+          "tier": "A"
+        },
+        {
+          "text": "'I needed time to think'",
+          "tier": "S"
+        }
+      ],
+      "question": "Wrong tier? Argue below",
+      "music": {
+        "mood": "relatable",
+        "turn_at": 7.55
+      }
+    },
+    "caption": "excuses for not replying to texts, ranked by how believable they are. which one is yours? send it to the worst replier you know \ud83d\udc47\n\n#texting #leftonread #friends #funny",
+    "parked_reason": "Muneer 30 Nov: no Guess the ending; tier lists replaced by 'things they say' (SaidReel)"
   }
 ]
