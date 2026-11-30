@@ -10,7 +10,7 @@ import {EscapeRing, BallDrop, Spiro} from './Backgrounds';
 // rankings and "red flag or fair enough". Every one asks the viewer for an answer in the comments.
 export type TextReelProps = {
   layout: 'question' | 'finish' | 'choice' | 'rank' | 'flag' | 'scale';
-  bg: 'gradient' | 'ring' | 'drop' | 'spiro';
+  bg: 'plain' | 'gradient' | 'ring' | 'drop' | 'spiro';
   kicker?: string;
   title: string;
   items?: string[];
@@ -43,14 +43,20 @@ const Brand: React.FC = () => (
 export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, items = [], cta, seconds = 10, seed = 0, audio}) => {
   const frame = useCurrentFrame();
   const t = frame / 30;
-  const busy = bg !== 'gradient'; // physics backgrounds fill the lower half, so text sits in the top half with an outline
+  const busy = bg === 'ring' || bg === 'drop' || bg === 'spiro'; // physics backgrounds fill the lower half, so text sits in the top half with an outline
+  // 'plain' (Muneer, 30 Nov: just the text): no animation behind it; the movement is the words arriving one by one
+  // (the first three are there on frame 0, so the hook reads at once), plus a slow push-in.
+  const plain = bg === 'plain';
+  const shownWords = plain && layout !== 'finish' ? Math.min(title.split(' ').length, 3 + Math.floor(t * 5)) : Infinity;
+  const push = plain ? interpolate(t, [0, seconds], [1, 1.06]) : 1;
   const [a, b] = HUES[seed % HUES.length];
   const grad = `radial-gradient(60% 45% at ${30 + 20 * Math.sin(t * 0.5)}% ${35 + 10 * Math.cos(t * 0.4)}%, ${a} 0%, transparent 70%), radial-gradient(60% 45% at ${70 - 20 * Math.sin(t * 0.45)}% ${70 + 10 * Math.sin(t * 0.35)}%, ${b} 0%, transparent 70%), ${INK}`;
   const ctaAt = Math.max(2.5, seconds - 3.2);
   const titleSize = title.length > 60 ? 74 : title.length > 36 ? 88 : 104;
 
   // finish-the-sentence: the sentence types itself out, with a blinking cursor at the end
-  const typed = layout === 'finish' ? title.slice(0, Math.floor(interpolate(t, [0.3, 0.3 + title.length * 0.045], [Math.min(14, title.length), title.length], clamp))) : title;
+  const typed0 = layout === 'finish' ? title.slice(0, Math.floor(interpolate(t, [0.3, 0.3 + title.length * 0.045], [Math.min(14, title.length), title.length], clamp))) : title;
+  const typed = Number.isFinite(shownWords) ? title.split(' ').slice(0, shownWords).join(' ') : typed0;
   const cursor = layout === 'finish' && Math.floor(t * 2) % 2 === 0;
 
   return (
@@ -59,7 +65,7 @@ export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, it
       {bg === 'ring' && <EscapeRing frame={frame} />}
       {bg === 'drop' && <BallDrop frame={frame} />}
       {bg === 'spiro' && <Spiro frame={frame} />}
-      <AbsoluteFill style={{padding: busy ? '150px 80px 0' : '0 90px', justifyContent: busy ? 'flex-start' : 'center'}}>
+      <AbsoluteFill style={{padding: busy ? '150px 80px 0' : '0 90px', justifyContent: busy ? 'flex-start' : 'center', transform: `scale(${push})`}}>
         <div style={{marginTop: 0, fontFamily: serif, fontWeight: 500, fontSize: titleSize, lineHeight: 1.08, color: PAPER, ...(busy ? stroke : {})}}>
           {typed}{layout === 'finish' && <span style={{opacity: cursor ? 1 : 0, color: BRASS}}>|</span>}
         </div>

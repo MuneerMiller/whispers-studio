@@ -130,7 +130,7 @@ export const SearchReel: React.FC<SearchReelProps> = ({hook, query, suggestions,
 };
 
 // ---------- Guess the ending: a short story setup, 3-2-1, then the twist (always fiction) ----------
-export type TwistReelProps = {hook: string; setup: string[]; ending: string; question: string; bg?: 'ring' | 'drop' | 'spiro'; audio?: string};
+export type TwistReelProps = {hook: string; setup: string[]; ending: string; question: string; bg?: 'plain' | 'ring' | 'drop' | 'spiro'; audio?: string};
 const twistT = (setup: string[], ending: string) => {
   let t = 1.4;
   const at = setup.map((l) => { const a = t; t += 1 + l.length * 0.05; return a; });
@@ -139,7 +139,7 @@ const twistT = (setup: string[], ending: string) => {
   return {at, guess, reveal, end: reveal + 1.6 + ending.length * 0.045};
 };
 export const twistReelMeta = ({props}: {props: TwistReelProps}) => ({durationInFrames: Math.round((twistT(props.setup, props.ending).end + 3.2) * 30)});
-export const TwistReel: React.FC<TwistReelProps> = ({hook, setup, ending, question, bg = 'ring', audio}) => {
+export const TwistReel: React.FC<TwistReelProps> = ({hook, setup, ending, question, bg = 'plain', audio}) => {
   const frame = useCurrentFrame();
   const t = frame / 30;
   const {at, guess, reveal, end} = twistT(setup, ending);
@@ -173,9 +173,9 @@ export const TwistReel: React.FC<TwistReelProps> = ({hook, setup, ending, questi
 
 // ---------- Voice story: a narrated dramatised story with big word-by-word captions ----------
 export type Word = {w: string; s: number; e: number};
-export type VoiceStoryProps = {hook: string; words: Word[]; question: string; bg?: 'ring' | 'drop' | 'spiro'; audio?: string; duration?: number};
+export type VoiceStoryProps = {hook: string; words: Word[]; question: string; bg?: 'plain' | 'ring' | 'drop' | 'spiro'; audio?: string; duration?: number};
 export const voiceStoryMeta = ({props}: {props: VoiceStoryProps}) => ({durationInFrames: Math.round(((props.duration ?? (props.words.at(-1)?.e ?? 10)) + 3.4) * 30)});
-export const VoiceStory: React.FC<VoiceStoryProps> = ({hook, words, question, bg = 'drop', audio, duration}) => {
+export const VoiceStory: React.FC<VoiceStoryProps> = ({hook, words, question, bg = 'plain', audio, duration}) => {
   const frame = useCurrentFrame();
   const t = frame / 30;
   const endAt = (duration ?? words.at(-1)?.e ?? 10) + 0.3;

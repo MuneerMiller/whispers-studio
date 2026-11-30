@@ -126,7 +126,7 @@ Read `plan/playbook.md` first and follow its "Right now" section. Write 12 new p
   - **Stories:** rotate through all formats, never the same format twice in a row. Favour fiction with a twist (text story, guess the ending, voice story), meme carousels, tier lists and bingo, then hot takes, POV and deep questions.
   - **Brand:** warmer. Carousels, bingo, tier lists, unsent notes to a younger self, deep questions and POV.
   - Plain prompt posts last.
-- **Backgrounds:** use `ring` (best: about 35–45% skip). `drop` lost 50–64% in the first seconds, so use it only as an occasional test. Never use `gradient`: it's a still image, and 80% of viewers swiped away within 2 seconds (18 Nov numbers). `ring` kept the most viewers.
+- **Backgrounds (Muneer, 30 Nov):** just the text. Use `plain` for every text format: no ball, ring or spiro animations behind it (the validator rejects them). `plain` keeps movement from the first second with the words arriving one by one and a slow push-in, because a fully still card lost 80% of viewers in 2 seconds on 18 Nov. Never use `gradient`. Wherever older rules below say `ring`, read `plain`.
 - **Writing:**
   - Questions people can answer in one second (A or B, a number, one word) and topics they'll argue about: dating, friendships, family, work, money habits, guilty habits, petty behaviour, social etiquette.
   - Stories can be cheeky and spicy, within Instagram's rules. Brand is warmer: kindness, honesty, growth, nostalgia, small wins.
