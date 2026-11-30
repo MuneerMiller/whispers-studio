@@ -14,20 +14,36 @@ const WAVES = [
 ];
 // the app's ink waves, a little brighter so they read on a phone
 const COLORS = ['#2a3866', '#33427a', '#4a3a6a', '#5a4a2e'];
+// One palette per mood (Muneer, 30 Nov: "for different moods, change the background colors"): four wave colours and
+// the ink behind them. Same waves, same motion; only the light changes. Keyed by props.music.mood.
+export const MOODS: Record<string, {waves: string[]; ink: string}> = {
+  tender:    {waves: ['#6b3550', '#7a4560', '#5e3a5e', '#7a5a3a'], ink: '#120a10'}, // warm rose
+  ache:      {waves: ['#1e2c66', '#26387a', '#33306a', '#1e3a5a'], ink: '#05070f'}, // cold deep blue
+  lonely:    {waves: ['#33404f', '#3c4a5c', '#444c5e', '#2e3a48'], ink: '#07090c'}, // grey blue, almost colourless
+  nostalgic: {waves: ['#6a4f2c', '#7a5c34', '#5a4030', '#80603a'], ink: '#100b06'}, // old photo amber
+  hopeful:   {waves: ['#1f6060', '#2a706a', '#7a6630', '#3a705e'], ink: '#051110'}, // first light, teal and gold
+  relatable: {waves: ['#4e3e86', '#5e4e96', '#844e66', '#5e5a34'], ink: '#0c0916'}, // easy violet and coral
+  awkward:   {waves: ['#64622c', '#526234', '#725634', '#424e3e'], ink: '#0d0d07'}, // mustard and olive
+  uneasy:    {waves: ['#1e3c2c', '#284c34', '#4e2228', '#1c2e28'], ink: '#040a07'}, // sick green, a vein of red
+  longing:   {waves: ['#502e74', '#603a84', '#743e64', '#3e3270'], ink: '#0c0614'}, // dusk violet
+  bold:      {waves: ['#862e2e', '#963e24', '#742c3e', '#865e24'], ink: '#120505'}, // crimson and ember
+};
+export const moodInk = (mood?: string) => (mood && MOODS[mood] ? MOODS[mood].ink : '#0a0d18');
 const W = 1080, H = 1920, STEPS = 60, STEPS_PER_SECOND = 144;
 
 const waveY = (xn: number, wv: typeof WAVES[number], wt: number) =>
   wv.yOffset * H - xn * H * 0.2 + Math.sin(xn * wv.freq + wt * 0.6) * H * wv.amp + Math.sin(xn * wv.freq * 1.7 + wt * 0.4 + 1.1) * H * wv.amp * 0.45
   + Math.sin(xn * wv.freq * 3.1 + wt * 0.85 + 2.3) * H * wv.amp * 0.2 + Math.cos(xn * wv.freq * 0.6 + wt * 0.25) * H * wv.amp * 0.3;
 
-export const Waves: React.FC<{frame: number; strength?: number}> = ({frame, strength = 1}) => {
+export const Waves: React.FC<{frame: number; strength?: number; mood?: string}> = ({frame, strength = 1, mood}) => {
   const t = frame / 30;
+  const PAL = mood && MOODS[mood] ? MOODS[mood].waves : COLORS;
   const paths: React.ReactNode[] = [];
   WAVES.forEach((wv, i) => {
     const wt = i * 1.4 + t * STEPS_PER_SECOND * wv.speed;
     const op = 0.15 + wv.perspective * 0.45 + (0.5 + 0.5 * Math.sin(wt * 0.22 + i * 1.9)) * 0.35;
     const halfW = H * (0.06 + wv.scale * 0.1);
-    const col = COLORS[wv.colorIdx % COLORS.length];
+    const col = PAL[wv.colorIdx % PAL.length];
     for (const [wm, a] of [[7, 0.018], [5, 0.04], [3, 0.08], [1.6, 0.16], [0.7, 0.28]] as const) {
       let d = '';
       for (let k = 0; k <= STEPS; k++) { const xn = k / STEPS, ps = 0.7 + 0.3 * wv.perspective + xn * 0.15; d += `${k ? 'L' : 'M'}${(xn * (W + 200) - 100).toFixed(1)},${(waveY(xn, wv, wt) - halfW * wm * ps).toFixed(1)}`; }

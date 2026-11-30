@@ -5,7 +5,7 @@ import '@fontsource/newsreader/500-italic.css';
 import '@fontsource/instrument-sans/500.css';
 import '@fontsource/instrument-sans/700.css';
 import {EscapeRing, BallDrop, Spiro} from './Backgrounds';
-import {Waves} from './Waves';
+import {Waves, moodInk} from './Waves';
 
 // Text formats with no voice and no invented whispers: questions, finish-the-sentence, this-or-that,
 // rankings and "red flag or fair enough". Every one asks the viewer for an answer in the comments.
@@ -19,6 +19,7 @@ export type TextReelProps = {
   seconds?: number;
   seed?: number;
   audio?: string;
+  music?: {mood?: string};
 };
 
 export const textReelMetadata: CalculateMetadataFunction<TextReelProps> = ({props}) => ({durationInFrames: Math.round((props.seconds ?? 10) * 30)});
@@ -42,7 +43,8 @@ const Brand: React.FC = () => (
   </div>
 );
 
-export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, items = [], cta, seconds = 10, seed = 0, audio}) => {
+export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, items = [], cta, seconds = 10, seed = 0, audio, music}) => {
+  const mood = music?.mood;
   const frame = useCurrentFrame();
   const t = frame / 30;
   const busy = bg === 'ring' || bg === 'drop' || bg === 'spiro'; // physics backgrounds fill the lower half, so text sits in the top half with an outline
@@ -62,9 +64,9 @@ export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, it
   const cursor = layout === 'finish' && Math.floor(t * 2) % 2 === 0;
 
   return (
-    <AbsoluteFill style={{background: grad}}>
+    <AbsoluteFill style={{background: plain ? moodInk(mood) : grad}}>
       {audio && <Audio src={staticFile(audio)} />}
-      {plain && <Waves frame={frame} />}
+      {plain && <Waves frame={frame} mood={mood} />}
       {bg === 'ring' && <EscapeRing frame={frame} />}
       {bg === 'drop' && <BallDrop frame={frame} />}
       {bg === 'spiro' && <Spiro frame={frame} />}

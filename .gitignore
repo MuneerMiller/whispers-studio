@@ -17,3 +17,5 @@ films/*/out/
 films/*/episode.js
 films/secrets/scenes.js
 films/story/scenes.js
+audio/.samples/
+audio/.vsco/
