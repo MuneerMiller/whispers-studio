@@ -1254,5 +1254,943 @@
     },
     "caption": "replying fast isn't desperate. are you a 2-minute replier or a wait-3-hours one? be honest \ud83d\udc47\n\n#texting #dating #relatable #unpopularopinion",
     "parked_reason": "24 Nov: storyboard skip 72%/2.4s watch; brand hot takes and unpopular opinions 75% skip"
+  },
+  {
+    "code": "ig-box-01",
+    "account": "stories",
+    "format": "Story series",
+    "content_type": "Story",
+    "composition": "StoryFilm",
+    "series": "The Post Box",
+    "part": 1,
+    "props": {
+      "tone": "mystery",
+      "beats": [
+        {
+          "kind": "scene",
+          "place": "street",
+          "caption": "There's an old post box on your street. Nobody uses it.",
+          "postbox": "center",
+          "night": true,
+          "dur": 4.2
+        },
+        {
+          "kind": "scene",
+          "place": "street",
+          "caption": "One night, you write a secret and post it.",
+          "cast": [
+            {
+              "who": "you",
+              "mood": "nervous",
+              "at": 0.3
+            }
+          ],
+          "postbox": "right",
+          "night": true
+        },
+        {
+          "kind": "note",
+          "text": "I don't think anyone here would notice if I moved away."
+        },
+        {
+          "kind": "scene",
+          "place": "bedroom",
+          "caption": "You go to sleep. You forget about it.",
+          "cast": [
+            {
+              "who": "you",
+              "mood": "calm"
+            }
+          ]
+        },
+        {
+          "kind": "scene",
+          "place": "door",
+          "caption": "In the morning, there's a note taped to your door.",
+          "paper": {
+            "text": "I would notice.",
+            "at": "door"
+          },
+          "dur": 4.4
+        },
+        {
+          "kind": "scene",
+          "place": "door",
+          "caption": "Nobody saw you post it.",
+          "cast": [
+            {
+              "who": "you",
+              "mood": "scared"
+            }
+          ]
+        },
+        {
+          "kind": "scene",
+          "place": "street",
+          "caption": "So that night, you post another one.",
+          "cast": [
+            {
+              "who": "you",
+              "mood": "nervous",
+              "at": 0.3
+            }
+          ],
+          "postbox": "right",
+          "night": true
+        },
+        {
+          "kind": "note",
+          "text": "Who are you?",
+          "dur": 3.4
+        },
+        {
+          "kind": "card",
+          "text": "The reply was on your door before you got home.",
+          "dur": 3.8
+        }
+      ]
+    },
+    "caption": "there's a post box on your street that nobody uses. you post a secret in it, and the next morning someone answers. part 1 of 4. Dramatised story.\n\n#mystery #storytime #animation #secrets #series",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "ig-box-02",
+    "account": "stories",
+    "format": "Story series",
+    "content_type": "Story",
+    "composition": "StoryFilm",
+    "series": "The Post Box",
+    "part": 2,
+    "props": {
+      "tone": "mystery",
+      "beats": [
+        {
+          "kind": "scene",
+          "place": "door",
+          "caption": "The answer is waiting on your door.",
+          "paper": {
+            "text": "Someone who reads what nobody else does.",
+            "at": "door"
+          },
+          "dur": 4.4
+        },
+        {
+          "kind": "scene",
+          "place": "kitchen",
+          "caption": "You start writing back. Every night.",
+          "cast": [
+            {
+              "who": "you",
+              "mood": "calm",
+              "pose": "sit"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "What's your favourite thing about this street?"
+        },
+        {
+          "kind": "scene",
+          "place": "door",
+          "caption": "The next reply knows something it shouldn't.",
+          "paper": {
+            "text": "The big tree outside number 9. You stop under it every morning.",
+            "at": "door"
+          },
+          "dur": 4.8
+        },
+        {
+          "kind": "scene",
+          "place": "street",
+          "caption": "You do stop there. Every single morning.",
+          "cast": [
+            {
+              "who": "you",
+              "mood": "scared"
+            }
+          ]
+        },
+        {
+          "kind": "scene",
+          "place": "street",
+          "caption": "You start watching everyone. The neighbours. The postman.",
+          "cast": [
+            {
+              "who": "neighbour",
+              "mood": "suspicious",
+              "at": 0.28
+            },
+            {
+              "who": "you",
+              "mood": "nervous",
+              "at": 0.72
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "Are you watching me?",
+          "dur": 3.4
+        },
+        {
+          "kind": "card",
+          "text": "This time the reply came through your letterbox. In shaky old handwriting.",
+          "dur": 4.2
+        }
+      ]
+    },
+    "caption": "the notes from the post box kept coming, and they knew things about you nobody should. would you keep writing back? part 2 of 4. Dramatised story.\n\n#mystery #storytime #animation #secrets #series",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "ig-box-03",
+    "account": "stories",
+    "format": "Story series",
+    "content_type": "Story",
+    "composition": "StoryFilm",
+    "series": "The Post Box",
+    "part": 3,
+    "props": {
+      "tone": "creepy",
+      "beats": [
+        {
+          "kind": "scene",
+          "place": "door",
+          "caption": "The handwriting is old. Careful. Shaky.",
+          "paper": {
+            "text": "I'm not watching you. I've been waiting for you.",
+            "at": "door"
+          },
+          "dur": 4.6
+        },
+        {
+          "kind": "scene",
+          "place": "bedroom",
+          "caption": "So you set an alarm for 3am.",
+          "cast": [
+            {
+              "who": "you",
+              "mood": "nervous"
+            }
+          ]
+        },
+        {
+          "kind": "scene",
+          "place": "street",
+          "caption": "You hide behind the hedge. You wait. Nothing.",
+          "postbox": "center",
+          "night": true
+        },
+        {
+          "kind": "scene",
+          "place": "street",
+          "caption": "3:40am. Footsteps.",
+          "postbox": "center",
+          "night": true,
+          "push": true,
+          "dur": 3.4
+        },
+        {
+          "kind": "scene",
+          "place": "street",
+          "caption": "Someone in a yellow raincoat walks up to the box.",
+          "cast": [
+            {
+              "who": "neighbour_old",
+              "mood": "calm",
+              "at": 0.3
+            }
+          ],
+          "postbox": "right",
+          "night": true
+        },
+        {
+          "kind": "scene",
+          "place": "street",
+          "caption": "And opens it. With a key.",
+          "cast": [
+            {
+              "who": "neighbour_old",
+              "mood": "suspicious",
+              "at": 0.3
+            }
+          ],
+          "postbox": "right",
+          "night": true,
+          "push": true
+        },
+        {
+          "kind": "scene",
+          "place": "street",
+          "caption": "Then she turns around. Straight at you.",
+          "cast": [
+            {
+              "who": "neighbour_old",
+              "mood": "shock",
+              "at": 0.3
+            },
+            {
+              "who": "you",
+              "mood": "scared",
+              "at": 0.75
+            }
+          ],
+          "night": true
+        },
+        {
+          "kind": "card",
+          "text": "She says your name.",
+          "dur": 3.6
+        }
+      ]
+    },
+    "caption": "3am at the post box. someone in a yellow raincoat, with a key, who knows your name. part 3 of 4. Dramatised story.\n\n#creepy #mystery #animation #secrets #series",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "ig-box-04",
+    "account": "stories",
+    "format": "Story series",
+    "content_type": "Story",
+    "composition": "StoryFilm",
+    "series": "The Post Box",
+    "part": 4,
+    "props": {
+      "tone": "tender",
+      "beats": [
+        {
+          "kind": "scene",
+          "place": "street",
+          "caption": "It's the old lady from number 9.",
+          "cast": [
+            {
+              "who": "neighbour_old",
+              "mood": "shy",
+              "at": 0.32
+            },
+            {
+              "who": "you",
+              "mood": "calm",
+              "at": 0.72
+            }
+          ],
+          "night": true,
+          "dur": 4.0
+        },
+        {
+          "kind": "scene",
+          "place": "kitchen",
+          "caption": "She makes you tea. Her kitchen is full of letters.",
+          "cast": [
+            {
+              "who": "neighbour_old",
+              "mood": "happy",
+              "pose": "sit"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "My husband put that box up for me forty years ago. He wrote me a note every day.",
+          "dur": 5.2
+        },
+        {
+          "kind": "scene",
+          "place": "kitchen",
+          "caption": "When he died, she kept the key. And kept checking.",
+          "cast": [
+            {
+              "who": "neighbour_old",
+              "mood": "sad",
+              "pose": "sit"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "Nobody ever posted anything. Until you.",
+          "dur": 4.0
+        },
+        {
+          "kind": "scene",
+          "place": "kitchen",
+          "caption": "She's kept every one of your notes.",
+          "cast": [
+            {
+              "who": "neighbour_old",
+              "mood": "happy",
+              "at": 0.3,
+              "pose": "sit"
+            },
+            {
+              "who": "you",
+              "mood": "happy",
+              "at": 0.72,
+              "pose": "sit"
+            }
+          ]
+        },
+        {
+          "kind": "scene",
+          "place": "street",
+          "caption": "Now half the street writes to the box. She answers every one.",
+          "cast": [
+            {
+              "who": "you",
+              "mood": "happy",
+              "at": 0.25
+            },
+            {
+              "who": "neighbour_old",
+              "mood": "laugh",
+              "at": 0.72
+            }
+          ],
+          "postbox": "center",
+          "dur": 4.4
+        },
+        {
+          "kind": "card",
+          "text": "Some secrets just need someone to read them.",
+          "dur": 4.0
+        }
+      ]
+    },
+    "caption": "who was answering the notes in the post box, and why she kept the key for forty years. part 4 of 4. Dramatised story.\n\n#wholesome #storytime #animation #secrets #series",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "igb-sec-02",
+    "account": "brand",
+    "format": "Story film (funny)",
+    "content_type": "Story",
+    "composition": "SecretsFilm",
+    "props": {
+      "tone": "funny",
+      "hook": "One morning, everyone's biggest secret is floating above their head.",
+      "street": [
+        "I've never finished a gym contract.",
+        "I clap when the plane lands.",
+        "I rehearse arguments in the shower."
+      ],
+      "people": [
+        {
+          "label": "The receptionist.",
+          "cast": "barista",
+          "bg": "office",
+          "note": "I send your calls to voicemail.",
+          "mood": "shy"
+        },
+        {
+          "label": "Your boss.",
+          "cast": "boss",
+          "bg": "office",
+          "note": "I'm on mute in every meeting. On purpose.",
+          "mood": "shy"
+        },
+        {
+          "label": "The IT guy.",
+          "cast": "neighbour",
+          "bg": "office",
+          "note": "I can see your screen. I'm sorry.",
+          "mood": "nervous"
+        }
+      ],
+      "you": "You don't look up. You don't want to read yours.",
+      "reveal": {
+        "cast": "colleague",
+        "setup": "Your desk mate is still here.",
+        "note": "I've been eating your lunch from the fridge. For a year.",
+        "after": "She doesn't know you can read it.",
+        "look": "Then she looks up. At yours."
+      },
+      "ask": "What would yours say?",
+      "place": "work"
+    },
+    "caption": "the office, the day everyone's secret floated above their head. your desk mate's was the worst. what would yours say? no names in the comments. Dramatised story.\n\n#funny #work #office #relatable #animation",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "igb-sec-03",
+    "account": "brand",
+    "format": "Story film (sad)",
+    "content_type": "Story",
+    "composition": "SecretsFilm",
+    "props": {
+      "tone": "sad",
+      "hook": "One morning, everyone's biggest secret is floating above their head.",
+      "street": [
+        "I eat lunch in my car.",
+        "Nobody's called me in a week.",
+        "I still have my dad's voicemail."
+      ],
+      "people": [
+        {
+          "label": "The old man at the bus stop.",
+          "cast": "stranger",
+          "bg": "street",
+          "note": "Nobody has said my name in weeks.",
+          "mood": "sad"
+        },
+        {
+          "label": "The nurse next door.",
+          "cast": "nurse",
+          "bg": "street",
+          "note": "I cry in the car after every shift.",
+          "mood": "sad"
+        },
+        {
+          "label": "Your best friend.",
+          "cast": "friend",
+          "bg": "park",
+          "note": "I'm moving away. I can't tell you.",
+          "mood": "sad"
+        }
+      ],
+      "you": "You don't look up. You don't want to read yours.",
+      "reveal": {
+        "cast": "dad",
+        "setup": "Dad's sitting in the dark again.",
+        "note": "I lost my job in March. I still leave every morning.",
+        "after": "He doesn't know you can read it.",
+        "look": "Then he looks up. At yours."
+      },
+      "ask": "What would yours say?",
+      "place": "city"
+    },
+    "caption": "dad still leaves the house at 7 every morning. some secrets are heavy. what would yours say? no names in the comments. Dramatised story.\n\n#sad #family #dads #animation #secrets",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "igb-sec-04",
+    "account": "brand",
+    "format": "Story film (creepy)",
+    "content_type": "Story",
+    "composition": "SecretsFilm",
+    "props": {
+      "tone": "creepy",
+      "hook": "One morning, everyone's biggest secret is floating above their head.",
+      "street": [
+        "There's an extra stair at night.",
+        "I hear knocking inside the wall.",
+        "I haven't slept since Tuesday."
+      ],
+      "people": [
+        {
+          "label": "Your neighbour.",
+          "cast": "neighbour",
+          "bg": "car",
+          "note": "I have a key to your house.",
+          "mood": "calm"
+        },
+        {
+          "label": "The barista.",
+          "cast": "barista",
+          "bg": "cafe",
+          "note": "I know where you live.",
+          "mood": "calm"
+        },
+        {
+          "label": "The old man at the bus stop.",
+          "cast": "stranger",
+          "bg": "street",
+          "note": "I watch you walk home every night.",
+          "mood": "calm"
+        }
+      ],
+      "you": "You don't look up. You don't want to read yours.",
+      "reveal": {
+        "cast": "mom",
+        "setup": "Mom's still up, watching the hallway.",
+        "note": "You never had a sister. Who do you keep talking to?",
+        "after": "She doesn't know you can read it.",
+        "look": "Then she reads yours. And smiles."
+      },
+      "ask": "What would yours say?",
+      "place": "city"
+    },
+    "caption": "the day everyone's secret floated above their head, mom's made the whole house go quiet. what would yours say? no names. Dramatised story.\n\n#creepy #horror #scary #animation #secrets",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "igb-sec-05",
+    "account": "brand",
+    "format": "Story film (twist)",
+    "content_type": "Story",
+    "composition": "SecretsFilm",
+    "props": {
+      "tone": "twist",
+      "hook": "One morning, everyone's biggest secret is floating above their head.",
+      "street": [
+        "I read the last page first.",
+        "I wear my ex's hoodie to sleep.",
+        "I've never told anyone my real name."
+      ],
+      "people": [
+        {
+          "label": "The lifeguard.",
+          "cast": "coach",
+          "bg": "beach",
+          "note": "I can't swim.",
+          "mood": "nervous"
+        },
+        {
+          "label": "The waiter.",
+          "cast": "barista",
+          "bg": "beach",
+          "note": "I'm saving up to leave this island.",
+          "mood": "sad"
+        },
+        {
+          "label": "Your best friend.",
+          "cast": "friend",
+          "bg": "beach",
+          "note": "I'm the one who told everyone.",
+          "mood": "nervous"
+        }
+      ],
+      "you": "You don't look up. You don't want to read yours.",
+      "reveal": {
+        "cast": "partner",
+        "setup": "Last night of the holiday.",
+        "note": "I read yours this morning. I already know.",
+        "after": "They knew before you sat down.",
+        "look": "Then they look up. At yours.",
+        "react": "cry"
+      },
+      "ask": "What would yours say?",
+      "place": "holiday"
+    },
+    "caption": "last night of the holiday, and everyone's secret is floating above their head. theirs was about yours. what would yours say? no names. Dramatised story.\n\n#plottwist #holiday #relationships #animation #secrets",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "igb-sec-06",
+    "account": "brand",
+    "format": "Story film (guilty)",
+    "content_type": "Story",
+    "composition": "SecretsFilm",
+    "props": {
+      "tone": "guilty",
+      "hook": "One morning, everyone's biggest secret is floating above their head.",
+      "street": [
+        "I took the last biscuit. Every time.",
+        "I never returned that library book.",
+        "I faked being sick for a week."
+      ],
+      "people": [
+        {
+          "label": "Your teacher.",
+          "cast": "teacher",
+          "bg": "classroom",
+          "note": "I saw who cheated. I let it go.",
+          "mood": "calm"
+        },
+        {
+          "label": "Your cousin.",
+          "cast": "cousin",
+          "bg": "street",
+          "note": "I broke grandma's vase. Not you.",
+          "mood": "nervous"
+        },
+        {
+          "label": "The coach.",
+          "cast": "coach",
+          "bg": "park",
+          "note": "I benched you to make my son look good.",
+          "mood": "sad"
+        }
+      ],
+      "you": "You don't look up. You don't want to read yours.",
+      "reveal": {
+        "cast": "brother",
+        "setup": "Your brother's still up.",
+        "note": "I took the blame in 2014 so you wouldn't. I'd do it again.",
+        "after": "He never told you.",
+        "look": "Then he looks up. At yours.",
+        "react": "smile"
+      },
+      "ask": "What would yours say?",
+      "place": "city"
+    },
+    "caption": "your brother took the blame for you years ago and never said a word. what would yours say? no names below. Dramatised story.\n\n#siblings #brothers #guilt #animation #secrets",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "igb-sec-07",
+    "account": "brand",
+    "format": "Story film (funny)",
+    "content_type": "Story",
+    "composition": "SecretsFilm",
+    "props": {
+      "tone": "funny",
+      "hook": "One morning, everyone's biggest secret is floating above their head.",
+      "street": [
+        "I've never finished a film awake.",
+        "I talk to the dog in an accent.",
+        "I googled how to boil an egg. Today."
+      ],
+      "people": [
+        {
+          "label": "The waiter.",
+          "cast": "barista",
+          "bg": "beach",
+          "note": "I spell your name wrong on purpose.",
+          "mood": "shy"
+        },
+        {
+          "label": "The surf teacher.",
+          "cast": "coach",
+          "bg": "beach",
+          "note": "I've never actually surfed.",
+          "mood": "nervous"
+        },
+        {
+          "label": "The bus driver.",
+          "cast": "driver",
+          "bg": "bus",
+          "note": "I take the long way. I like the view.",
+          "mood": "proud"
+        }
+      ],
+      "you": "You don't look up. You don't want to read yours.",
+      "reveal": {
+        "cast": "grandma",
+        "setup": "Gran's on her phone again.",
+        "note": "I'm the anonymous account that likes all your posts.",
+        "after": "She doesn't know you can read it.",
+        "look": "Then she looks up. At yours."
+      },
+      "ask": "What would yours say?",
+      "place": "holiday"
+    },
+    "caption": "family holiday, and gran's secret is floating right above her sunhat. turns out you're her favourite. what would yours say? no names in the comments. Dramatised story.\n\n#funny #grandma #holiday #wholesome #animation",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "ig-sb-17",
+    "account": "stories",
+    "format": "Storyboard",
+    "content_type": "Prompt",
+    "composition": "StoryboardReel",
+    "ab": "exp-stages",
+    "props": {
+      "scenes": [
+        {
+          "type": "slam",
+          "text": "5 stages of finding out there's a group chat without you.",
+          "bg": "black",
+          "transition": "cut"
+        },
+        {
+          "type": "type",
+          "text": "1. it's probably for my surprise.",
+          "bg": "cream"
+        },
+        {
+          "type": "glitch",
+          "text": "2. my birthday was in March.",
+          "bg": "red"
+        },
+        {
+          "type": "zoom",
+          "text": "3. checking who's in it.",
+          "bg": "blue"
+        },
+        {
+          "type": "slam",
+          "text": "4. it's everyone.",
+          "bg": "yellow"
+        },
+        {
+          "type": "redact",
+          "text": "5. acceptance:",
+          "hidden": "you start a group chat without them.",
+          "bg": "purple"
+        },
+        {
+          "type": "question",
+          "text": "Which stage are you at?",
+          "sub": "send it to the group chat",
+          "bg": "pink",
+          "transition": "flash"
+        }
+      ]
+    },
+    "caption": "5 stages of finding out your friends have a group chat without you. which stage are you at? send it to the group chat and watch who goes quiet\n\n#groupchat #friends #relatable #memes",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "ig-lst-02",
+    "account": "stories",
+    "format": "Long story",
+    "content_type": "Dramatised",
+    "composition": "VoiceStory",
+    "ab": "exp-longstory",
+    "props": {
+      "hook": "Part 2: I didn't scream. I made a plan.",
+      "story": "I didn't scream. I didn't cry. I put the ring in a little box and wrapped it like a present. That Sunday at family lunch, I handed it to my husband in front of everyone and said, you left this in my car. Then I played the dashcam clip on the TV. My sister walked out. My mum dropped her fork. And my husband looked at me and said, it's not what you think. It never is, is it? I moved out that night. The ring? I sold it and paid for my divorce lawyer.",
+      "question": "Would you have done it in front of everyone?",
+      "bg": "ring"
+    },
+    "caption": "part 2 of the dashcam story: i gave my husband the ring back at sunday lunch. in front of everyone \ud83d\ude36\n\nDramatised story.\n\n#storytime #cheating #revenge #familydrama",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "igb-sb-14",
+    "account": "brand",
+    "format": "Storyboard",
+    "content_type": "Prompt",
+    "composition": "StoryboardReel",
+    "ab": "exp-coexist",
+    "props": {
+      "scenes": [
+        {
+          "type": "slam",
+          "text": "These can both be true.",
+          "bg": "black",
+          "transition": "cut"
+        },
+        {
+          "type": "type",
+          "text": "You can miss them",
+          "bg": "cream"
+        },
+        {
+          "type": "slam",
+          "text": "and be glad it ended.",
+          "bg": "blue"
+        },
+        {
+          "type": "type",
+          "text": "You can love your family",
+          "bg": "cream"
+        },
+        {
+          "type": "slam",
+          "text": "and need space from them.",
+          "bg": "green"
+        },
+        {
+          "type": "question",
+          "text": "Which two are true for you right now?",
+          "sub": "send it to someone who gets it",
+          "bg": "purple",
+          "transition": "flash"
+        }
+      ]
+    },
+    "caption": "missing someone and being glad it ended can both be true. which two are true for you right now? send it to someone who gets it\n\n#healing #selfgrowth #feelings #relatable",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "igb-pause-03",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "Pause challenge",
+    "composition": "StoryboardReel",
+    "props": {
+      "scenes": [
+        {
+          "type": "slam",
+          "text": "Only 1% can pause at the right time.",
+          "bg": "black",
+          "transition": "cut"
+        },
+        {
+          "type": "list",
+          "items": [
+            "it's there for one frame",
+            "most people miss it",
+            "go back and try again"
+          ],
+          "bg": "green",
+          "secret": "Text your best friend 'I know what you did' and wait.",
+          "secretAt": 1.6
+        },
+        {
+          "type": "question",
+          "text": "What did it say?",
+          "sub": "send it to someone who'll miss it",
+          "bg": "red",
+          "transition": "flash"
+        }
+      ]
+    },
+    "caption": "only 1% catch the hidden line \ud83d\udc40 what did it say? (and did you do it?)\n\n#pausechallenge #challenge #bestfriend #funny",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "ig-voice-03",
+    "account": "stories",
+    "format": "Voice story",
+    "content_type": "Dramatised",
+    "composition": "VoiceStory",
+    "props": {
+      "hook": "My leftovers kept disappearing, so I set a trap",
+      "story": "Every night my leftovers vanished. My roommate swore it wasn't her. So I made the spiciest curry of my life, labelled it do not touch, and waited. Midnight. I hear coughing from the kitchen. I walk in, ready to win. It's not my roommate. It's her boyfriend. Who apparently had a key. And had been living with us for three weeks.",
+      "question": "Who do you confront first?",
+      "bg": "ring"
+    },
+    "caption": "roommate kept eating my leftovers so i set a spicy trap\u2026 it wasn't her \ud83d\ude33 who do you confront first?\n\nDramatised story.\n\n#roommates #storytime #flatmates #drama",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "ig-sb-16",
+    "account": "stories",
+    "format": "Storyboard",
+    "content_type": "Prompt",
+    "composition": "StoryboardReel",
+    "props": {
+      "scenes": [
+        {
+          "type": "slam",
+          "text": "Dear Santa, I've been good this year. Mostly.",
+          "bg": "red",
+          "transition": "cut"
+        },
+        {
+          "type": "type",
+          "text": "Except for the screenshots I sent to the group chat.",
+          "bg": "cream"
+        },
+        {
+          "type": "redact",
+          "text": "And every time I said I'm 5 minutes away",
+          "hidden": "from my bed.",
+          "bg": "black"
+        },
+        {
+          "type": "emoji",
+          "emoji": "\ud83e\udee3",
+          "bg": "yellow"
+        },
+        {
+          "type": "question",
+          "text": "How good were you really, 1 to 10?",
+          "sub": "be honest",
+          "bg": "blue",
+          "transition": "flash"
+        }
+      ]
+    },
+    "caption": "dear santa, i've been good this year\u2026 mostly. how good were you really, 1 to 10? send it to the friend who's always '5 minutes away'\n\n#christmas #dearsanta #relatable #memes",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
+  },
+  {
+    "code": "ig-voice-04",
+    "account": "stories",
+    "format": "Voice story",
+    "content_type": "Dramatised",
+    "composition": "VoiceStory",
+    "props": {
+      "hook": "A stranger paid for my coffee and left a note",
+      "story": "Worst morning of the year. Missed the bus, spilled water on my laptop, cried in the queue at the caf\u00e9. When I got to the counter, the barista said it was already paid for. There was a note on the cup. You don't know me, but last year someone did this for me on my worst day. Pass it on. I've done it eleven times since.",
+      "question": "Would you pass it on?",
+      "bg": "ring"
+    },
+    "caption": "a stranger paid for my coffee on my worst day and left a note on the cup \ud83e\udd79 would you pass it on?\n\nDramatised story.\n\n#kindness #wholesome #storytime #payitforward",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only"
   }
 ]
