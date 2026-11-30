@@ -122,7 +122,13 @@ const seconds = lengths[post.composition] ? Math.ceil(lengths[post.composition](
 // Scheduled runs start on a fresh machine: install the music generator's packages if they're missing.
 try { execFileSync('python3', ['-c', 'import numpy, scipy, soundfile'], { stdio: 'ignore' }); }
 catch { execFileSync('python3', ['-m', 'pip', 'install', '--break-system-packages', '-q', '-r', 'audio/requirements.txt'], { stdio: 'inherit' }); }
-execFileSync('python3', ['audio/mixgen.py', voice ? voice.vo : 'none', audioPath, String(seconds), String(post.props?.seed ?? 1)], { stdio: 'inherit' });
+// A score written for this quote (props.music: mood, turn, ending), timed to the words fading in. Voiced posts keep mixgen.
+if (P.music && !voice) {
+  const spec = path.join('work', `${code}.music.json`);
+  fs.writeFileSync(spec, JSON.stringify({ seconds, words: String(P.title ?? P.hook ?? '').split(' ').filter(Boolean), music: { seed: P.seed ?? 1, ...P.music } }));
+  execFileSync('node', ['audio/quote_score.js', spec, audioPath], { stdio: 'inherit' });
+  fs.rmSync(spec, { force: true });
+} else execFileSync('python3', ['audio/mixgen.py', voice ? voice.vo : 'none', audioPath, String(seconds), String(post.props?.seed ?? 1)], { stdio: 'inherit' });
 // Storyboards get sound effects on every cut and hit, timed from the same timeline the picture uses.
 if (post.composition === 'StoryboardReel') {
   const { soundCues } = await import('../remotion/src/storyboard-timing.mjs');

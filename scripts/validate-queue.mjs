@@ -56,6 +56,13 @@ for (const p of q) {
     if (rv.react && !REACTS.includes(rv.react)) problems.push(`${where}: reveal.react must be one of ${REACTS}`);
     if (!HOME.includes(rv.cast) || long(rv.setup, 40) || long(rv.note, 72) || long(rv.after, 45) || long(rv.look, 45)) problems.push(`${where}: film reveal needs cast in ${HOME}, setup (<=40), note (<=72), after (<=45), look (<=45)`);
   }
+  // every new post with a music bed gets its own score (Muneer, 30 Nov)
+  if (['TextReel', 'TierList', 'ChatReel', 'TwistReel'].includes(p.composition) && !pr2.voice && !POSTED.has(p.code)) {
+    const MOODS = ['tender', 'ache', 'lonely', 'nostalgic', 'hopeful', 'relatable', 'awkward', 'uneasy', 'longing', 'bold'];
+    const mu = pr2.music ?? {};
+    if (!MOODS.includes(mu.mood)) problems.push(`${where}: needs props.music.mood, one of ${MOODS} (see RUN.md "Music")`);
+    if (mu.ending && !['resolve', 'hang'].includes(mu.ending)) problems.push(`${where}: music.ending is "resolve" or "hang"`);
+  }
   if (p.composition === 'StoryFilm') {
     const e = pr2, TONES = ['tender', 'funny', 'sad', 'creepy', 'twist', 'guilty', 'mystery'], PLACES = ['street', 'home', 'kitchen', 'bedroom', 'door', 'office', 'cafe', 'park', 'beach', 'sunset', 'classroom', 'bus'];
     const WHO = ['you', 'a', 'b', 'c', 'driver', 'neighbour', 'friend', 'teacher', 'boss', 'barista', 'coach', 'nurse', 'cousin', 'classmate', 'stranger', 'mom', 'dad', 'grandma', 'grandpa', 'sister', 'brother', 'partner', 'roommate', 'colleague', 'neighbour_old'];

@@ -277,7 +277,11 @@
           "tier": "S"
         }
       ],
-      "question": "Wrong tier? Argue below"
+      "question": "Wrong tier? Argue below",
+      "music": {
+        "mood": "awkward",
+        "turn_at": 7.55
+      }
     },
     "caption": "is it cheating? moments ranked from 'fine' to 'pack your bags'. which tier would you move? send it to the friend who always defends them \ud83d\udc47\n\n#redflags #relationships #cheating #couples"
   },
@@ -329,7 +333,12 @@
         }
       ],
       "question": "Who should she tell first?",
-      "seed": 4
+      "seed": 4,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "turn_at": 24.75
+      }
     },
     "caption": "my sister sent a secret to the family group chat by accident\u2026 and it was about us. who does she tell first?\n\nDramatised story.\n\n#familygroupchat #siblings #storytime #secrets"
   },
@@ -346,7 +355,12 @@
       "title": "they replied 'ok.' with a full stop and i've reread it for 3 hours like it's evidence",
       "cta": "just me?",
       "seconds": 7,
-      "seed": 4
+      "seed": 4,
+      "music": {
+        "mood": "awkward",
+        "turn": "like",
+        "ending": "hang"
+      }
     },
     "caption": "overthinking one full stop for 3 hours, a normal tuesday \ud83e\udee0\n\n#overthinking #texting #relatable",
     "ab": "exp-thought"
@@ -366,7 +380,12 @@
       ],
       "ending": "...she's been planning my surprise birthday for 4 months. With a spreadsheet. I just ruined it.",
       "question": "Do you tell her you saw?",
-      "bg": "plain"
+      "bg": "plain",
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "turn_at": 14.55
+      }
     },
     "caption": "my roommate's wall was covered in photos of me\u2026 guess why. do you tell her you saw it?\n\nDramatised story.\n\n#roommates #storytime #surprise #guesstheending"
   },
@@ -404,7 +423,11 @@
           "tier": "S"
         }
       ],
-      "question": "Which one ruins your whole day?"
+      "question": "Which one ruins your whole day?",
+      "music": {
+        "mood": "relatable",
+        "turn_at": 7.55
+      }
     },
     "caption": "texts that live in my head rent free, ranked by how much they ruin my day. which one gets you? send it to the person who sends 'ok.'\n\n#overthinking #texting #relatable #funny"
   },
@@ -456,7 +479,11 @@
         }
       ],
       "question": "Red flag or fair?",
-      "seed": 9
+      "seed": 9,
+      "music": {
+        "mood": "relatable",
+        "turn_at": 22.23
+      }
     },
     "caption": "they said they'd do anything for me, so i tested it with the last chicken nugget. red flag or fair?\n\nDramatised story.\n\n#couples #relationships #funny #textstory"
   },
@@ -475,7 +502,12 @@
       ],
       "ending": "...every drawing I ever made him, labelled with my age. Even the terrible ones. Especially those.",
       "question": "Did you guess it?",
-      "bg": "plain"
+      "bg": "plain",
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "turn_at": 14.95
+      }
     },
     "caption": "my dad kept a locked box in the garage for 20 years and nobody was allowed near it. guess what was inside. send it to your dad \ud83e\udd0d\n\nDramatised story.\n\n#dads #family #wholesome #guesstheending"
   },
@@ -513,7 +545,11 @@
           "tier": "S"
         }
       ],
-      "question": "Which one did you actually quit?"
+      "question": "Which one did you actually quit?",
+      "music": {
+        "mood": "relatable",
+        "turn_at": 7.55
+      }
     },
     "caption": "things i swore i'd stop doing this year, ranked by how badly i failed. which one did you actually quit? send it to the friend who's still 'on the way'\n\n#newyearsresolutions #relatable #yearend #funny"
   },
@@ -1971,7 +2007,11 @@
         }
       ],
       "question": "Would you pretend you never saw it?",
-      "seed": 10
+      "seed": 10,
+      "music": {
+        "mood": "relatable",
+        "turn_at": 19.23
+      }
     },
     "caption": "My mom sent this to me instead of my dad\u2026 would you pretend you never saw it?\n\n(dramatised story)\n\n#storytime #family #wholesome #funny #whispers"
   },
@@ -1991,7 +2031,12 @@
       "seed": 1,
       "kicker": "How bad is it?",
       "voice": true,
-      "say": "Pretending you didn't see someone at the shops. One to ten."
+      "say": "Pretending you didn't see someone at the shops. One to ten.",
+      "music": {
+        "mood": "awkward",
+        "turn": "at",
+        "ending": "hang"
+      }
     },
     "caption": "We've all done it. How bad is it, 1 to 10? \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion",
     "ab": "voice"
@@ -2026,7 +2071,11 @@
           "tier": "D"
         }
       ],
-      "question": "Wrong tier? Fix it below"
+      "question": "Wrong tier? Fix it below",
+      "music": {
+        "mood": "relatable",
+        "turn_at": 6.3
+      }
     },
     "caption": "Texting habits, ranked by how annoying they are. Wrong tier? Fix it below \ud83d\udc47\n\n#relatable #dating #relationships #funny #whispers"
   },
@@ -2049,7 +2098,11 @@
         "Saying 'you too' when the waiter says enjoy your meal",
         "Being caught talking to yourself",
         "Laughing at a joke you didn't hear"
-      ]
+      ],
+      "music": {
+        "mood": "awkward",
+        "turn": "awkward"
+      }
     },
     "caption": "Most awkward first \ud83d\udc47\n\n#whispers #anonymous #confessions #secrets #relatable",
     "ab": "silent"
@@ -2113,7 +2166,11 @@
         "Never find out"
       ],
       "voice": true,
-      "say": "Would you rather\u2026 Know exactly what everyone thinks of you, or Never find out?"
+      "say": "Would you rather\u2026 Know exactly what everyone thinks of you, or Never find out?",
+      "music": {
+        "mood": "longing",
+        "ending": "hang"
+      }
     },
     "caption": "Choose wisely \ud83d\udc40\n\n#whispers #anonymous #relatable #unpopularopinion",
     "ab": "voice"
@@ -2132,7 +2189,12 @@
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 0,
-      "kicker": "Finish the sentence"
+      "kicker": "Finish the sentence",
+      "music": {
+        "mood": "lonely",
+        "turn": "told",
+        "ending": "hang"
+      }
     },
     "caption": "Anonymous accounts welcome. Finish the sentence \ud83d\udc47\n\n#whispers #anonymous #confessions #secrets #relatable",
     "ab": "silent"
@@ -2295,7 +2357,12 @@
           "tier": "C"
         }
       ],
-      "question": "Which one is hardest for you?"
+      "question": "Which one is hardest for you?",
+      "music": {
+        "mood": "ache",
+        "ending": "hang",
+        "turn_at": 7.55
+      }
     },
     "caption": "things that are hard to say out loud, ranked by how hard they are. which one would you move up? send it to someone you need to say one to \ud83e\udd0d\n\n#honesty #feelings #friendship #relationships"
   },
@@ -2333,7 +2400,12 @@
           "tier": "S"
         }
       ],
-      "question": "Which one do you need today?"
+      "question": "Which one do you need today?",
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "turn_at": 7.55
+      }
     },
     "caption": "texts that can fix a whole bad day, ranked. which one do you need today? send the S tier one to someone right now \ud83e\udd0d\n\n#friendship #kindness #texting #wholesome"
   },
@@ -2350,7 +2422,12 @@
       "title": "How well did you actually look after yourself this year?",
       "cta": "Drop a number",
       "seconds": 9,
-      "seed": 4
+      "seed": 4,
+      "music": {
+        "mood": "hopeful",
+        "turn": "after",
+        "ending": "resolve"
+      }
     },
     "caption": "how well did you actually look after yourself this year? 1 = running on empty, 10 = finally put myself first. be honest \ud83d\udc47\n\n#selfcare #yearend #healing #honesty",
     "ab": "silent"
@@ -2389,7 +2466,12 @@
           "tier": "S"
         }
       ],
-      "question": "What did you stop doing?"
+      "question": "What did you stop doing?",
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "turn_at": 7.55
+      }
     },
     "caption": "things i stopped doing this year, ranked by how much lighter i feel. what did you stop doing? send it to the friend who helped you stop \ud83e\udd0d\n\n#selfgrowth #lettinggo #yearend #healing"
   },
@@ -2427,7 +2509,12 @@
           "tier": "S"
         }
       ],
-      "question": "Which one have you never had?"
+      "question": "Which one have you never had?",
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "turn_at": 7.55
+      }
     },
     "caption": "apologies, ranked by how much they actually fix. which one have you never had? send it to someone who owes you the S tier \ud83d\udc47\n\n#apology #relationships #honesty #friendship"
   },
@@ -2465,7 +2552,12 @@
           "tier": "S"
         }
       ],
-      "question": "Which one made your year?"
+      "question": "Which one made your year?",
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "turn_at": 7.55
+      }
     },
     "caption": "small kindnesses from strangers, ranked by how long they stayed with you. which one made your year? send it to someone who does these \ud83e\udd0d\n\n#kindness #wholesome #strangers #smallthings"
   },
@@ -2503,7 +2595,11 @@
           "tier": "S"
         }
       ],
-      "question": "Which one are you actually doing?"
+      "question": "Which one are you actually doing?",
+      "music": {
+        "mood": "relatable",
+        "turn_at": 7.55
+      }
     },
     "caption": "december plans, ranked by how likely we are to actually do them. which one are you doing for real? send it to the friend you keep saying you'll see\n\n#december #relatable #yearend #friendship"
   },
@@ -2541,7 +2637,12 @@
           "tier": "S"
         }
       ],
-      "question": "Who did you think of?"
+      "question": "Who did you think of?",
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "turn_at": 7.55
+      }
     },
     "caption": "reasons to text someone you miss, ranked. you thought of someone just now, didn't you? send it to them \ud83e\udd0d\n\n#missingyou #friendship #feelings #texting"
   },
@@ -4100,7 +4201,12 @@
       "title": "tell me something you've never told anyone. i won't judge",
       "cta": "comments are open",
       "seconds": 6,
-      "seed": 1
+      "seed": 1,
+      "music": {
+        "mood": "tender",
+        "turn": "i",
+        "ending": "hang"
+      }
     },
     "caption": "say it here. it stays here \ud83e\udd0d\n\n#confessions #anonymous #honesty"
   },
@@ -4121,7 +4227,12 @@
       "items": [
         "Always know what people really think of you",
         "Never find out"
-      ]
+      ],
+      "music": {
+        "mood": "uneasy",
+        "turn": "forever.",
+        "ending": "hang"
+      }
     },
     "caption": "always know what people really think of you, or never find out? which one, and why? \ud83d\udc47\n\n#wouldyourather #honesty #deepthoughts #relatable",
     "ab": "silent"
@@ -4156,7 +4267,12 @@
           "tier": "S"
         }
       ],
-      "question": "What's your S tier small win?"
+      "question": "What's your S tier small win?",
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "turn_at": 6.3
+      }
     },
     "caption": "small wins, ranked by how good they feel. what's your S tier small win, and why? \ud83d\udc47\n\n#smallwins #goodvibes #wholesome #relatable"
   },
@@ -4202,7 +4318,12 @@
         "Protect your feelings, always"
       ],
       "voice": true,
-      "say": "Your best friend has to pick one: Tell you the brutal truth, always, or Protect your feelings, always?"
+      "say": "Your best friend has to pick one: Tell you the brutal truth, always, or Protect your feelings, always?",
+      "music": {
+        "mood": "longing",
+        "turn": "one:",
+        "ending": "hang"
+      }
     },
     "caption": "would you want your best friend to always tell you the brutal truth, or always protect your feelings? which one, and why? \ud83d\udc47\n\n#wouldyourather #bestfriend #honesty #friendship",
     "ab": "voice"
@@ -4221,7 +4342,12 @@
       "kicker": "How bad is it?",
       "title": "Cancelling plans by text 10 minutes before you were meant to meet.",
       "cta": "Rate it 1 to 10",
-      "seed": 2
+      "seed": 2,
+      "music": {
+        "mood": "awkward",
+        "turn": "10",
+        "ending": "hang"
+      }
     },
     "caption": "cancelling plans 10 minutes before you meet, by text. rate it 1 to 10, and be honest \ud83d\udc47\n\n#cancelledplans #friendship #etiquette #relatable",
     "ab": "silent"
@@ -4256,7 +4382,12 @@
           "tier": "S"
         }
       ],
-      "question": "What's missing from S tier?"
+      "question": "What's missing from S tier?",
+      "music": {
+        "mood": "longing",
+        "ending": "resolve",
+        "turn_at": 6.3
+      }
     },
     "caption": "first-date green flags, ranked. what's missing from S tier? tell us why \ud83d\udc47\n\n#greenflags #dating #firstdate #relationships"
   },
@@ -4279,7 +4410,11 @@
         "Ten friends who are always fun"
       ],
       "voice": true,
-      "say": "Would you rather have\u2026 One friend who would do anything for you, or Ten friends who are always fun?"
+      "say": "Would you rather have\u2026 One friend who would do anything for you, or Ten friends who are always fun?",
+      "music": {
+        "mood": "tender",
+        "ending": "hang"
+      }
     },
     "caption": "one friend who'd do anything for you, or ten who are always fun? which one, and why? \ud83d\udc47\n\n#wouldyourather #friendship #bestfriend #realtalk",
     "ab": "voice"
@@ -4314,7 +4449,12 @@
           "tier": "S"
         }
       ],
-      "question": "Which one works on you?"
+      "question": "Which one works on you?",
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "turn_at": 6.3
+      }
     },
     "caption": "ways to make up after a fight, ranked. which one actually works on you, and why? \ud83d\udc47\n\n#relationships #makeup #communication #wholesome"
   },
@@ -4332,7 +4472,12 @@
       "kicker": "POV",
       "title": "You finally said no without explaining yourself, and nothing bad happened.",
       "cta": "When did you last do this?",
-      "seed": 3
+      "seed": 3,
+      "music": {
+        "mood": "hopeful",
+        "turn": "nothing",
+        "ending": "resolve"
+      }
     },
     "caption": "pov: you said no without explaining yourself and nothing bad happened. when did you last do this? \ud83e\udd0d\n\n#pov #boundaries #growth #selfrespect",
     "ab": "silent"
@@ -4367,7 +4512,11 @@
           "tier": "S"
         }
       ],
-      "question": "Which one are you? Be honest"
+      "question": "Which one are you? Be honest",
+      "music": {
+        "mood": "relatable",
+        "turn_at": 6.3
+      }
     },
     "caption": "friend group roles, ranked. which one are you, be honest? send it to your S tier friend \ud83e\udd0d\n\n#friendgroup #friendship #bestfriend #relatable"
   },
@@ -4390,7 +4539,11 @@
         "Your worst day, with a do-over"
       ],
       "voice": true,
-      "say": "Would you rather relive\u2026 Your best day, exactly the same, or Your worst day, with a do-over?"
+      "say": "Would you rather relive\u2026 Your best day, exactly the same, or Your worst day, with a do-over?",
+      "music": {
+        "mood": "nostalgic",
+        "ending": "hang"
+      }
     },
     "caption": "relive your best day exactly the same, or your worst day with a do-over? which one, and why? \ud83d\udc47\n\n#wouldyourather #nostalgia #deepthoughts #growth",
     "ab": "voice"
@@ -4411,7 +4564,12 @@
       "seconds": 9,
       "seed": 1,
       "voice": true,
-      "say": "They rename you in their phone after every argument. Red flag, or fair?"
+      "say": "They rename you in their phone after every argument. Red flag, or fair?",
+      "music": {
+        "mood": "uneasy",
+        "turn": "after",
+        "ending": "hang"
+      }
     },
     "caption": "renaming your partner in your phone after every fight. red flag or fair enough? say why \ud83d\udc47\n\n#relationships #redflags #couples #texting",
     "ab": "voice"
@@ -4433,7 +4591,12 @@
         "I need help with money"
       ],
       "seconds": 10,
-      "seed": 2
+      "seed": 2,
+      "music": {
+        "mood": "ache",
+        "turn": "parents?",
+        "ending": "hang"
+      }
     },
     "caption": "telling your parents 'i made a mistake' or 'i need help with money': which is harder? pick one and say why. send it to your sibling \ud83d\udc40\n\n#family #parents #money #honesty",
     "ab": "silent"
@@ -4454,7 +4617,12 @@
       "seconds": 9,
       "seed": 3,
       "voice": true,
-      "say": "Reading their texts from the notification so it doesn't say seen. One to ten?"
+      "say": "Reading their texts from the notification so it doesn't say seen. One to ten?",
+      "music": {
+        "mood": "awkward",
+        "turn": "so",
+        "ending": "hang"
+      }
     },
     "caption": "reading messages from the notification so they don't see you read it. how bad is it, 1 to 10? send it to the friend who does this \ud83d\udc47\n\n#texting #friends #relatable #leftonread",
     "ab": "voice"
@@ -4473,7 +4641,12 @@
       "cta": "Say why in the comments",
       "kicker": "Red flag or fair enough?",
       "seconds": 9,
-      "seed": 4
+      "seed": 4,
+      "music": {
+        "mood": "uneasy",
+        "turn": "'it's",
+        "ending": "hang"
+      }
     },
     "caption": "still having your ex on your phone wallpaper because 'it's a nice photo'. red flag or fair? tell us why \ud83d\udc47\n\n#exes #redflags #dating #relationships",
     "ab": "silent"
@@ -4497,7 +4670,12 @@
       "seconds": 10,
       "seed": 5,
       "voice": true,
-      "say": "Which is harder to hear from your best friend? You've changed, or I'm moving away?"
+      "say": "Which is harder to hear from your best friend? You've changed, or I'm moving away?",
+      "music": {
+        "mood": "ache",
+        "turn": "best",
+        "ending": "hang"
+      }
     },
     "caption": "hearing 'you've changed' or 'i'm moving away' from your best friend: which hurts more? pick one and say why. send it to your best friend \ud83e\udec2\n\n#bestfriends #friendship #bff #relatable",
     "ab": "voice"
@@ -4516,7 +4694,12 @@
       "cta": "Finish it in the comments",
       "kicker": "Finish the sentence",
       "seconds": 10,
-      "seed": 6
+      "seed": 6,
+      "music": {
+        "mood": "nostalgic",
+        "turn": "never",
+        "ending": "hang"
+      }
     },
     "caption": "the text i'm most glad i never sent\u2026 finish it below. we've all got one \ud83d\udc47\n\n#texting #unsent #exes #relatable",
     "ab": "silent"
@@ -4537,7 +4720,12 @@
       "seconds": 9,
       "seed": 7,
       "voice": true,
-      "say": "Leaving the group chat without saying a word. One to ten?"
+      "say": "Leaving the group chat without saying a word. One to ten?",
+      "music": {
+        "mood": "awkward",
+        "turn": "without",
+        "ending": "hang"
+      }
     },
     "caption": "leaving a group chat without saying anything. how rude is it, 1 to 10? send it to the group chat and see who flinches\n\n#groupchat #friends #etiquette #relatable",
     "ab": "voice"
@@ -4556,7 +4744,12 @@
       "cta": "Say why in the comments",
       "kicker": "Red flag or fair enough?",
       "seconds": 9,
-      "seed": 8
+      "seed": 8,
+      "music": {
+        "mood": "uneasy",
+        "turn": "'for",
+        "ending": "hang"
+      }
     },
     "caption": "sharing your location with your ex 'for safety'. red flag or fair enough? explain yourself \ud83d\udc47\n\n#exes #redflags #locationsharing #relationships",
     "ab": "silent"
@@ -4595,7 +4788,11 @@
           "tier": "S"
         }
       ],
-      "question": "Wrong tier? Argue below"
+      "question": "Wrong tier? Argue below",
+      "music": {
+        "mood": "relatable",
+        "turn_at": 7.55
+      }
     },
     "caption": "excuses for not replying to texts, ranked by how believable they are. which one is yours? send it to the worst replier you know \ud83d\udc47\n\n#texting #leftonread #friends #funny"
   },
@@ -4618,7 +4815,12 @@
       "seconds": 10,
       "seed": 9,
       "voice": true,
-      "say": "Which is harder to forgive? A friend who lied, or a friend who left?"
+      "say": "Which is harder to forgive? A friend who lied, or a friend who left?",
+      "music": {
+        "mood": "ache",
+        "turn": "forgive?",
+        "ending": "hang"
+      }
     },
     "caption": "forgiving a friend who lied vs a friend who just left: which is harder? pick one and say why \ud83d\udc47\n\n#friendship #forgiveness #trust #relatable",
     "ab": "voice"
@@ -4637,7 +4839,12 @@
       "cta": "Rate it 1 to 10",
       "kicker": "How bad is it?",
       "seconds": 9,
-      "seed": 1
+      "seed": 1,
+      "music": {
+        "mood": "awkward",
+        "turn": "in",
+        "ending": "hang"
+      }
     },
     "caption": "re-gifting a present inside the same friend group. how risky is it, 1 to 10? send it to the friend who gave you that candle \ud83c\udf81\n\n#christmas #gifts #regifting #friends",
     "ab": "silent"
@@ -4658,7 +4865,12 @@
       "seconds": 9,
       "seed": 2,
       "voice": true,
-      "say": "They have a second account you found out about by accident. Red flag, or fair?"
+      "say": "They have a second account you found out about by accident. Red flag, or fair?",
+      "music": {
+        "mood": "uneasy",
+        "turn": "you",
+        "ending": "hang"
+      }
     },
     "caption": "finding out your partner has a second account by accident. red flag or fair? say why \ud83d\udc47\n\n#redflags #finsta #relationships #trust",
     "ab": "voice"
@@ -4680,7 +4892,12 @@
         "You were right"
       ],
       "seconds": 10,
-      "seed": 3
+      "seed": 3,
+      "music": {
+        "mood": "longing",
+        "turn": "first",
+        "ending": "hang"
+      }
     },
     "caption": "saying 'i'm sorry' or 'you were right' first in a fight: which is harder? pick one and tell us why. send it to the one who never says either \ud83d\udc40\n\n#couples #arguments #relationships #honesty",
     "ab": "silent"
@@ -4733,7 +4950,12 @@
         }
       ],
       "question": "Do you give them the number?",
-      "seed": 7
+      "seed": 7,
+      "music": {
+        "mood": "uneasy",
+        "ending": "hang",
+        "turn_at": 27.31
+      }
     },
     "caption": "a stranger texted asking for my best friend's number\u2026 then said they had her phone. do you give it to them?\n\nDramatised story.\n\n#storytime #texting #bestfriends #funny"
   },
@@ -4753,7 +4975,12 @@
       "seconds": 9,
       "seed": 4,
       "voice": true,
-      "say": "Cancelling because you're sick, then posting from somewhere else. One to ten?"
+      "say": "Cancelling because you're sick, then posting from somewhere else. One to ten?",
+      "music": {
+        "mood": "awkward",
+        "turn": "then",
+        "ending": "hang"
+      }
     },
     "caption": "cancelling plans because you're 'sick' and then posting from somewhere else. how bad, 1 to 10? send it to the friend who got caught \ud83d\udc47\n\n#cancelledplans #friends #caughtout #relatable",
     "ab": "voice"
@@ -4772,7 +4999,12 @@
       "cta": "Finish it in the comments",
       "kicker": "Finish the sentence",
       "seconds": 10,
-      "seed": 5
+      "seed": 5,
+      "music": {
+        "mood": "ache",
+        "turn": "over",
+        "ending": "hang"
+      }
     },
     "caption": "the moment you knew a friendship was over. finish the sentence below \ud83d\udc47\n\n#friendship #exfriends #growingapart #relatable",
     "ab": "silent"
@@ -4793,7 +5025,12 @@
       "seconds": 9,
       "seed": 6,
       "voice": true,
-      "say": "They tell their best friend about your fights before they talk to you. Red flag, or fair?"
+      "say": "They tell their best friend about your fights before they talk to you. Red flag, or fair?",
+      "music": {
+        "mood": "uneasy",
+        "turn": "before",
+        "ending": "hang"
+      }
     },
     "caption": "telling your best friend about every fight before talking to your partner. red flag or fair? tell us why \ud83d\udc47\n\n#relationships #redflags #couples #communication",
     "ab": "voice"
