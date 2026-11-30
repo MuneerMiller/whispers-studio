@@ -3,6 +3,17 @@
 Written 30 Nov 2026 after Muneer asked for research on how music creates emotion on piano, guitar and the other
 instruments in the videos. `audio/quote_score.js` follows this. Change this file and the recipes together.
 
+## First rule: less (Muneer, 30 Nov)
+
+The first version built from this research was too much: strings swelling in, a silence before the line, a new
+instrument taking the tune, drum hits. Muneer: "it feels overproduced. like its forcing you to feel something." So
+the scores now use only the quietest part of what follows: **one instrument, played simply and softly from start to
+finish**, in the mood's key and speed (mode and tempo carry most of the feeling anyway). Piano for most moods;
+fingerpicked acoustic guitar for nostalgic, hopeful and relatable. One chord per bar, the same figure every bar, a
+human's loose timing and touch, and a bar that starts where the quote lands. No swells, no hits, no second voice.
+The words do the work. The "How the scores use it" and recipe sections below describe the earlier version
+(commit f64e3fa) and are kept as background only.
+
 ## What the research found
 
 1. **Mode and tempo do most of the work.** Eerola, Friberg and Bresin (2013) varied six cues in 200 pieces. Linear
