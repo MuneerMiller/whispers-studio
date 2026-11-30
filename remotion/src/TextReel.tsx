@@ -5,6 +5,7 @@ import '@fontsource/newsreader/500-italic.css';
 import '@fontsource/instrument-sans/500.css';
 import '@fontsource/instrument-sans/700.css';
 import {EscapeRing, BallDrop, Spiro} from './Backgrounds';
+import {Waves} from './Waves';
 
 // Text formats with no voice and no invented whispers: questions, finish-the-sentence, this-or-that,
 // rankings and "red flag or fair enough". Every one asks the viewer for an answer in the comments.
@@ -62,6 +63,7 @@ export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, it
   return (
     <AbsoluteFill style={{background: grad}}>
       {audio && <Audio src={staticFile(audio)} />}
+      {plain && <Waves frame={frame} />}
       {bg === 'ring' && <EscapeRing frame={frame} />}
       {bg === 'drop' && <BallDrop frame={frame} />}
       {bg === 'spiro' && <Spiro frame={frame} />}

@@ -4,6 +4,7 @@ import '@fontsource/instrument-sans/500.css';
 import '@fontsource/instrument-sans/700.css';
 import '@fontsource/newsreader/500.css';
 import {EscapeRing, BallDrop, Spiro} from './Backgrounds';
+import {Waves} from './Waves';
 
 // More formats. Each export has a *Meta function that sets the video length from its props.
 const INK = '#0a0d18';
@@ -148,6 +149,7 @@ export const TwistReel: React.FC<TwistReelProps> = ({hook, setup, ending, questi
   return (
     <AbsoluteFill style={{background: `radial-gradient(90% 60% at 50% 62%, #1c1838 0%, ${INK} 70%)`}}>
       <Bed audio={audio} />
+      {bg === 'plain' && <Waves frame={frame} />}
       {bg === 'ring' && <EscapeRing frame={frame} />}
       {bg === 'drop' && <BallDrop frame={frame} />}
       {bg === 'spiro' && <Spiro frame={frame} />}
@@ -192,6 +194,7 @@ export const VoiceStory: React.FC<VoiceStoryProps> = ({hook, words, question, bg
   return (
     <AbsoluteFill style={{background: `radial-gradient(90% 60% at 50% 62%, #1c1838 0%, ${INK} 70%)`}}>
       <Bed audio={audio} />
+      {bg === 'plain' && <Waves frame={frame} />}
       {bg === 'ring' && <EscapeRing frame={frame} />}
       {bg === 'drop' && <BallDrop frame={frame} />}
       {bg === 'spiro' && <Spiro frame={frame} />}
