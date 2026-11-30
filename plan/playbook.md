@@ -110,64 +110,60 @@ Source of truth for research is now `C:\Users\munee\Videos\VideoStudy\PLAYBOOK.m
    - Style: flat colours, chunky shapes, warm light, no faces with detail (the low-poly look of tinyplanetlab and _paradox_pixel). Part 1 of a "One more day" series (mom, best friend, grandparent next).
 
 ## Right now (updated weekly by the trend scout)
-Scout run 2026-11-23 (our posts 14–22 Nov; research from 14–21 Nov 2026).
+Scout run 2026-11-30 (our 140 posts to 29 Nov, focus on 23–29 Nov; research from 24–27 Nov 2026).
 
-**What's working on our accounts** (84 Reels with numbers; still no outliers, since nothing reached 2x median; comments ≈ 0, so judge on views, skip rate, watch time and sends):
-- **Stories is improving, brand is flat.** Stories median 132 overall, but **152 for the 15 posts since the 3-a-day change on 18 Nov** (last week 120). Brand median 151, also 151 since 18 Nov. The full comparison is still due 25 Nov.
-- **Red flag or fair is our best format.** Median 183 views, 37.7% skip, 7.0s watch over 4 stories posts. Best: "They still follow their ex's mom on Instagram" 199, "Still having your ex's number saved under a fake name" 196.
-- **Other low-skip stories formats:** finish the sentence ("The most petty thing I've ever done was…" 186, 35% skip, 2 likes), rate it 1–10 ("Checking out someone else on a date" 181, 39% skip) and tier lists (37% skip).
-- **Brand best:** deep question "What are you outgrowing right now?" 235; finish the sentence "Best thing that happened this year" 230 (11.1s watch, the longest watch on either account) and 230 for igb-fin-04; rate it "How much do you say what you mean?" 219; would you rather 211.
-- **The one real send signal:** brand "Which is harder to say? I'm sorry / I need help" (igb-cho-01) got **21 shares from 98 reach (21% sends per reach)**, while 1% counts as excellent for cold audiences. It got only 126 views because it ran on the old still gradient. The format (two short, heavy phrases, pick one) is worth remixing on the moving background. The next best was 2 shares (ig-wyr-02).
-- **Storyboards still lose people at the start.** Stories: 123 median, 66.5% skip, 4.0s watch. Brand: 152 median, 77.8% skip, 2.9s watch. Storyboard lists were worst (101 views, 67% skip). Rendered check today: after the hook cuts, a `list` scene shows ~0.4s of empty black before item 1 appears.
-- **Brand skips far more than stories on the same `ring` background** (63% vs 44%). The difference is the writing. Brand hot takes with Agree/Disagree buttons get 2.6s watch and 75% skip ("Saying sorry first…" 213 views, 84% skip), and brand unpopular opinions have a 92 median. Concrete, specific scenarios hold people; abstract statements don't.
+**What's working on our accounts** (still no outliers: nothing has reached 2x median; best is igb-rate-05 at 1.79x):
+- **Medians:** stories 143 overall, **158 for 23–29 Nov** (24 posts, 41% skip, 6.4s watch). Brand 149 overall but **106 for 23–29 Nov**: 7 of its 24 posts that week got only 30–46 views (deep questions, finish the sentence, rate it), while the rest got 99–268. The low ones were all before the 28 Nov timing split. Keep watching whether the split ends this pattern. Two stories posts show 0 views (ig-rate-05, ig-tier-04): check them in the app.
+- **The only real conversation and sends this week came from the confession ask.** `ig-ask-01` ("guys i'm bored. tell me a random confession") got **5 shares, 2 comments and 1 save** from 111 reach, the most shares, comments and saves of any stories post ever. Views were only average (158).
+- **First-person thoughts reach best of the text cards.** `ig-tht-01` got 180 views and `igb-tht-01` got 220 (brand's 2nd best of the week, 1 share). Both had high skip (41–58%), so the reach comes from the topic, not the hold.
+- **Red flag or fair is still the most reliable stories format:** 9 posts, median 179, 37% skip; best `ig-flg-06` 244 ("is it cheating?" scenario).
+- **The story film is the best hold we've ever had:** `igb-sec-01` got 211 views, the **highest reach of the week (182)**, 32% skip and **17.8s average watch**. Long stories hold too (`ig-lst-01` 11.2s, `ig-voice-02` 12s), but they didn't reach more people.
+- **Brand's best:** rate it "How good are you at letting people go?" 268; deep question "What are you outgrowing" 234 (but other deep questions got 36–46); would you rather 231 (2 comments); tier list "friend group roles" 206 (1 save); "which is harder" 210–216.
+- **Shares still cluster on "send it to…" posts:** Dear Santa storyboard `igb-sb-13` got 7 shares despite 80% skip.
+- **Weak:** storyboards (66–77% skip), pause challenges (64–73% skip), chat stories on stories (125 median, 55% skip), meme carousels and bingo (2–4 views: still images don't reach non-followers).
 
 **What the research says this week:**
-- **No ranking change.** No announced change for Oct or Nov. Watch time, sends per reach and likes per reach are still the main signals, and sends matter most with non-followers ([Ethical SMM, 15 Nov](https://ethicalsmm.com/blog/instagram-updates-november-2026); [Flock Social, 14 Nov](https://flocksocial.com/blog/instagram-algorithm)). One blog benchmark puts above 1% sends per reach as excellent for cold audiences ([Onwards and Up](https://onwardsandup.co.uk/instagram-trial-reels-small-creators/)). Meta reportedly tightened filtering of "low-quality" content in Reels and Explore around 18 Nov ([Dainik Jagran](https://english.dainikjagranmpcg.com/technology/instagram-to-limit-inappropriate-content-in-reels-explore-and-feed/article-44825), single source), another reason to keep volume low and every post distinct. Mosseri's only November feature was editing Stories for 15 minutes after posting (18 Nov, [Gizmodo](https://gizmodo.com/instagram-now-lets-you-edit-stories-you-already-posted-2000841943)).
-- **Year-end text-overlay trends** ([NewEngen, 20 Nov](https://newengen.com/insights/instagram-trends/)):
-  - "It's NO-vember": stacked "NO" lines naming habits to drop. It expires on 1 Dec.
-  - "Dear Santa, I'm a size…": a wishlist joke with a twist.
-  - "I feel like I haven't done much this year": year-end reflection.
-  - "No, no, no… yes!": a run of no's that ends on a yes payoff.
-- **Emotional hooks are outperforming neutral ones** ([Lightreel, 21 Nov](https://lightreel.ai/blogs/whats-trending-on-instagram)):
-  - Life-stage contrast: "Everyone my age is [milestone], and I'm still [problem]."
-  - "Things I stopped doing."
-  - Stark text on black before anything else.
-  - Lightreel also lists an "Is it cheating?" couples debate, which fits our red flag format.
-  - Carousels had no breakout this week.
-- **"Zoom in" hidden message** ([InMagic, 16 Nov](https://inmagic.ai/top-10-instagram-reels-to-try-this-week/)): tiny text that viewers have to zoom or pause to read. It's the same mechanic as our pause challenge, and evidence that it's still working.
+- **No algorithm change.** Nothing new was announced in November. The newest Mosseri statement (Stories Q&A, 23 Oct): Instagram focuses "a lot more" on content people send to friends than on comments, and sends per reach is "probably one of the most important metrics" for new creators ([ZoomSphere, 30 Oct](https://www.zoomsphere.com/blog/instagram-algorithm-2026-what-actually-gets-reach)). Mosseri has also said more impressions now go to posts under 24 hours old, so the first day decides each post ([Giovanni Perilli, 24 Nov](https://giovanniperilli.com/en/blog/new-instagram-features-november-2026/)). November's changes were tools, not ranking: the Edits app on Mac (5 Nov), carousels in Edits (8 Oct), and a test of 90-minute horizontal "Features" (26 Oct).
+- **Trending text formats (late Nov):**
+  - **"5 stages of being…":** 5 numbered beats of 2–3s each, going from confident to chaos, under 15s ([NewEngen, 27 Nov](https://newengen.com/insights/instagram-trends/)).
+  - **"These can coexist btw":** two thoughts that seem to contradict each other, both true ([SocialBee, 26 Nov](https://socialbee.com/blog/latest-instagram-trends/)).
+  - **"Paid me no mind":** naming a tiny thing you can't let go of ("when they leave my email on read"). It's the overthinking angle ([NewEngen, 27 Nov](https://newengen.com/insights/instagram-trends/)).
+  - **"I would do anything for you":** jokes about the small things you won't do for someone you love ([SocialBee, 26 Nov](https://socialbee.com/blog/latest-instagram-trends/), via search summary).
+  - **Year-end "I feel like I haven't done much this year":** an example has 480K views; the format lasts 3–4 weeks ([Chatfuel, 25 Nov](https://chatfuel.com/blog/instagram-reels-trends)). "Dear Santa, I'm a size…" runs through December; NO-vember expires 1 Dec.
+- **Hooks:** guides keep pointing to "precision oversharing", a hyper-specific confession that names a feeling people couldn't put into words. It's the same thing our thought posts do. Staged-feeling confessions backfire ([captain-hook.ai](https://captain-hook.ai/article/reels-hook-formats-2026), [Medium](https://medium.com/@viralboris/the-reel-hooks-that-are-actually-going-viral-right-now-2026-breakdown-5ad6af6fad06); both undated 2026 guides).
 - I found no new Robert McKeaveney material this week, so the tactics above stand.
 
 **Formats to lean on this week:**
-1. **Red flag or fair** (stories): concrete "is it cheating?"-style scenarios about exes, phones, stories and close friends. No Agree/Disagree buttons.
-2. **"Which is harder"** (`TextReel` choice, both accounts, new format name so we can track it): two short, heavy phrases ("I miss you" / "I'm proud of you"). The caption names who to send it to. This is the send play.
-3. **Finish the sentence with this week's hooks:** life-stage contrast ("Everyone my age is…, and I'm still…") and year-end lines ("I haven't done much this year, except…", "A small win nobody clapped for").
-4. **Rate it 1–10 and tier lists:** lowest skip after red flags.
-5. **Seasonal storyboards, at most 1 in 5:** NO-vember until 30 Nov, then "Dear Santa" through December. Open on stark text, put the punchline in a `redact`, and end on a sendable question.
-- **Brand:** prioritise deep questions and finish the sentence over hot takes.
+1. **Confession asks and first-person thoughts** (exp-askconfess, exp-thought, both accounts). These are our only real comment and send signal. Keep them hyper-specific and lowercase. Overthinking ("paid me no mind") and year-end pride are this week's angles.
+2. **Red flag or fair, also as tier lists:** "is it cheating?" scenarios. Text cards are capped at 1 in 4, so put the red-flag topics into `TierList` too (moving, 37% skip on stories).
+3. **"Send it to…" tier lists on brand:** hard-to-say phrases (the "which is harder" send play), texts that fix a day, apologies, year-end "things I stopped doing".
+4. **"5 stages of…" and "these can coexist" storyboards** (new experiments exp-stages and exp-coexist, at most 1 in 8 posts): a bold slam on frame 0, one beat every 2–3s, end on "which stage are you at?" or "which two are true for you?".
+5. **Twist stories with a warm payoff** (guess the ending, chat stories) on stories: "I would do anything for you" and secret-box/locked-door setups. "Dramatised story." always.
 
 **Hooks to try:**
-- "They text their ex 'happy birthday' every single year."
-- "They have a 'close friends' story and you're not on it."
-- "Which is harder to say to an ex? I was wrong / I miss you"
-- "Which is harder to hear? 'You've changed' / 'I'm not mad, just disappointed'"
-- "Everyone my age is getting engaged, and I'm still…"
-- "Everyone my age is buying houses. I'm just proud I…"
-- "I feel like I haven't done much this year, except…"
-- "It's NO-vember." (until 30 Nov)
-- "Dear Santa, all I want this year is…" (redact: "for them to text first. Just once.")
-- "'We need to talk' texts, ranked by how scared you should be"
+- "ok be honest. what's the pettiest thing you've ever done and never admitted?"
+- "they replied 'ok.' with a full stop and i've reread it for 3 hours like it's evidence"
+- "5 stages of finding out there's a group chat without you."
+- "These can both be true."
+- "My partner said they'd do anything for me. So I tested it."
+- "'Is it cheating?' moments, ranked"
+- "Texts that live in my head rent free, ranked"
+- "not to be dramatic but i got through a year i wasn't sure i'd survive. quietly proud of me"
+- "Things I stopped doing this year, ranked by how much lighter I feel"
+- "Dear Santa, I'm a size 'text me back first'." (December only)
 
 **Retire:**
-- Brand hot takes and unpopular opinions with Agree/Disagree buttons: 75% skip and 2.6s watch, with a 92 median for unpopular opinions. Already-queued ones can run, but write no new ones this week.
-- Storyboard `list` posts until the empty-start fix below is built (101 views, 67% skip).
-- NO-vember posts after 30 Nov. If one is still unposted on 1 Dec, skip it.
-- Still retired: voice stories, 3am searches, deep questions on stories, plain prompt posts, new meme carousels and bingo cards, and the still gradient.
+- NO-vember posts from 1 Dec. If one is still unposted, skip it.
+- New brand deep questions and finish-the-sentence posts: 6 of the week's 9 lowest brand posts were these. Already-queued ones can run.
+- Meme carousels, bingo and other still images until 1,000 followers (2–4 views each).
+- New pause challenges (64–73% skip, no shares) and plain storyboards without a "5 stages" or "send it to" angle.
+- Still retired: brand hot takes and unpopular opinions, storyboard `list` scenes, new AI-voiced posts, 3am searches, prompt posts and the still gradient.
 
 **Ideas to build** (don't build these from a posting run):
-- **List scene opens full:** a storyboard `list` scene should show item 1 on its first frame. Right now it shows ~0.4s of empty black after the cut, the likely cause of part of the storyboards' 66–78% skip.
-- **`fineprint` storyboard scene** for the "zoom in" trend: one normal line plus a second line in very small text (about 18px) that stays up for the whole scene, so viewers zoom or pause to read it, e.g. `{"type":"fineprint","text":"Read the small print.","small":"…"}`.
-- **`center` option on TextReel `choice` and `question`:** put the title in the middle third at about 1.5x size (it's now small, top-left) and A/B test it against the current layout on "Which is harder" posts.
-- **"No, no, no… yes!" scene:** 3–4 lines each stamped with a red NO on a beat, then a final line stamped with a green YES, for the year-end trend.
+- **Bigger tier-list hook on frame 0:** right now frame 0 is a small title over an empty grid (rendered check 30 Nov, `igb-tier-09`). Show the title at about 2x size in the middle for the first 1.2s, then shrink it to the top as the first item drops. Tier lists have the lowest skip of the moving formats, so the opening is the cheapest win.
+- **`stages` storyboard scene:** a big numeral (1–5) slams in with a short line beside it, one per beat, at 2–3s each, with a progress bar of 5 dots, e.g. `{"type":"stages","items":["it's probably nothing","it's not nothing",…]}`. The "5 stages of…" trend.
+- **`coexist` storyboard scene:** a split screen where two lines appear top and bottom at the same time, joined by "and" (not "VS"), e.g. `{"type":"coexist","top":"You can miss them","bottom":"and be glad it ended."}`. The current `versus` scene stamps "VS", which says the opposite.
+- Still open from last week: list scene opens full, `fineprint` scene, `center` option on TextReel, the "No, no, no… yes!" scene.
 
 ## Log of experiments
 Each line gives the date, what was tried and what happened. The scout appends here.
@@ -192,6 +188,13 @@ Each line gives the date, what was tried and what happened. The scout appends he
 - 2026-11-24: captions without the "Whispers is a place…" paragraph, with a searchable first line. Results pending.
 - 2026-11-28: experiment track started (1 in 4 posts): exp-longstory (ig-lst-01/02, a two-part dashcam story, Part 2 four posts later) and exp-carousel (igb-car-05/06) first, then exp-today and exp-pov. Reason: every format lands at the same reach (~115 accounts), so the ceiling is account-level, not format-level. Scale an experiment at 1.5x the account's median views after 5 posts; otherwise drop it.
 - 2026-11-28: watched the top #redditstories Shorts on YouTube (1.8M, 2M and 2M views). All three use the same recipe: (1) a real-looking satisfying video filling the screen (cake icing, watermelon cutting) or AI-generated realistic scenes changing every 2–3 seconds, (2) a person or character on top acting out the story, (3) word-by-word captions and a text-to-speech voice, (4) a fixed comment-bait line at the top (a maths puzzle or "1. 2. 3." ranking that makes people wait for #3), 16–30 seconds long. None of them is text over an abstract animation, which is what most of ours are. Most reuse other people's clips, which Instagram now stops recommending, so we copy the recipe, not the footage.
+- 2026-11-30: exp-askconfess continued: "pettiest thing you've ever done" (ig-ask-02). The first one (ig-ask-01) got 5 shares, 2 comments and 1 save, our best stories engagement ever. Watch comments and sends.
+- 2026-11-30: exp-thought continued with this week's angles: overthinking a full stop (ig-tht-02) and year-end quiet pride (igb-tht-02). The first two reached 180 and 220. Results pending.
+- 2026-11-30: new experiment exp-stages: "5 stages of finding out there's a group chat without you" storyboard (ig-sb-17), from the late-Nov "5 stages of being…" trend. Results pending.
+- 2026-11-30: new experiment exp-coexist: "These can both be true." storyboard (igb-sb-14), from the "these can coexist btw" trend. Results pending.
+- 2026-11-30: red flag topics as moving tier lists, to stay under the 1-in-4 text card cap: "is it cheating?" moments (ig-tier-06) and texts that live in my head rent free (ig-tier-07). Results pending.
+- 2026-11-30: "send it to…" tier lists on brand (igb-tier-09 to -15): hard-to-say phrases (the which-is-harder send play), texts that fix a bad day, things I stopped doing this year, apologies, small kindnesses from strangers, December plans and reasons to text someone you miss. Watch sends per reach. Results pending.
+- 2026-11-30: warm-twist fiction on stories: the family chat leak (ig-chat-08), the "I'd do anything for you" nugget test (ig-chat-09), the roommate's wall (ig-twist-03) and the dad's locked box (ig-twist-04). Results pending.
 
 ## Ideas to build (from the 28 Nov video study)
 - **Satisfying real-world backgrounds of our own:** render 6–10 loops in Blender on Muneer's PC (cake icing, soap or kinetic-sand cutting, marble runs, paint pouring), 1080x1920, 20–30s, and let VoiceStory and TextReel use them as `bg`. This is the biggest visual gap between us and what goes viral.

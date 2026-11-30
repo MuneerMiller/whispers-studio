@@ -929,6 +929,350 @@
     "caption": "my sister borrowed my car and the last text ended me. what's worse here?\n\nDramatised story.\n\n#storytime #siblings #drama #textstory"
   },
   {
+    "code": "ig-ask-02",
+    "account": "stories",
+    "format": "Ask confess",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 6,
+    "props": {
+      "layout": "question",
+      "bg": "ring",
+      "title": "ok be honest. what's the pettiest thing you've ever done and never admitted?",
+      "cta": "comments are open",
+      "seconds": 6,
+      "seed": 2
+    },
+    "caption": "the pettiest thing you've ever done and never told anyone. go, nobody knows it's you \ud83e\udd2b\n\n#confessions #petty #anonymous #tellme",
+    "ab": "exp-askconfess"
+  },
+  {
+    "code": "ig-tier-06",
+    "account": "stories",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "'Is it cheating?' moments, ranked",
+      "items": [
+        {
+          "text": "following their ex's mom",
+          "tier": "C"
+        },
+        {
+          "text": "liking an ex's old photo",
+          "tier": "B"
+        },
+        {
+          "text": "a close friends story you're not on",
+          "tier": "B"
+        },
+        {
+          "text": "'goodnight' texts to someone else",
+          "tier": "A"
+        },
+        {
+          "text": "saving someone under a fake name",
+          "tier": "S"
+        },
+        {
+          "text": "a second account you found by accident",
+          "tier": "S"
+        }
+      ],
+      "question": "Wrong tier? Argue below"
+    },
+    "caption": "is it cheating? moments ranked from 'fine' to 'pack your bags'. which tier would you move? send it to the friend who always defends them \ud83d\udc47\n\n#redflags #relationships #cheating #couples"
+  },
+  {
+    "code": "ig-chat-08",
+    "account": "stories",
+    "format": "Text story",
+    "content_type": "Dramatised",
+    "composition": "ChatReel",
+    "props": {
+      "hook": "My sister sent this to the family group chat by accident",
+      "contact": "Sister",
+      "messages": [
+        {
+          "from": "them",
+          "text": "ok I'm telling them tonight. wish me luck"
+        },
+        {
+          "from": "me",
+          "text": "telling who what??"
+        },
+        {
+          "from": "them",
+          "text": "WRONG CHAT"
+        },
+        {
+          "from": "them",
+          "text": "delete delete delete"
+        },
+        {
+          "from": "me",
+          "text": "mom has already seen it"
+        },
+        {
+          "from": "me",
+          "text": "she's typing"
+        },
+        {
+          "from": "them",
+          "text": "fine. I quit my job 3 months ago"
+        },
+        {
+          "from": "me",
+          "text": "so where do you go every morning"
+        },
+        {
+          "from": "them",
+          "text": "a cafe. I've been writing a book. about us"
+        }
+      ],
+      "question": "Who should she tell first?",
+      "seed": 4
+    },
+    "caption": "my sister sent a secret to the family group chat by accident\u2026 and it was about us. who does she tell first?\n\nDramatised story.\n\n#familygroupchat #siblings #storytime #secrets"
+  },
+  {
+    "code": "ig-tht-02",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "ring",
+      "title": "they replied 'ok.' with a full stop and i've reread it for 3 hours like it's evidence",
+      "cta": "just me?",
+      "seconds": 7,
+      "seed": 4
+    },
+    "caption": "overthinking one full stop for 3 hours, a normal tuesday \ud83e\udee0\n\n#overthinking #texting #relatable",
+    "ab": "exp-thought"
+  },
+  {
+    "code": "ig-twist-03",
+    "account": "stories",
+    "format": "Guess the ending",
+    "content_type": "Dramatised",
+    "composition": "TwistReel",
+    "props": {
+      "hook": "Guess the ending",
+      "setup": [
+        "My roommate always locks her door when she leaves.",
+        "Today she forgot.",
+        "I went in for a charger. Her wall was covered in photos of me..."
+      ],
+      "ending": "...she's been planning my surprise birthday for 4 months. With a spreadsheet. I just ruined it.",
+      "question": "Do you tell her you saw?",
+      "bg": "ring"
+    },
+    "caption": "my roommate's wall was covered in photos of me\u2026 guess why. do you tell her you saw it?\n\nDramatised story.\n\n#roommates #storytime #surprise #guesstheending"
+  },
+  {
+    "code": "ig-sb-17",
+    "account": "stories",
+    "format": "Storyboard",
+    "content_type": "Prompt",
+    "composition": "StoryboardReel",
+    "ab": "exp-stages",
+    "props": {
+      "scenes": [
+        {
+          "type": "slam",
+          "text": "5 stages of finding out there's a group chat without you.",
+          "bg": "black",
+          "transition": "cut"
+        },
+        {
+          "type": "type",
+          "text": "1. it's probably for my surprise.",
+          "bg": "cream"
+        },
+        {
+          "type": "glitch",
+          "text": "2. my birthday was in March.",
+          "bg": "red"
+        },
+        {
+          "type": "zoom",
+          "text": "3. checking who's in it.",
+          "bg": "blue"
+        },
+        {
+          "type": "slam",
+          "text": "4. it's everyone.",
+          "bg": "yellow"
+        },
+        {
+          "type": "redact",
+          "text": "5. acceptance:",
+          "hidden": "you start a group chat without them.",
+          "bg": "purple"
+        },
+        {
+          "type": "question",
+          "text": "Which stage are you at?",
+          "sub": "send it to the group chat",
+          "bg": "pink",
+          "transition": "flash"
+        }
+      ]
+    },
+    "caption": "5 stages of finding out your friends have a group chat without you. which stage are you at? send it to the group chat and watch who goes quiet\n\n#groupchat #friends #relatable #memes"
+  },
+  {
+    "code": "ig-tier-07",
+    "account": "stories",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Texts that live in my head rent free, ranked",
+      "items": [
+        {
+          "text": "'haha'",
+          "tier": "C"
+        },
+        {
+          "text": "'wyd' at 2am",
+          "tier": "B"
+        },
+        {
+          "text": "seen, no reply",
+          "tier": "A"
+        },
+        {
+          "text": "'lol ok'",
+          "tier": "A"
+        },
+        {
+          "text": "'we need to talk'",
+          "tier": "S"
+        },
+        {
+          "text": "'ok.' with a full stop",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one ruins your whole day?"
+    },
+    "caption": "texts that live in my head rent free, ranked by how much they ruin my day. which one gets you? send it to the person who sends 'ok.'\n\n#overthinking #texting #relatable #funny"
+  },
+  {
+    "code": "ig-chat-09",
+    "account": "stories",
+    "format": "Text story",
+    "content_type": "Dramatised",
+    "composition": "ChatReel",
+    "props": {
+      "hook": "My partner said they'd do anything for me. So I tested it.",
+      "contact": "Partner",
+      "messages": [
+        {
+          "from": "me",
+          "text": "would you take a bullet for me"
+        },
+        {
+          "from": "them",
+          "text": "obviously"
+        },
+        {
+          "from": "me",
+          "text": "drive 3 hours to pick me up at 2am"
+        },
+        {
+          "from": "them",
+          "text": "already in the car"
+        },
+        {
+          "from": "me",
+          "text": "give me the last chicken nugget"
+        },
+        {
+          "from": "them",
+          "text": "..."
+        },
+        {
+          "from": "them",
+          "text": "let's not get crazy"
+        },
+        {
+          "from": "me",
+          "text": "you hesitated"
+        },
+        {
+          "from": "them",
+          "text": "it's the LAST one"
+        }
+      ],
+      "question": "Red flag or fair?",
+      "seed": 9
+    },
+    "caption": "they said they'd do anything for me, so i tested it with the last chicken nugget. red flag or fair?\n\nDramatised story.\n\n#couples #relationships #funny #textstory"
+  },
+  {
+    "code": "ig-twist-04",
+    "account": "stories",
+    "format": "Guess the ending",
+    "content_type": "Dramatised",
+    "composition": "TwistReel",
+    "props": {
+      "hook": "Guess the ending",
+      "setup": [
+        "My dad has kept a locked box in the garage for 20 years.",
+        "Nobody is allowed to touch it.",
+        "Tonight he finally opened it in front of all of us..."
+      ],
+      "ending": "...every drawing I ever made him, labelled with my age. Even the terrible ones. Especially those.",
+      "question": "Did you guess it?",
+      "bg": "ring"
+    },
+    "caption": "my dad kept a locked box in the garage for 20 years and nobody was allowed near it. guess what was inside. send it to your dad \ud83e\udd0d\n\nDramatised story.\n\n#dads #family #wholesome #guesstheending"
+  },
+  {
+    "code": "ig-tier-08",
+    "account": "stories",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Things I swore I'd stop doing this year, ranked by how badly I failed",
+      "items": [
+        {
+          "text": "drinking more water",
+          "tier": "C"
+        },
+        {
+          "text": "sleeping at a normal time",
+          "tier": "B"
+        },
+        {
+          "text": "buying things at 2am",
+          "tier": "A"
+        },
+        {
+          "text": "saying 'I'm fine'",
+          "tier": "A"
+        },
+        {
+          "text": "checking their profile",
+          "tier": "S"
+        },
+        {
+          "text": "'on my way' from bed",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one did you actually quit?"
+    },
+    "caption": "things i swore i'd stop doing this year, ranked by how badly i failed. which one did you actually quit? send it to the friend who's still 'on the way'\n\n#newyearsresolutions #relatable #yearend #funny"
+  },
+  {
     "code": "ig-chat-01",
     "account": "stories",
     "format": "Text story",
@@ -2668,6 +3012,354 @@
       "seed": 3
     },
     "caption": "you don't owe someone a birthday invite just because they invited you. fair, or petty? \ud83d\udc47\n\n#hottake #friendship #etiquette #unpopularopinion"
+  },
+  {
+    "code": "igb-tht-02",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "ring",
+      "title": "not to be dramatic but i got through a year i wasn't sure i'd survive. quietly proud of me",
+      "cta": "just me?",
+      "seconds": 7,
+      "seed": 5
+    },
+    "caption": "a whole year you weren't sure about, and you're still here. quietly proud of you too \ud83e\udd0d\n\n#selfgrowth #proudofyou #yearend",
+    "ab": "exp-thought"
+  },
+  {
+    "code": "igb-tier-09",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Things that are hard to say, ranked by how hard",
+      "items": [
+        {
+          "text": "'I need help'",
+          "tier": "A"
+        },
+        {
+          "text": "'I was wrong'",
+          "tier": "A"
+        },
+        {
+          "text": "'I'm not okay'",
+          "tier": "S"
+        },
+        {
+          "text": "'I miss you'",
+          "tier": "B"
+        },
+        {
+          "text": "'I'm proud of you'",
+          "tier": "B"
+        },
+        {
+          "text": "'No'",
+          "tier": "C"
+        }
+      ],
+      "question": "Which one is hardest for you?"
+    },
+    "caption": "things that are hard to say out loud, ranked by how hard they are. which one would you move up? send it to someone you need to say one to \ud83e\udd0d\n\n#honesty #feelings #friendship #relationships"
+  },
+  {
+    "code": "igb-sb-14",
+    "account": "brand",
+    "format": "Storyboard",
+    "content_type": "Prompt",
+    "composition": "StoryboardReel",
+    "ab": "exp-coexist",
+    "props": {
+      "scenes": [
+        {
+          "type": "slam",
+          "text": "These can both be true.",
+          "bg": "black",
+          "transition": "cut"
+        },
+        {
+          "type": "type",
+          "text": "You can miss them",
+          "bg": "cream"
+        },
+        {
+          "type": "slam",
+          "text": "and be glad it ended.",
+          "bg": "blue"
+        },
+        {
+          "type": "type",
+          "text": "You can love your family",
+          "bg": "cream"
+        },
+        {
+          "type": "slam",
+          "text": "and need space from them.",
+          "bg": "green"
+        },
+        {
+          "type": "question",
+          "text": "Which two are true for you right now?",
+          "sub": "send it to someone who gets it",
+          "bg": "purple",
+          "transition": "flash"
+        }
+      ]
+    },
+    "caption": "missing someone and being glad it ended can both be true. which two are true for you right now? send it to someone who gets it\n\n#healing #selfgrowth #feelings #relatable"
+  },
+  {
+    "code": "igb-tier-10",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Texts that fix a bad day, ranked",
+      "items": [
+        {
+          "text": "a meme with no context",
+          "tier": "C"
+        },
+        {
+          "text": "'how did it go?'",
+          "tier": "B"
+        },
+        {
+          "text": "'thinking of you'",
+          "tier": "A"
+        },
+        {
+          "text": "'I'm outside'",
+          "tier": "A"
+        },
+        {
+          "text": "'I'm proud of you'",
+          "tier": "S"
+        },
+        {
+          "text": "'I saw this and thought of you'",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one do you need today?"
+    },
+    "caption": "texts that can fix a whole bad day, ranked. which one do you need today? send the S tier one to someone right now \ud83e\udd0d\n\n#friendship #kindness #texting #wholesome"
+  },
+  {
+    "code": "igb-rate-08",
+    "account": "brand",
+    "format": "Rate it 1-10",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "scale",
+      "bg": "ring",
+      "title": "How well did you actually look after yourself this year?",
+      "cta": "Drop a number",
+      "seconds": 9,
+      "seed": 4
+    },
+    "caption": "how well did you actually look after yourself this year? 1 = running on empty, 10 = finally put myself first. be honest \ud83d\udc47\n\n#selfcare #yearend #healing #honesty",
+    "ab": "silent"
+  },
+  {
+    "code": "igb-tier-11",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Things I stopped doing this year, ranked by how much lighter I feel",
+      "items": [
+        {
+          "text": "checking who viewed my story",
+          "tier": "C"
+        },
+        {
+          "text": "saying yes to every plan",
+          "tier": "B"
+        },
+        {
+          "text": "explaining myself twice",
+          "tier": "A"
+        },
+        {
+          "text": "chasing people who don't text back",
+          "tier": "A"
+        },
+        {
+          "text": "waiting to feel 'ready'",
+          "tier": "S"
+        },
+        {
+          "text": "apologising for having feelings",
+          "tier": "S"
+        }
+      ],
+      "question": "What did you stop doing?"
+    },
+    "caption": "things i stopped doing this year, ranked by how much lighter i feel. what did you stop doing? send it to the friend who helped you stop \ud83e\udd0d\n\n#selfgrowth #lettinggo #yearend #healing"
+  },
+  {
+    "code": "igb-tier-12",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Apologies, ranked by how much they actually fix",
+      "items": [
+        {
+          "text": "'sorry you feel that way'",
+          "tier": "D"
+        },
+        {
+          "text": "'my bad'",
+          "tier": "C"
+        },
+        {
+          "text": "a long text at 3am",
+          "tier": "B"
+        },
+        {
+          "text": "'I'm sorry, I was wrong'",
+          "tier": "A"
+        },
+        {
+          "text": "showing up to say it",
+          "tier": "S"
+        },
+        {
+          "text": "changing what you did",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one have you never had?"
+    },
+    "caption": "apologies, ranked by how much they actually fix. which one have you never had? send it to someone who owes you the S tier \ud83d\udc47\n\n#apology #relationships #honesty #friendship"
+  },
+  {
+    "code": "igb-tier-13",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Small kindnesses from strangers, ranked",
+      "items": [
+        {
+          "text": "holding the lift",
+          "tier": "C"
+        },
+        {
+          "text": "'you dropped this'",
+          "tier": "B"
+        },
+        {
+          "text": "letting you go first in the queue",
+          "tier": "B"
+        },
+        {
+          "text": "telling you your tag is out",
+          "tier": "A"
+        },
+        {
+          "text": "a compliment out of nowhere",
+          "tier": "S"
+        },
+        {
+          "text": "a smile on a really bad day",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one made your year?"
+    },
+    "caption": "small kindnesses from strangers, ranked by how long they stayed with you. which one made your year? send it to someone who does these \ud83e\udd0d\n\n#kindness #wholesome #strangers #smallthings"
+  },
+  {
+    "code": "igb-tier-14",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "December plans, ranked by how likely we are to do them",
+      "items": [
+        {
+          "text": "start the gym before January",
+          "tier": "D"
+        },
+        {
+          "text": "finally reply to everyone",
+          "tier": "D"
+        },
+        {
+          "text": "sort out my sleep",
+          "tier": "C"
+        },
+        {
+          "text": "see the friends I keep saying I'll see",
+          "tier": "B"
+        },
+        {
+          "text": "call my grandparents more",
+          "tier": "A"
+        },
+        {
+          "text": "rest without feeling guilty",
+          "tier": "S"
+        }
+      ],
+      "question": "Which one are you actually doing?"
+    },
+    "caption": "december plans, ranked by how likely we are to actually do them. which one are you doing for real? send it to the friend you keep saying you'll see\n\n#december #relatable #yearend #friendship"
+  },
+  {
+    "code": "igb-tier-15",
+    "account": "brand",
+    "format": "Tier list",
+    "content_type": "Prompt",
+    "composition": "TierList",
+    "props": {
+      "title": "Reasons to text someone you miss, ranked",
+      "items": [
+        {
+          "text": "you heard 'your' song",
+          "tier": "C"
+        },
+        {
+          "text": "you passed 'your' place",
+          "tier": "B"
+        },
+        {
+          "text": "you saw an old photo",
+          "tier": "B"
+        },
+        {
+          "text": "they crossed your mind for no reason",
+          "tier": "A"
+        },
+        {
+          "text": "life is short",
+          "tier": "S"
+        },
+        {
+          "text": "they're probably missing you too",
+          "tier": "S"
+        }
+      ],
+      "question": "Who did you think of?"
+    },
+    "caption": "reasons to text someone you miss, ranked. you thought of someone just now, didn't you? send it to them \ud83e\udd0d\n\n#missingyou #friendship #feelings #texting"
   },
   {
     "code": "igb-hot-04",
