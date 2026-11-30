@@ -30,7 +30,8 @@ const serif = 'Newsreader, Georgia, serif';
 const sans = '"Instrument Sans", system-ui, sans-serif';
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const pop = (t: number, at: number) => interpolate(t, [at, at + 0.25], [0, 1], {...clamp, easing: Easing.out(Easing.back(1.7))});
-const fade = (t: number, at: number) => interpolate(t, [at, at + 0.35], [0, 1], clamp);
+const fade = (t: number, at: number) => interpolate(t, [at, at + 0.5], [0, 1], {...clamp, easing: Easing.out(Easing.quad)});
+const settle = (t: number, at: number) => interpolate(t, [at, at + 0.5], [0.96, 1], {...clamp, easing: Easing.out(Easing.quad)});
 const HUES = [['#3a2150', '#1d3550'], ['#4a2638', '#24304f'], ['#1d3550', '#3a2a18'], ['#2b1d4a', '#14363a']];
 const stroke = {WebkitTextStroke: '10px #000', paintOrder: 'stroke fill'} as const;
 
@@ -48,7 +49,7 @@ export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, it
   // 'plain' (Muneer, 30 Nov: just the text): no animation behind it; the movement is the words arriving one by one
   // (the first three are there on frame 0, so the hook reads at once), plus a slow push-in.
   const plain = bg === 'plain';
-  const shownWords = plain && layout !== 'finish' ? Math.min(title.split(' ').length, 3 + Math.floor(t * 5)) : Infinity;
+  const shownWords = plain && layout !== 'finish' ? title.split(' ').length : Infinity;
   const push = plain ? interpolate(t, [0, seconds], [1, 1.06]) : 1;
   const [a, b] = HUES[seed % HUES.length];
   const grad = `radial-gradient(60% 45% at ${30 + 20 * Math.sin(t * 0.5)}% ${35 + 10 * Math.cos(t * 0.4)}%, ${a} 0%, transparent 70%), radial-gradient(60% 45% at ${70 - 20 * Math.sin(t * 0.45)}% ${70 + 10 * Math.sin(t * 0.35)}%, ${b} 0%, transparent 70%), ${INK}`;
@@ -69,13 +70,17 @@ export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, it
       {bg === 'spiro' && <Spiro frame={frame} />}
       <AbsoluteFill style={{padding: busy ? '150px 80px 0' : '0 90px', justifyContent: busy ? 'flex-start' : 'center', transform: `scale(${push})`}}>
         <div style={{marginTop: 0, fontFamily: serif, fontWeight: 500, fontSize: titleSize, lineHeight: 1.08, color: PAPER, ...(busy ? stroke : {})}}>
-          {typed}{layout === 'finish' && <span style={{opacity: cursor ? 1 : 0, color: BRASS}}>|</span>}
+          {Number.isFinite(shownWords) ? title.split(' ').map((w, i, all) => {
+            const at = i < 3 ? 0 : (i - 2) / 5;
+            const o = i < 3 ? 0.5 + 0.5 * fade(t, 0) : fade(t, at);
+            return <span key={i} style={{opacity: o}}>{w}{i < all.length - 1 ? ' ' : ''}</span>;
+          }) : typed}{layout === 'finish' && <span style={{opacity: cursor ? 1 : 0, color: BRASS}}>|</span>}
         </div>
 
         {layout === 'choice' && (
           <div style={{marginTop: 46, display: 'flex', flexDirection: 'column', gap: 24}}>
             {items.slice(0, 2).map((it, i) => (
-              <div key={i} style={{transform: `scale(${pop(t, 0.8 + i * 0.5)})`, transformOrigin: 'left center', display: 'flex', gap: 24, alignItems: 'center', background: 'rgba(246,239,226,0.94)', borderRadius: 28, padding: '26px 32px'}}>
+              <div key={i} style={{opacity: fade(t, 0.8 + i * 0.5), transform: `scale(${settle(t, 0.8 + i * 0.5)})`, transformOrigin: 'left center', display: 'flex', gap: 24, alignItems: 'center', background: 'rgba(246,239,226,0.94)', borderRadius: 28, padding: '26px 32px'}}>
                 <span style={{fontFamily: sans, fontWeight: 700, fontSize: 44, color: INK, background: BRASS, borderRadius: 999, width: 72, height: 72, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>{'AB'[i]}</span>
                 <span style={{fontFamily: serif, fontSize: 50, lineHeight: 1.12, color: INK}}>{it}</span>
               </div>
@@ -96,15 +101,15 @@ export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, it
 
         {layout === 'flag' && (
           <div style={{marginTop: 50, display: 'flex', gap: 24}}>
-            <div style={{transform: `scale(${pop(t, 1.6)})`, fontFamily: sans, fontWeight: 700, fontSize: 48, color: PAPER, background: '#c2414b', padding: '22px 36px', borderRadius: 999}}>{items[0] ?? 'Red flag'}</div>
-            <div style={{transform: `scale(${pop(t, 1.9)})`, fontFamily: sans, fontWeight: 700, fontSize: 48, color: INK, background: '#7fd1a8', padding: '22px 36px', borderRadius: 999}}>{items[1] ?? 'Fair enough'}</div>
+            <div style={{opacity: fade(t, 1.6), transform: `scale(${settle(t, 1.6)})`, fontFamily: sans, fontWeight: 700, fontSize: 48, color: PAPER, background: '#c2414b', padding: '22px 36px', borderRadius: 999}}>{items[0] ?? 'Red flag'}</div>
+            <div style={{opacity: fade(t, 1.9), transform: `scale(${settle(t, 1.9)})`, fontFamily: sans, fontWeight: 700, fontSize: 48, color: INK, background: '#7fd1a8', padding: '22px 36px', borderRadius: 999}}>{items[1] ?? 'Fair enough'}</div>
           </div>
         )}
 
         {layout === 'scale' && (
           <div style={{marginTop: 50, display: 'flex', gap: 10, flexWrap: 'wrap'}}>
             {Array.from({length: 10}).map((_, i) => (
-              <div key={i} style={{transform: `scale(${pop(t, 1.2 + i * 0.08)})`, width: 80, height: 80, borderRadius: 20, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: sans, fontWeight: 700, fontSize: 40, color: INK, background: `hsl(${i * 12}, 70%, ${72 - i * 2}%)`}}>{i + 1}</div>
+              <div key={i} style={{opacity: fade(t, 1.2 + i * 0.08), transform: `scale(${settle(t, 1.2 + i * 0.08)})`, width: 80, height: 80, borderRadius: 20, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: sans, fontWeight: 700, fontSize: 40, color: INK, background: `hsl(${i * 12}, 70%, ${72 - i * 2}%)`}}>{i + 1}</div>
             ))}
           </div>
         )}
