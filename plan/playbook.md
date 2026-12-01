@@ -20,7 +20,23 @@ This is the living strategy. Every run that writes posts reads it first. The wee
   - If a format's views hold but watch time is low, shorten it.
 - **Highlight the thing:** circles, arrows or a colour pop on the key word (`slam` already colours the last word).
 
-## Views plan (started 2026-11-18, reviewed 2026-11-25, next review 2026-12-01)
+## Views plan (started 2026-11-18, reviewed 2026-11-25 and 2026-12-01)
+**Review 1 Dec (medians per account; log/metrics.json of 1 Dec 05:41):**
+| Stories | posts | views | watch s | skip % | shares | comments |
+|---|---|---|---|---|---|---|
+| 14-17 Nov, 10/day | 30 | 124 | 4.9 | 55 | 1 | 0 |
+| 18-23 Nov, 3/day | 19 | 150 | 5.9 | 46 | 3 | 0 |
+| 24-30 Nov, 4/day | 23 | 160 | 6.2 | 41 | 7 | 2 |
+
+| Brand | posts | views | watch s | skip % | shares | comments |
+|---|---|---|---|---|---|---|
+| 14-17 Nov, 10/day | 30 | 152 | 2.8 | 80 | 0 | 1 |
+| 18-23 Nov, 3/day | 19 | 150 | 6.0 | 46 | 21 | 1 |
+| 24-30 Nov, 4/day | 23 | 112 | 6.5 | 41 | 8 | 2 |
+
+- Fewer posts a day keeps helping retention on both accounts (skip 55-80% down to 41%, watch time up). Stories views rose steadily; brand views fell in the 4/day week (112) even though people watched longer.
+- Spoken-hook test: 15 voiced vs 14 silent. Voiced skip 36.1% vs 41.3% (5.2 points lower), watch 7.2 s vs 6.6 s, but views 122 vs 164 and no shares on either. That technically meets the "voice every TextReel" bar set on 25 Nov, but it conflicts with Muneer's newer direction (30 Nov to 1 Dec: organic, music-led posts, no AI voice), so it was NOT switched on. It's Muneer's call.
+- ig-rate-05 never got any reach (0 views, 0 reach since posting). Likely held back by Instagram; worth Muneer checking it in the app.
 **Diagnosis:** after 60 posts, every Reel lands at 100–200 views with almost no likes, comments or shares, and no outliers. When everything stalls in the same range, the problem is the account's trust and the retention signals, not one weak hook. Two things made it worse: a brand-new account jumping to 10 near-identical videos a day (it reads like a content farm), and nothing telling us *where* viewers swipe away.
 
 **What changed:**
