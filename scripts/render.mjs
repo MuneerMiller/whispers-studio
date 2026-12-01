@@ -128,7 +128,9 @@ catch { execFileSync('python3', ['-m', 'pip', 'install', '--break-system-package
 if (P.music && !voice) {
   const spec = path.join('work', `${code}.music.json`);
   fs.writeFileSync(spec, JSON.stringify({ seconds, words: String(P.title ?? P.hook ?? '').split(' ').filter(Boolean), music: { seed: P.seed ?? 1, ...P.music } }));
-  execFileSync('node', ['audio/quote_score.js', spec, audioPath], { stdio: 'inherit' });
+  // MUSIC=wash (or props.music.style "wash"): the held, slowed sound from Muneer's 1 Dec references (audio/wash_score.js)
+  const scorer = (process.env.MUSIC || P.music.style) === 'wash' ? 'audio/wash_score.js' : 'audio/quote_score.js';
+  execFileSync('node', [scorer, spec, audioPath], { stdio: 'inherit' });
   fs.rmSync(spec, { force: true });
 } else execFileSync('python3', ['audio/mixgen.py', voice ? voice.vo : 'none', audioPath, String(seconds), String(post.props?.seed ?? 1)], { stdio: 'inherit' });
 // Storyboards get sound effects on every cut and hit, timed from the same timeline the picture uses.
