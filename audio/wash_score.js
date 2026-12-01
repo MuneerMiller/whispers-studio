@@ -21,6 +21,9 @@ const MAN = JSON.parse(fs.readFileSync(path.join(SAMPLES, 'manifest.json'), 'utf
 const spec = JSON.parse(fs.readFileSync(specFile, 'utf8'));
 const M = spec.music || {};
 const DUR = Math.max(6, spec.seconds || 30);
+// two versions on trial for the week of 1 Dec (Muneer: trial and error it): "wash" = held strings under a soft piano,
+// "wash-piano" = the piano alone, slowed and washed. props.music.style picks; render.mjs passes it through.
+const PIANO_ONLY = M.style === 'wash-piano';
 const SLOW = 0.82; // the "slowed" feel: everything plays at 82% speed, so it's lower and longer
 const RDUR = DUR * SLOW + 0.5; // render this long, then slow it to DUR
 const N = Math.ceil((RDUR + 0.2) * SR);
@@ -74,9 +77,9 @@ const put = (bus, s, t, g, pan = 0, send = 0.6) => {
 const sect = (m) => (m < 55 ? 'cello' : m < 67 ? 'viola' : 'violin');
 for (let t = 0, i = 0; t < RDUR - 1; t += hold, i++) {
   const c = loop[i % loop.length], len = hold + 1.2; // each chord overlaps the next: they blur
-  c.forEach((m, k) => put(strings, held(sect(m), m, len, {attack: i === 0 ? 0.8 : 1.8}), t, k === 0 ? 0.45 : 0.3, (k - 1.5) * 0.3));
-  // the piano: one soft chord as each new one arrives, nothing more
-  c.forEach((m, k) => put(piano, held('piano', k === 0 ? m + 12 : m, hold, {attack: 0.01, release: 1.5}), t + 0.05 * k + rnd() * 0.02, 0.22, (k - 1.5) * 0.2, 0.8));
+  if (!PIANO_ONLY) c.forEach((m, k) => put(strings, held(sect(m), m, len, {attack: i === 0 ? 0.8 : 1.8}), t, k === 0 ? 0.45 : 0.3, (k - 1.5) * 0.3));
+  // the piano: one soft chord as each new one arrives (rolled slowly and left to ring when it plays alone)
+  c.forEach((m, k) => put(piano, held('piano', k === 0 ? m + 12 : m, PIANO_ONLY ? len : hold, {attack: 0.01, release: PIANO_ONLY ? 2.2 : 1.5}), t + (PIANO_ONLY ? 0.12 : 0.05) * k + rnd() * 0.02, PIANO_ONLY ? 0.42 : 0.22, (k - 1.5) * 0.2, PIANO_ONLY ? 1 : 0.8));
 }
 // ending: the last chord just keeps ringing into the fade (resolve or hang only changes nothing audible here)
 
@@ -90,4 +93,4 @@ execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', tmp, '-af',
   `asetrate=${SR * SLOW},aresample=${SR},lowpass=f=3800,lowpass=f=3800,acompressor=threshold=-24dB:ratio=2:attack=200:release=1500,loudnorm=I=-16:TP=-1.5:LRA=4,atrim=0:${DUR}`,
   '-ar', String(SR), outFile]);
 fs.rmSync(tmp, {force: true});
-console.log(`wash (${which}): strings and piano, slowed to ${SLOW}, ${DUR}s -> ${outFile}`);
+console.log(`${PIANO_ONLY ? 'wash-piano' : 'wash'} (${which}): ${PIANO_ONLY ? 'piano alone' : 'strings and piano'}, slowed to ${SLOW}, ${DUR}s -> ${outFile}`);

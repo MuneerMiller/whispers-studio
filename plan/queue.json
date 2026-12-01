@@ -20,7 +20,8 @@
         "mood": "tender",
         "ending": "resolve",
         "turn_at": 8.1,
-        "quiet_before": true
+        "quiet_before": true,
+        "style": "wash"
       }
     },
     "caption": "she says it like it's nothing. it's everything. Dramatised story.\n\n#family #parents #love #relatable #feelings"
@@ -71,7 +72,8 @@
         "mood": "longing",
         "ending": "hang",
         "turn_at": 8.1,
-        "quiet_before": true
+        "quiet_before": true,
+        "style": "wash-piano"
       }
     },
     "caption": "the last one came two years too late. Dramatised story.\n\n#family #parents #love #relatable #feelings"
@@ -122,7 +124,8 @@
         "mood": "ache",
         "ending": "hang",
         "turn_at": 6.65,
-        "quiet_before": true
+        "quiet_before": true,
+        "style": "wash"
       }
     },
     "caption": "some sentences stay with you for twenty years. Dramatised story.\n\n#family #parents #love #relatable #feelings"
@@ -148,7 +151,8 @@
         "mood": "tender",
         "ending": "resolve",
         "turn_at": 8.1,
-        "quiet_before": true
+        "quiet_before": true,
+        "style": "wash"
       }
     },
     "caption": "twelve years and she still says it before work. Dramatised story.\n\n#family #parents #love #relatable #feelings"
@@ -173,7 +177,8 @@
         "mood": "tender",
         "ending": "hang",
         "turn_at": 6.65,
-        "quiet_before": true
+        "quiet_before": true,
+        "style": "wash-piano"
       }
     },
     "caption": "friendships like this don't happen twice. Dramatised story.\n\n#family #parents #love #relatable #feelings"
@@ -198,7 +203,8 @@
         "mood": "longing",
         "ending": "hang",
         "turn_at": 6.65,
-        "quiet_before": true
+        "quiet_before": true,
+        "style": "wash-piano"
       }
     },
     "caption": "i'd give anything to hear one more of them. Dramatised story.\n\n#family #parents #love #relatable #feelings"
@@ -223,7 +229,8 @@
         "mood": "ache",
         "ending": "hang",
         "turn_at": 6.65,
-        "quiet_before": true
+        "quiet_before": true,
+        "style": "wash"
       }
     },
     "caption": "read from top to bottom, it's the whole story. Dramatised story.\n\n#family #parents #love #relatable #feelings"
@@ -248,7 +255,8 @@
         "mood": "tender",
         "ending": "resolve",
         "turn_at": 6.65,
-        "quiet_before": true
+        "quiet_before": true,
+        "style": "wash"
       }
     },
     "caption": "fourteen and still sneaking it in. Dramatised story.\n\n#family #parents #love #relatable #feelings"
@@ -273,7 +281,8 @@
         "mood": "tender",
         "ending": "resolve",
         "turn_at": 6.65,
-        "quiet_before": true
+        "quiet_before": true,
+        "style": "wash-piano"
       }
     },
     "caption": "he waited until the engine was running. Dramatised story.\n\n#family #parents #love #relatable #feelings"
@@ -298,7 +307,8 @@
         "mood": "tender",
         "ending": "resolve",
         "turn_at": 6.65,
-        "quiet_before": true
+        "quiet_before": true,
+        "style": "wash-piano"
       }
     },
     "caption": "she'll deny ever saying this. Dramatised story.\n\n#family #parents #love #relatable #feelings"
@@ -373,7 +383,7 @@
         "Disagree"
       ]
     },
-    "caption": "Unpopular opinion: splitting the bill on a first date is fine. Agree or disagree? Fight it out \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "Unpopular opinion: splitting the bill on a first date is fine. Agree or disagree? Fight it out 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "ig-hot-02",
@@ -395,7 +405,7 @@
         "Disagree"
       ]
     },
-    "caption": "Unpopular opinion: you don't owe anyone a reply. Agree? \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "Unpopular opinion: you don't owe anyone a reply. Agree? 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "ig-hot-08",
@@ -417,7 +427,7 @@
       "seconds": 9,
       "seed": 4
     },
-    "caption": "lending money to a friend is just paying to lose them. true, or have you been paid back? \ud83d\udc47\n\n#hottake #money #friendship #unpopularopinion"
+    "caption": "lending money to a friend is just paying to lose them. true, or have you been paid back? 👇\n\n#hottake #money #friendship #unpopularopinion"
   },
   {
     "code": "ig-hot-04",
@@ -439,7 +449,7 @@
       "seconds": 9,
       "seed": 1
     },
-    "caption": "If they take 3 hours to reply, they're just not that into you. Agree or are we overthinking? \ud83d\udc47\n\n#hottake #relationships #datingadvice #unpopularopinion"
+    "caption": "If they take 3 hours to reply, they're just not that into you. Agree or are we overthinking? 👇\n\n#hottake #relationships #datingadvice #unpopularopinion"
   },
   {
     "code": "ig-flg-05",
@@ -461,7 +471,7 @@
       "seconds": 9,
       "seed": 5
     },
-    "caption": "they keep their ex's number 'for emergencies'. red flag \ud83d\udea9 or fair enough? say why\n\n#redflag #dating #exes #relationships"
+    "caption": "they keep their ex's number 'for emergencies'. red flag 🚩 or fair enough? say why\n\n#redflag #dating #exes #relationships"
   },
   {
     "code": "ig-flg-01",
@@ -479,7 +489,7 @@
       "seed": 1,
       "kicker": "Red flag or fair enough?"
     },
-    "caption": "Red flag \ud83d\udea9 or fair enough? Tell us why \ud83d\udc47\n\n#whispers #anonymous #confessions #secrets #relatable"
+    "caption": "Red flag 🚩 or fair enough? Tell us why 👇\n\n#whispers #anonymous #confessions #secrets #relatable"
   },
   {
     "code": "ig-chat-05",
@@ -544,7 +554,7 @@
       "seconds": 6,
       "seed": 2
     },
-    "caption": "the pettiest thing you've ever done and never told anyone. go, nobody knows it's you \ud83e\udd2b\n\n#confessions #petty #anonymous #tellme",
+    "caption": "the pettiest thing you've ever done and never told anyone. go, nobody knows it's you 🤫\n\n#confessions #petty #anonymous #tellme",
     "ab": "exp-askconfess"
   },
   {
@@ -599,10 +609,11 @@
       "music": {
         "mood": "relatable",
         "ending": "resolve",
-        "turn_at": 24.75
+        "turn_at": 24.75,
+        "style": "wash"
       }
     },
-    "caption": "my sister sent a secret to the family group chat by accident\u2026 and it was about us. who does she tell first?\n\nDramatised story.\n\n#familygroupchat #siblings #storytime #secrets"
+    "caption": "my sister sent a secret to the family group chat by accident… and it was about us. who does she tell first?\n\nDramatised story.\n\n#familygroupchat #siblings #storytime #secrets"
   },
   {
     "code": "ig-tht-02",
@@ -621,10 +632,11 @@
       "music": {
         "mood": "awkward",
         "turn": "like",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "overthinking one full stop for 3 hours, a normal tuesday \ud83e\udee0\n\n#overthinking #texting #relatable",
+    "caption": "overthinking one full stop for 3 hours, a normal tuesday 🫠\n\n#overthinking #texting #relatable",
     "ab": "exp-thought"
   },
   {
@@ -678,7 +690,8 @@
       "seed": 9,
       "music": {
         "mood": "relatable",
-        "turn_at": 22.23
+        "turn_at": 22.23,
+        "style": "wash"
       }
     },
     "caption": "they said they'd do anything for me, so i tested it with the last chicken nugget. red flag or fair?\n\nDramatised story.\n\n#couples #relationships #funny #textstory"
@@ -725,7 +738,7 @@
       "question": "Fire them or let it slide?",
       "seed": 10
     },
-    "caption": "I called in sick. My manager replied with this \ud83d\udc80 Fire them or let it slide?\n\n(dramatised story)\n\n#storytime #work #fail #relatable #whispers"
+    "caption": "I called in sick. My manager replied with this 💀 Fire them or let it slide?\n\n(dramatised story)\n\n#storytime #work #fail #relatable #whispers"
   },
   {
     "code": "ig-rate-01",
@@ -743,7 +756,7 @@
       "seed": 3,
       "kicker": "How bad is it?"
     },
-    "caption": "How bad is this, 1 to 10? \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "How bad is this, 1 to 10? 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "ig-tier-03",
@@ -777,7 +790,7 @@
       ],
       "question": "Which one have you used this week?"
     },
-    "caption": "excuses for leaving someone on read, ranked by honesty. which tier is wrong? \ud83d\udc40\n\n#leftonread #relatable #texting #funny"
+    "caption": "excuses for leaving someone on read, ranked by honesty. which tier is wrong? 👀\n\n#leftonread #relatable #texting #funny"
   },
   {
     "code": "ig-rnk-01",
@@ -800,7 +813,7 @@
         "Liking a post, then panicking and unliking it"
       ]
     },
-    "caption": "Rank them. Most relatable first \ud83d\udc47\n\n#whispers #anonymous #confessions #secrets #relatable"
+    "caption": "Rank them. Most relatable first 👇\n\n#whispers #anonymous #confessions #secrets #relatable"
   },
   {
     "code": "ig-sb-09",
@@ -883,7 +896,7 @@
         }
       ]
     },
-    "caption": "Lies we tell every single day \ud83e\udd25 Which one did you already tell today?\n\n#relatable #memes #funny #truth #whispers"
+    "caption": "Lies we tell every single day 🤥 Which one did you already tell today?\n\n#relatable #memes #funny #truth #whispers"
   },
   {
     "code": "ig-wyr-01",
@@ -895,7 +908,7 @@
     "props": {
       "layout": "choice",
       "bg": "ring",
-      "title": "Would you rather\u2026",
+      "title": "Would you rather…",
       "cta": "Which one, and why?",
       "seconds": 10,
       "seed": 2,
@@ -904,7 +917,7 @@
         "Let them read yours"
       ]
     },
-    "caption": "Would you rather? No skipping \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "Would you rather? No skipping 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "ig-fin-01",
@@ -916,13 +929,13 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "The thing I'd never tell my mum is\u2026",
+      "title": "The thing I'd never tell my mum is…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 1,
       "kicker": "Finish the sentence"
     },
-    "caption": "Finish the sentence \ud83d\udc47 The thing I'd never tell my mum is\u2026\n\n#whispers #anonymous #confessions #secrets #relatable"
+    "caption": "Finish the sentence 👇 The thing I'd never tell my mum is…\n\n#whispers #anonymous #confessions #secrets #relatable"
   },
   {
     "code": "ig-twist-01",
@@ -941,7 +954,7 @@
       "question": "What would you do next?",
       "bg": "drop"
     },
-    "caption": "He planned a surprise dinner with all my friends\u2026 guess how it ended.\n\n(dramatised story)\n\n#relatable #dating #relationships #funny #whispers"
+    "caption": "He planned a surprise dinner with all my friends… guess how it ended.\n\n(dramatised story)\n\n#relatable #dating #relationships #funny #whispers"
   },
   {
     "code": "ig-pause-02",
@@ -977,7 +990,7 @@
         }
       ]
     },
-    "caption": "only 1% catch it on the first try \ud83d\udc40 what did the hidden line say?\n\n#pausechallenge #challenge #groupchat #relatable"
+    "caption": "only 1% catch it on the first try 👀 what did the hidden line say?\n\n#pausechallenge #challenge #groupchat #relatable"
   },
   {
     "code": "ig-meme-01",
@@ -1000,7 +1013,7 @@
       "handle": "whispers_anon",
       "dark": false
     },
-    "caption": "Things everyone does but nobody admits. Which number is you? \ud83d\udc40\n\n#relatable #memes #funny #truth #whispers"
+    "caption": "Things everyone does but nobody admits. Which number is you? 👀\n\n#relatable #memes #funny #truth #whispers"
   },
   {
     "code": "ig-bingo-01",
@@ -1039,7 +1052,7 @@
       "question": "How many did you get?",
       "dark": true
     },
-    "caption": "Toxic ex bingo \ud83d\udea9 How many did you get? Be honest.\n\n#toxicex #redflags #bingo #relatable #whispers"
+    "caption": "Toxic ex bingo 🚩 How many did you get? Be honest.\n\n#toxicex #redflags #bingo #relatable #whispers"
   },
   {
     "code": "ig-notes-01",
@@ -1080,7 +1093,7 @@
         "Disagree"
       ]
     },
-    "caption": "Unpopular opinion or just common sense? \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "Unpopular opinion or just common sense? 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "ig-hot-05",
@@ -1102,7 +1115,7 @@
       "seconds": 9,
       "seed": 2
     },
-    "caption": "Your partner's phone should be an open book. Fair, or a massive invasion of privacy? \ud83d\udc47\n\n#hottake #relationships #datingadvice #unpopularopinion"
+    "caption": "Your partner's phone should be an open book. Fair, or a massive invasion of privacy? 👇\n\n#hottake #relationships #datingadvice #unpopularopinion"
   },
   {
     "code": "ig-hot-06",
@@ -1124,7 +1137,7 @@
       "seconds": 9,
       "seed": 3
     },
-    "caption": "Staying friends with your ex means you're not over them. Agree? \ud83d\udc47\n\n#hottake #relationships #datingadvice #unpopularopinion"
+    "caption": "Staying friends with your ex means you're not over them. Agree? 👇\n\n#hottake #relationships #datingadvice #unpopularopinion"
   },
   {
     "code": "ig-flg-04",
@@ -1142,7 +1155,7 @@
       "seed": 0,
       "kicker": "Red flag or fair enough?"
     },
-    "caption": "They still follow their ex's mom on Instagram. Red flag \ud83d\udea9 or fair enough? \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "They still follow their ex's mom on Instagram. Red flag 🚩 or fair enough? 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "ig-flg-02",
@@ -1160,7 +1173,7 @@
       "seed": 2,
       "kicker": "Red flag or fair enough?"
     },
-    "caption": "saving your ex under a fake name: red flag or fair enough? defend your answer \ud83d\udc47\n\n#exes #datingtalk #redflags #relatable"
+    "caption": "saving your ex under a fake name: red flag or fair enough? defend your answer 👇\n\n#exes #datingtalk #redflags #relatable"
   },
   {
     "code": "ig-chat-02",
@@ -1204,7 +1217,7 @@
       "question": "Who's in the wrong here?",
       "seed": 10
     },
-    "caption": "My best friend found out what I said about her boyfriend\u2026 then she dropped this. Who's wrong here?\n\n(dramatised story)\n\n#storytime #friendship #drama #relatable #whispers"
+    "caption": "My best friend found out what I said about her boyfriend… then she dropped this. Who's wrong here?\n\n(dramatised story)\n\n#storytime #friendship #drama #relatable #whispers"
   },
   {
     "code": "ig-chat-03",
@@ -1213,7 +1226,7 @@
     "content_type": "Dramatised",
     "composition": "ChatReel",
     "props": {
-      "hook": "Wrong number\u2026 then this happened",
+      "hook": "Wrong number… then this happened",
       "contact": "Unknown number",
       "messages": [
         {
@@ -1238,7 +1251,7 @@
         },
         {
           "from": "them",
-          "text": "if your fianc\u00e9 had a second phone would you say something or wait?"
+          "text": "if your fiancé had a second phone would you say something or wait?"
         },
         {
           "from": "me",
@@ -1256,7 +1269,7 @@
       "question": "What would you do in her place?",
       "seed": 10
     },
-    "caption": "A stranger texted me by mistake\u2026 and I wasn't ready for the last message. What would you do?\n\nDramatised story.\n\n#storytime #wrongnumber #drama #relationships #whispers"
+    "caption": "A stranger texted me by mistake… and I wasn't ready for the last message. What would you do?\n\nDramatised story.\n\n#storytime #wrongnumber #drama #relationships #whispers"
   },
   {
     "code": "ig-rate-02",
@@ -1274,7 +1287,7 @@
       "seed": 0,
       "kicker": "How bad is it?"
     },
-    "caption": "1 = harmless, 10 = unforgivable. Go \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "1 = harmless, 10 = unforgivable. Go 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "ig-tier-01",
@@ -1308,7 +1321,7 @@
       ],
       "question": "Which tier is wrong?"
     },
-    "caption": "Breakup excuses, ranked by honesty. Which tier is wrong? \ud83d\udc40\n\n#relatable #dating #relationships #funny #whispers"
+    "caption": "Breakup excuses, ranked by honesty. Which tier is wrong? 👀\n\n#relatable #dating #relationships #funny #whispers"
   },
   {
     "code": "ig-rnk-02",
@@ -1331,7 +1344,7 @@
         "Lying about your age on a first date"
       ]
     },
-    "caption": "Worst first. Go \ud83d\udc47\n\n#whispers #anonymous #confessions #secrets #relatable"
+    "caption": "Worst first. Go 👇\n\n#whispers #anonymous #confessions #secrets #relatable"
   },
   {
     "code": "ig-sb-10",
@@ -1376,7 +1389,7 @@
         },
         {
           "type": "emoji",
-          "emoji": "\ud83d\ude33",
+          "emoji": "😳",
           "bg": "yellow"
         },
         {
@@ -1394,7 +1407,7 @@
         }
       ]
     },
-    "caption": "02:47 and he's still typing\u2026 then the real problem came out. who's to blame?\n\nDramatised story.\n\n#storytime #drama #relationships #situationship"
+    "caption": "02:47 and he's still typing… then the real problem came out. who's to blame?\n\nDramatised story.\n\n#storytime #drama #relationships #situationship"
   },
   {
     "code": "ig-meme-05",
@@ -1437,7 +1450,7 @@
         }
       ]
     },
-    "caption": "Dating at 18 vs dating at 28 \ud83d\ude02 Which age are you dating like?\n\n#dating #relatable #memes #funny #whispers"
+    "caption": "Dating at 18 vs dating at 28 😂 Which age are you dating like?\n\n#dating #relatable #memes #funny #whispers"
   },
   {
     "code": "ig-wyr-02",
@@ -1449,7 +1462,7 @@
     "props": {
       "layout": "choice",
       "bg": "spiro",
-      "title": "Would you rather\u2026",
+      "title": "Would you rather…",
       "cta": "Which one, and why?",
       "seconds": 10,
       "seed": 1,
@@ -1458,7 +1471,7 @@
         "Every voice note you've ever sent goes public"
       ]
     },
-    "caption": "A or B? Explain yourself \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "A or B? Explain yourself 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "ig-fin-02",
@@ -1470,13 +1483,13 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "The most petty thing I've ever done was\u2026",
+      "title": "The most petty thing I've ever done was…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 3,
       "kicker": "Finish the sentence"
     },
-    "caption": "We all have one. Finish the sentence \ud83d\udc47\n\n#whispers #anonymous #confessions #secrets #relatable"
+    "caption": "We all have one. Finish the sentence 👇\n\n#whispers #anonymous #confessions #secrets #relatable"
   },
   {
     "code": "ig-twist-02",
@@ -1495,7 +1508,7 @@
       "question": "Forgive them or report them?",
       "bg": "ring"
     },
-    "caption": "My coworker kept stealing my lunch, so I left a note. Their reply\u2026 \ud83d\udc80\n\n(dramatised story)\n\n#storytime #work #coworkers #funny #whispers"
+    "caption": "My coworker kept stealing my lunch, so I left a note. Their reply… 💀\n\n(dramatised story)\n\n#storytime #work #coworkers #funny #whispers"
   },
   {
     "code": "ig-flg-06",
@@ -1513,7 +1526,7 @@
       "seed": 2,
       "kicker": "Red flag or fair enough?"
     },
-    "caption": "texting your ex happy birthday every year. red flag \ud83d\udea9 or just polite? pick a side and say why \ud83d\udc47\n\n#redflags #exes #dating #relationships"
+    "caption": "texting your ex happy birthday every year. red flag 🚩 or just polite? pick a side and say why 👇\n\n#redflags #exes #dating #relationships"
   },
   {
     "code": "ig-sb-14",
@@ -1562,7 +1575,7 @@
         }
       ]
     },
-    "caption": "it's NO-vember and this is my list. what's one thing you're saying no to before december? \ud83d\udc47\n\n#november #relatable #boundaries #memes"
+    "caption": "it's NO-vember and this is my list. what's one thing you're saying no to before december? 👇\n\n#november #relatable #boundaries #memes"
   },
   {
     "code": "ig-fin-04",
@@ -1574,13 +1587,13 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "Everyone my age is getting engaged, and I'm still\u2026",
+      "title": "Everyone my age is getting engaged, and I'm still…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 4,
       "kicker": "Finish the sentence"
     },
-    "caption": "everyone my age is getting engaged and i'm still\u2026 finish it. the pettier the better \ud83d\udc47\n\n#relatable #adulting #single #funny"
+    "caption": "everyone my age is getting engaged and i'm still… finish it. the pettier the better 👇\n\n#relatable #adulting #single #funny"
   },
   {
     "code": "ig-hard-02",
@@ -1603,7 +1616,7 @@
       "voice": true,
       "say": "Which is harder to hear? You've changed, or I'm not mad, just disappointed?"
     },
-    "caption": "which is harder to hear: 'you've changed' or 'i'm not mad, just disappointed'? pick one, then send it to whoever said it to you \ud83d\udc40\n\n#relationships #friendship #honesty #relatable",
+    "caption": "which is harder to hear: 'you've changed' or 'i'm not mad, just disappointed'? pick one, then send it to whoever said it to you 👀\n\n#relationships #friendship #honesty #relatable",
     "ab": "voice"
   },
   {
@@ -1622,7 +1635,7 @@
       "seed": 1,
       "kicker": "Red flag or fair enough?"
     },
-    "caption": "left on read, then they post a story and say 'sorry just saw this'. red flag \ud83d\udea9 or are we overthinking it?\n\n#leftonread #texting #dating #redflags",
+    "caption": "left on read, then they post a story and say 'sorry just saw this'. red flag 🚩 or are we overthinking it?\n\n#leftonread #texting #dating #redflags",
     "ab": "silent"
   },
   {
@@ -1643,7 +1656,7 @@
       "voice": true,
       "say": "Keeping a screenshot folder of every argument. One to ten."
     },
-    "caption": "a whole screenshot folder of every argument, just in case. rate how unhinged that is, 1 to 10 \ud83d\udcf8\n\n#screenshots #arguments #relationships #petty",
+    "caption": "a whole screenshot folder of every argument, just in case. rate how unhinged that is, 1 to 10 📸\n\n#screenshots #arguments #relationships #petty",
     "ab": "voice"
   },
   {
@@ -1656,13 +1669,13 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "The pettiest reason I stopped talking to someone was\u2026",
+      "title": "The pettiest reason I stopped talking to someone was…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 3,
       "kicker": "Finish the sentence"
     },
-    "caption": "the pettiest reason you stopped talking to someone. finish it, we won't judge (we will) \ud83d\udc47\n\n#petty #friendship #confessions #relatable",
+    "caption": "the pettiest reason you stopped talking to someone. finish it, we won't judge (we will) 👇\n\n#petty #friendship #confessions #relatable",
     "ab": "silent"
   },
   {
@@ -1683,7 +1696,7 @@
       "voice": true,
       "say": "They still share a streaming account with their ex. Red flag, or fair?"
     },
-    "caption": "still sharing a streaming account with an ex. red flag \ud83d\udea9 or just being practical? pick a side \ud83d\udc47\n\n#exes #streaming #dating #redflagorgreenflag",
+    "caption": "still sharing a streaming account with an ex. red flag 🚩 or just being practical? pick a side 👇\n\n#exes #streaming #dating #redflagorgreenflag",
     "ab": "voice"
   },
   {
@@ -1705,7 +1718,7 @@
         "You hurt me"
       ]
     },
-    "caption": "which is harder to say to a friend: 'i need space' or 'you hurt me'? send this to the friend you'd say it to \ud83e\udee3\n\n#friendship #boundaries #honesty #relatable",
+    "caption": "which is harder to say to a friend: 'i need space' or 'you hurt me'? send this to the friend you'd say it to 🫣\n\n#friendship #boundaries #honesty #relatable",
     "ab": "silent"
   },
   {
@@ -1724,7 +1737,7 @@
       "seed": 3,
       "kicker": "Rate it"
     },
-    "caption": "checking their phone 'by accident'. rate how forgivable that is, 1 to 10 \ud83d\udc40\n\n#trustissues #relationships #phone #honesty",
+    "caption": "checking their phone 'by accident'. rate how forgivable that is, 1 to 10 👀\n\n#trustissues #relationships #phone #honesty",
     "ab": "silent"
   },
   {
@@ -1740,7 +1753,7 @@
       "question": "Who would keep your secret forever?",
       "bg": "ring"
     },
-    "caption": "she kept one secret for me for ten years, then mentioned it in her wedding speech \ud83e\udd79 tag nobody, just send it to that friend.\n\nDramatised story.\n\n#bestfriends #friendship #storytime #wholesome"
+    "caption": "she kept one secret for me for ten years, then mentioned it in her wedding speech 🥹 tag nobody, just send it to that friend.\n\nDramatised story.\n\n#bestfriends #friendship #storytime #wholesome"
   },
   {
     "code": "ig-hard-01",
@@ -1763,7 +1776,7 @@
       "voice": true,
       "say": "Which is harder to say to an ex? I was wrong, or I miss you?"
     },
-    "caption": "which is harder to say to an ex: 'i was wrong' or 'i miss you'? pick one and tell us why \ud83d\udc47\n\n#exes #relationships #honesty #relatable",
+    "caption": "which is harder to say to an ex: 'i was wrong' or 'i miss you'? pick one and tell us why 👇\n\n#exes #relationships #honesty #relatable",
     "ab": "voice"
   },
   {
@@ -1812,7 +1825,7 @@
       ],
       "question": "Would you show up anyway?"
     },
-    "caption": "my sister added me to the wrong group chat and now i know too much. would you show up anyway? \ud83d\udc40\n\nDramatised story.\n\n#storytime #drama #exes #groupchat"
+    "caption": "my sister added me to the wrong group chat and now i know too much. would you show up anyway? 👀\n\nDramatised story.\n\n#storytime #drama #exes #groupchat"
   },
   {
     "code": "ig-rate-04",
@@ -1830,7 +1843,7 @@
       "seed": 1,
       "kicker": "How bad is it?"
     },
-    "caption": "watching every story but never replying to the texts. 1 = harmless, 10 = villain behaviour. what's your number? \ud83d\udc47\n\n#texting #dating #relatable #redflags",
+    "caption": "watching every story but never replying to the texts. 1 = harmless, 10 = villain behaviour. what's your number? 👇\n\n#texting #dating #relatable #redflags",
     "ab": "silent"
   },
   {
@@ -1849,7 +1862,7 @@
         },
         {
           "type": "emoji",
-          "emoji": "\ud83c\udf85",
+          "emoji": "🎅",
           "bg": "red"
         },
         {
@@ -1867,7 +1880,7 @@
         }
       ]
     },
-    "caption": "dear santa, all i want is for them to text first. just once. what's on your real list? \ud83d\udc47\n\n#christmas #texting #relatable #memes"
+    "caption": "dear santa, all i want is for them to text first. just once. what's on your real list? 👇\n\n#christmas #texting #relatable #memes"
   },
   {
     "code": "ig-flg-07",
@@ -1887,7 +1900,7 @@
       "voice": true,
       "say": "They have a 'close friends' story and you're not on it. Red flag, or fair?"
     },
-    "caption": "your partner has a close friends story and you're not on it. red flag \ud83d\udea9 or fair enough? tell us why \ud83d\udc47\n\n#relationships #redflags #instagram #dating",
+    "caption": "your partner has a close friends story and you're not on it. red flag 🚩 or fair enough? tell us why 👇\n\n#relationships #redflags #instagram #dating",
     "ab": "voice"
   },
   {
@@ -1922,7 +1935,7 @@
       ],
       "question": "Wrong tier? Fix it below"
     },
-    "caption": "'we need to talk' texts, ranked by how scared you should be. which one ruins your whole day? \ud83d\udc47\n\n#texting #relatable #anxiety #relationships"
+    "caption": "'we need to talk' texts, ranked by how scared you should be. which one ruins your whole day? 👇\n\n#texting #relatable #anxiety #relationships"
   },
   {
     "code": "ig-fin-05",
@@ -1934,13 +1947,13 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "I feel like I haven't done much this year, except\u2026",
+      "title": "I feel like I haven't done much this year, except…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 2,
       "kicker": "Finish the sentence"
     },
-    "caption": "i feel like i haven't done much this year except\u2026 finish it, chaos welcome \ud83d\udc47\n\n#yearinreview #relatable #2026 #funny",
+    "caption": "i feel like i haven't done much this year except… finish it, chaos welcome 👇\n\n#yearinreview #relatable #2026 #funny",
     "ab": "silent"
   },
   {
@@ -1977,7 +1990,7 @@
         }
       ]
     },
-    "caption": "only 1% can pause at the right time \ud83d\udc40 what did it say?\n\n#pausechallenge #challenge #fyp #relatable"
+    "caption": "only 1% can pause at the right time 👀 what did it say?\n\n#pausechallenge #challenge #fyp #relatable"
   },
   {
     "code": "ig-meme-02",
@@ -2000,7 +2013,7 @@
       "handle": "whispers_anon",
       "dark": false
     },
-    "caption": "Red flags we all ignore at the start \ud83d\udea9 Which one did you ignore?\n\n#redflags #dating #relationships #relatable #whispers"
+    "caption": "Red flags we all ignore at the start 🚩 Which one did you ignore?\n\n#redflags #dating #relationships #relatable #whispers"
   },
   {
     "code": "ig-hot-07",
@@ -2024,7 +2037,7 @@
       "voice": true,
       "say": "If your friends don't like your partner, they're usually right. Agree, or disagree?"
     },
-    "caption": "If your friends don't like your partner, they're usually right. Agree? \ud83d\udc47\n\n#hottake #relationships #datingadvice #unpopularopinion",
+    "caption": "If your friends don't like your partner, they're usually right. Agree? 👇\n\n#hottake #relationships #datingadvice #unpopularopinion",
     "ab": "voice"
   },
   {
@@ -2040,7 +2053,7 @@
       "question": "What would you do first?",
       "bg": "ring"
     },
-    "caption": "my sister borrowed my car for one night and left a wedding ring in the cup holder. then i checked the dashcam. part 2 tomorrow \ud83d\udc40\n\nDramatised story.\n\n#storytime #cheating #sisters #betrayal"
+    "caption": "my sister borrowed my car for one night and left a wedding ring in the cup holder. then i checked the dashcam. part 2 tomorrow 👀\n\nDramatised story.\n\n#storytime #cheating #sisters #betrayal"
   },
   {
     "code": "ig-tht-01",
@@ -2053,12 +2066,12 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "i'm lowkey a horrible texter. i see your message, plan to reply later, then just\u2026 don't",
+      "title": "i'm lowkey a horrible texter. i see your message, plan to reply later, then just… don't",
       "cta": "just me?",
       "seconds": 7,
       "seed": 1
     },
-    "caption": "not me doing this to everyone i love \ud83d\ude2d\n\n#relatable #texting #leftonread"
+    "caption": "not me doing this to everyone i love 😭\n\n#relatable #texting #leftonread"
   },
   {
     "code": "ig-flg-03",
@@ -2076,7 +2089,7 @@
       "seed": 3,
       "kicker": "Red flag or fair enough?"
     },
-    "caption": "Going through your partner's phone when they ask you to hold it. Red flag \ud83d\udea9 or fair enough? \ud83d\udc47\n\n#whispers #anonymous #confessions #secrets #relatable",
+    "caption": "Going through your partner's phone when they ask you to hold it. Red flag 🚩 or fair enough? 👇\n\n#whispers #anonymous #confessions #secrets #relatable",
     "ab": "silent"
   },
   {
@@ -2095,7 +2108,7 @@
       "seconds": 6,
       "seed": 1
     },
-    "caption": "go. nobody knows it's you \ud83e\udd2b\n\n#confessions #anonymous #tellme"
+    "caption": "go. nobody knows it's you 🤫\n\n#confessions #anonymous #tellme"
   },
   {
     "code": "ig-chat-04",
@@ -2117,7 +2130,7 @@
         },
         {
           "from": "me",
-          "text": "mom\u2026 this is me"
+          "text": "mom… this is me"
         },
         {
           "from": "them",
@@ -2140,10 +2153,11 @@
       "seed": 10,
       "music": {
         "mood": "relatable",
-        "turn_at": 19.23
+        "turn_at": 19.23,
+        "style": "wash-piano"
       }
     },
-    "caption": "My mom sent this to me instead of my dad\u2026 would you pretend you never saw it?\n\n(dramatised story)\n\n#storytime #family #wholesome #funny #whispers"
+    "caption": "My mom sent this to me instead of my dad… would you pretend you never saw it?\n\n(dramatised story)\n\n#storytime #family #wholesome #funny #whispers"
   },
   {
     "code": "ig-rate-03",
@@ -2165,10 +2179,11 @@
       "music": {
         "mood": "awkward",
         "turn": "at",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash"
       }
     },
-    "caption": "We've all done it. How bad is it, 1 to 10? \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion",
+    "caption": "We've all done it. How bad is it, 1 to 10? 👇\n\n#whispers #anonymous #relatable #unpopularopinion",
     "ab": "voice"
   },
   {
@@ -2193,10 +2208,11 @@
       ],
       "music": {
         "mood": "awkward",
-        "turn": "awkward"
+        "turn": "awkward",
+        "style": "wash-piano"
       }
     },
-    "caption": "Most awkward first \ud83d\udc47\n\n#whispers #anonymous #confessions #secrets #relatable",
+    "caption": "Most awkward first 👇\n\n#whispers #anonymous #confessions #secrets #relatable",
     "ab": "silent"
   },
   {
@@ -2225,7 +2241,7 @@
         },
         {
           "type": "emoji",
-          "emoji": "\ud83d\udc80",
+          "emoji": "💀",
           "bg": "yellow"
         },
         {
@@ -2237,7 +2253,7 @@
         }
       ]
     },
-    "caption": "me: totally over it. also me at 2am: rereading the whole chat \ud83d\udc80 what's your 2am relapse?\n\n#relatable #exes #2am #memes"
+    "caption": "me: totally over it. also me at 2am: rereading the whole chat 💀 what's your 2am relapse?\n\n#relatable #exes #2am #memes"
   },
   {
     "code": "ig-wyr-03",
@@ -2249,7 +2265,7 @@
     "props": {
       "layout": "choice",
       "bg": "plain",
-      "title": "Would you rather\u2026",
+      "title": "Would you rather…",
       "cta": "Which one, and why?",
       "seconds": 10,
       "seed": 3,
@@ -2258,13 +2274,14 @@
         "Never find out"
       ],
       "voice": true,
-      "say": "Would you rather\u2026 Know exactly what everyone thinks of you, or Never find out?",
+      "say": "Would you rather… Know exactly what everyone thinks of you, or Never find out?",
       "music": {
         "mood": "longing",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash"
       }
     },
-    "caption": "Choose wisely \ud83d\udc40\n\n#whispers #anonymous #relatable #unpopularopinion",
+    "caption": "Choose wisely 👀\n\n#whispers #anonymous #relatable #unpopularopinion",
     "ab": "voice"
   },
   {
@@ -2277,7 +2294,7 @@
     "props": {
       "layout": "finish",
       "bg": "plain",
-      "title": "I've never told anyone that I\u2026",
+      "title": "I've never told anyone that I…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 0,
@@ -2285,10 +2302,11 @@
       "music": {
         "mood": "lonely",
         "turn": "told",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "Anonymous accounts welcome. Finish the sentence \ud83d\udc47\n\n#whispers #anonymous #confessions #secrets #relatable",
+    "caption": "Anonymous accounts welcome. Finish the sentence 👇\n\n#whispers #anonymous #confessions #secrets #relatable",
     "ab": "silent"
   },
   {
@@ -2313,7 +2331,7 @@
         },
         {
           "type": "emoji",
-          "emoji": "\ud83d\udce6",
+          "emoji": "📦",
           "bg": "blue"
         },
         {
@@ -2395,7 +2413,7 @@
       "seconds": 9,
       "seed": 3
     },
-    "caption": "you don't owe someone a birthday invite just because they invited you. fair, or petty? \ud83d\udc47\n\n#hottake #friendship #etiquette #unpopularopinion"
+    "caption": "you don't owe someone a birthday invite just because they invited you. fair, or petty? 👇\n\n#hottake #friendship #etiquette #unpopularopinion"
   },
   {
     "code": "igb-tht-02",
@@ -2412,7 +2430,7 @@
       "seconds": 7,
       "seed": 5
     },
-    "caption": "a whole year you weren't sure about, and you're still here. quietly proud of you too \ud83e\udd0d\n\n#selfgrowth #proudofyou #yearend",
+    "caption": "a whole year you weren't sure about, and you're still here. quietly proud of you too 🤍\n\n#selfgrowth #proudofyou #yearend",
     "ab": "exp-thought"
   },
   {
@@ -2432,10 +2450,11 @@
       "music": {
         "mood": "hopeful",
         "turn": "after",
-        "ending": "resolve"
+        "ending": "resolve",
+        "style": "wash"
       }
     },
-    "caption": "how well did you actually look after yourself this year? 1 = running on empty, 10 = finally put myself first. be honest \ud83d\udc47\n\n#selfcare #yearend #healing #honesty",
+    "caption": "how well did you actually look after yourself this year? 1 = running on empty, 10 = finally put myself first. be honest 👇\n\n#selfcare #yearend #healing #honesty",
     "ab": "silent"
   },
   {
@@ -2458,7 +2477,7 @@
       "seconds": 9,
       "seed": 1
     },
-    "caption": "Saying sorry first doesn't mean you were wrong. Agree? \ud83e\udd0d\n\n#hottake #relationships #datingadvice #unpopularopinion"
+    "caption": "Saying sorry first doesn't mean you were wrong. Agree? 🤍\n\n#hottake #relationships #datingadvice #unpopularopinion"
   },
   {
     "code": "igb-hot-01",
@@ -2480,7 +2499,7 @@
         "Disagree"
       ]
     },
-    "caption": "Hard truth or hot take? \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "Hard truth or hot take? 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "igb-hot-02",
@@ -2502,7 +2521,7 @@
         "Disagree"
       ]
     },
-    "caption": "Some apologies come too late to matter. Agree, or not? Tell us why \ud83e\udd0d\n\n#apologies #friendship #relationships #unpopularopinion"
+    "caption": "Some apologies come too late to matter. Agree, or not? Tell us why 🤍\n\n#apologies #friendship #relationships #unpopularopinion"
   },
   {
     "code": "igb-tier-02",
@@ -2536,7 +2555,7 @@
       ],
       "question": "Which one is underrated?"
     },
-    "caption": "ways friends say sorry, ranked. which one deserves a higher tier? \ud83e\udd0d\n\n#friendship #apology #wholesome #relatable"
+    "caption": "ways friends say sorry, ranked. which one deserves a higher tier? 🤍\n\n#friendship #apology #wholesome #relatable"
   },
   {
     "code": "igb-tier-01",
@@ -2570,7 +2589,7 @@
       ],
       "question": "What would you put in S tier?"
     },
-    "caption": "Ways people say 'I love you' without saying it. What's your S tier? \ud83e\udd0d\n\n#lovelanguage #wholesome #relationships #friendship #whispers"
+    "caption": "Ways people say 'I love you' without saying it. What's your S tier? 🤍\n\n#lovelanguage #wholesome #relationships #friendship #whispers"
   },
   {
     "code": "igb-pov-02",
@@ -2605,7 +2624,7 @@
       "seconds": 9,
       "seed": 0
     },
-    "caption": "POV: someone remembered the small thing you mentioned once. Who did this for you? \ud83e\udd0d\n\n#pov #wholesome #friendship #kindness #whispers",
+    "caption": "POV: someone remembered the small thing you mentioned once. Who did this for you? 🤍\n\n#pov #wholesome #friendship #kindness #whispers",
     "seconds": 9
   },
   {
@@ -2642,7 +2661,7 @@
       "seconds": 9,
       "seed": 1
     },
-    "caption": "rate this apology 1 to 10: 'i'm sorry you felt that way.' be honest \ud83d\udc47\n\n#apology #relationships #relatable #communication"
+    "caption": "rate this apology 1 to 10: 'i'm sorry you felt that way.' be honest 👇\n\n#apology #relationships #relatable #communication"
   },
   {
     "code": "igb-fin-01",
@@ -2654,13 +2673,13 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "If I could say one thing anonymously, it would be\u2026",
+      "title": "If I could say one thing anonymously, it would be…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 2,
       "kicker": "Finish the sentence"
     },
-    "caption": "Finish the sentence \ud83d\udc47 If I could say one thing anonymously, it would be\u2026\n\n#whispers #anonymous #confessions #secrets #relatable"
+    "caption": "Finish the sentence 👇 If I could say one thing anonymously, it would be…\n\n#whispers #anonymous #confessions #secrets #relatable"
   },
   {
     "code": "igb-sb-05",
@@ -2706,7 +2725,7 @@
     "props": {
       "layout": "choice",
       "bg": "ring",
-      "title": "Would you rather\u2026",
+      "title": "Would you rather…",
       "cta": "Which one, and why?",
       "seconds": 10,
       "seed": 1,
@@ -2715,7 +2734,7 @@
         "Send one to your past self"
       ]
     },
-    "caption": "Get a letter from your future self / Send one to your past self? A or B? \ud83e\udd0d\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "Get a letter from your future self / Send one to your past self? A or B? 🤍\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "igb-pause-02",
@@ -2751,7 +2770,7 @@
         }
       ]
     },
-    "caption": "only 1% find the hidden line \ud83d\udc40 what did it say?\n\n#pausechallenge #challenge #wholesome #goodvibes"
+    "caption": "only 1% find the hidden line 👀 what did it say?\n\n#pausechallenge #challenge #wholesome #goodvibes"
   },
   {
     "code": "igb-meme-01",
@@ -2773,7 +2792,7 @@
       "handle": "whispers_app",
       "dark": true
     },
-    "caption": "Small things that mean a lot \ud83e\udd0d What's yours?\n\n#wholesome #relatable #friendship #kindness #whispers"
+    "caption": "Small things that mean a lot 🤍 What's yours?\n\n#wholesome #relatable #friendship #kindness #whispers"
   },
   {
     "code": "igb-bingo-01",
@@ -2812,7 +2831,7 @@
       "question": "How many does your best friend have?",
       "dark": true
     },
-    "caption": "Good friend bingo \ud83d\udc9b How many does your best friend have?\n\n#friendship #bestfriend #bingo #wholesome #whispers"
+    "caption": "Good friend bingo 💛 How many does your best friend have?\n\n#friendship #bestfriend #bingo #wholesome #whispers"
   },
   {
     "code": "igb-notes-01",
@@ -2830,7 +2849,7 @@
       ],
       "question": "What would you tell yours?"
     },
-    "caption": "A note to a younger self. What would you tell yours? \ud83e\udd0d\n\n(dramatised story)\n\n#notetoself #youngerself #growth #feelings #whispers"
+    "caption": "A note to a younger self. What would you tell yours? 🤍\n\n(dramatised story)\n\n#notetoself #youngerself #growth #feelings #whispers"
   },
   {
     "code": "igb-hot-03",
@@ -2852,7 +2871,7 @@
         "Disagree"
       ]
     },
-    "caption": "Agree or disagree? \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "Agree or disagree? 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "igb-deep-01",
@@ -2888,7 +2907,7 @@
       "seed": 2,
       "kicker": "Rate it"
     },
-    "caption": "How chaotic was your week? 1 = calm, 10 = complete chaos \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "How chaotic was your week? 1 = calm, 10 = complete chaos 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "igb-fin-02",
@@ -2900,13 +2919,13 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "The thing I wish I'd said before it was too late is\u2026",
+      "title": "The thing I wish I'd said before it was too late is…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 1,
       "kicker": "Finish the sentence"
     },
-    "caption": "Some things stay unsaid. Finish the sentence \ud83e\udd0d\n\n#whispers #anonymous #confessions #secrets #relatable"
+    "caption": "Some things stay unsaid. Finish the sentence 🤍\n\n#whispers #anonymous #confessions #secrets #relatable"
   },
   {
     "code": "igb-sb-06",
@@ -2953,7 +2972,7 @@
     "props": {
       "layout": "choice",
       "bg": "ring",
-      "title": "Would you rather\u2026",
+      "title": "Would you rather…",
       "cta": "Which one, and why?",
       "seconds": 10,
       "seed": 0,
@@ -2962,7 +2981,7 @@
         "Tell one secret nobody knows"
       ]
     },
-    "caption": "Which one? \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "Which one? 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "igb-pause-01",
@@ -2994,7 +3013,7 @@
         }
       ]
     },
-    "caption": "only 1% can pause at the right time. there's a message in here for you \ud83e\udd0d did you catch it?\n\n#pausechallenge #wholesome #reminder #fyp"
+    "caption": "only 1% can pause at the right time. there's a message in here for you 🤍 did you catch it?\n\n#pausechallenge #wholesome #reminder #fyp"
   },
   {
     "code": "igb-meme-02",
@@ -3016,7 +3035,7 @@
       "handle": "whispers_app",
       "dark": true
     },
-    "caption": "Things we never say out loud. Which one have you never said? \ud83e\udd0d\n\n#unsaid #feelings #relatable #honesty #whispers"
+    "caption": "Things we never say out loud. Which one have you never said? 🤍\n\n#unsaid #feelings #relatable #honesty #whispers"
   },
   {
     "code": "igb-deep-02",
@@ -3052,7 +3071,7 @@
       "seed": 3,
       "kicker": "Honesty check"
     },
-    "caption": "1 = never, 10 = always. Be honest \ud83d\udc47\n\n#whispers #anonymous #relatable #unpopularopinion"
+    "caption": "1 = never, 10 = always. Be honest 👇\n\n#whispers #anonymous #relatable #unpopularopinion"
   },
   {
     "code": "igb-fin-03",
@@ -3064,13 +3083,13 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "Nobody knows this, but I'm actually proud that I\u2026",
+      "title": "Nobody knows this, but I'm actually proud that I…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 0,
       "kicker": "Finish the sentence"
     },
-    "caption": "Brag anonymously. Finish the sentence \u2728\n\n#whispers #anonymous #confessions #secrets #relatable"
+    "caption": "Brag anonymously. Finish the sentence ✨\n\n#whispers #anonymous #confessions #secrets #relatable"
   },
   {
     "code": "igb-sb-07",
@@ -3098,7 +3117,7 @@
         },
         {
           "type": "emoji",
-          "emoji": "\ud83e\udd5a",
+          "emoji": "🥚",
           "bg": "yellow"
         },
         {
@@ -3110,7 +3129,7 @@
         }
       ]
     },
-    "caption": "me: fully independent adult. also me: texting my mum about eggs \ud83e\udd5a what do you still ask your parents?\n\n#relatable #adulting #family #funny"
+    "caption": "me: fully independent adult. also me: texting my mum about eggs 🥚 what do you still ask your parents?\n\n#relatable #adulting #family #funny"
   },
   {
     "code": "igb-wyr-03",
@@ -3122,7 +3141,7 @@
     "props": {
       "layout": "choice",
       "bg": "ring",
-      "title": "Would you rather\u2026",
+      "title": "Would you rather…",
       "cta": "Which one, and why?",
       "seconds": 10,
       "seed": 2,
@@ -3131,7 +3150,7 @@
         "Be famous for one big thing"
       ]
     },
-    "caption": "Remembered for one kind thing, or famous for one big thing? Which one, and why? \ud83d\udc47\n\n#wouldyourather #kindness #legacy #deepthoughts"
+    "caption": "Remembered for one kind thing, or famous for one big thing? Which one, and why? 👇\n\n#wouldyourather #kindness #legacy #deepthoughts"
   },
   {
     "code": "igb-meme-04",
@@ -3183,13 +3202,13 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "The best thing that happened to me this year was\u2026",
+      "title": "The best thing that happened to me this year was…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 0,
       "kicker": "Finish the sentence"
     },
-    "caption": "the best thing that happened to you this year \u2014 finish the sentence, let's hear the good stuff \u2728\n\n#smallwins #gratitude #goodnews #relatable"
+    "caption": "the best thing that happened to you this year — finish the sentence, let's hear the good stuff ✨\n\n#smallwins #gratitude #goodnews #relatable"
   },
   {
     "code": "igb-sb-08",
@@ -3242,7 +3261,7 @@
         }
       ]
     },
-    "caption": "06:04, a text from dad about a bird. then i found out what's in his wallet \ud83e\udd79 what has someone kept for you?\n\nDramatised story.\n\n#wholesome #family #dad #storytime"
+    "caption": "06:04, a text from dad about a bird. then i found out what's in his wallet 🥹 what has someone kept for you?\n\nDramatised story.\n\n#wholesome #family #dad #storytime"
   },
   {
     "code": "igb-meme-03",
@@ -3264,7 +3283,7 @@
       "handle": "whispers_app",
       "dark": true
     },
-    "caption": "Green flags in a friend \ud83d\udc9a Which one does your best friend have?\n\n#greenflags #friendship #wholesome #bestfriend #whispers"
+    "caption": "Green flags in a friend 💚 Which one does your best friend have?\n\n#greenflags #friendship #wholesome #bestfriend #whispers"
   },
   {
     "code": "igb-deep-04",
@@ -3294,13 +3313,13 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "If my younger self could see me now, they'd\u2026",
+      "title": "If my younger self could see me now, they'd…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 2,
       "kicker": "Finish the sentence"
     },
-    "caption": "if my younger self could see me now, they'd\u2026 finish it below, honestly \ud83e\udd0d\n\n#growingup #youngerself #selfgrowth #relatable"
+    "caption": "if my younger self could see me now, they'd… finish it below, honestly 🤍\n\n#growingup #youngerself #selfgrowth #relatable"
   },
   {
     "code": "igb-sb-01",
@@ -3366,7 +3385,7 @@
         },
         {
           "type": "emoji",
-          "emoji": "\ud83e\udef6",
+          "emoji": "🫶",
           "text": "right now. go.",
           "bg": "pink",
           "transition": "zoom"
@@ -3380,7 +3399,7 @@
         }
       ]
     },
-    "caption": "text the first person you thought of. who was it? (no names) \ud83e\udef6\n\n#friendship #love #wholesome #sendthis"
+    "caption": "text the first person you thought of. who was it? (no names) 🫶\n\n#friendship #love #wholesome #sendthis"
   },
   {
     "code": "igb-deep-06",
@@ -3410,7 +3429,7 @@
       "scenes": [
         {
           "type": "slam",
-          "text": "After an argument, are you\u2026",
+          "text": "After an argument, are you…",
           "bg": "ink",
           "transition": "cut"
         },
@@ -3428,7 +3447,7 @@
         }
       ]
     },
-    "caption": "after an argument, are you the one who says sorry first or the one who waits? be honest \ud83d\udc47\n\n#relationships #honesty #friendship #feelings"
+    "caption": "after an argument, are you the one who says sorry first or the one who waits? be honest 👇\n\n#relationships #honesty #friendship #feelings"
   },
   {
     "code": "igb-hard-01",
@@ -3449,7 +3468,7 @@
         "I'm proud of you"
       ]
     },
-    "caption": "which is harder to say out loud: 'i miss you' or 'i'm proud of you'? send it to the person you need to say it to \ud83e\udd0d\n\n#honesty #friendship #relationships #feelings"
+    "caption": "which is harder to say out loud: 'i miss you' or 'i'm proud of you'? send it to the person you need to say it to 🤍\n\n#honesty #friendship #relationships #feelings"
   },
   {
     "code": "igb-sb-12",
@@ -3498,7 +3517,7 @@
         }
       ]
     },
-    "caption": "no-vember list: no shrinking, no fake yeses, no chasing. what are you saying no to this month? \ud83d\udc47\n\n#boundaries #selfgrowth #november #wholesome"
+    "caption": "no-vember list: no shrinking, no fake yeses, no chasing. what are you saying no to this month? 👇\n\n#boundaries #selfgrowth #november #wholesome"
   },
   {
     "code": "igb-fin-06",
@@ -3510,13 +3529,13 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "Everyone my age is buying houses. I'm just proud I\u2026",
+      "title": "Everyone my age is buying houses. I'm just proud I…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 5,
       "kicker": "Finish the sentence"
     },
-    "caption": "everyone my age is buying houses and i'm just proud i\u2026 finish it. small wins count here \u2728\n\n#smallwins #adulting #relatable #growingup"
+    "caption": "everyone my age is buying houses and i'm just proud i… finish it. small wins count here ✨\n\n#smallwins #adulting #relatable #growingup"
   },
   {
     "code": "igb-hard-03",
@@ -3539,7 +3558,7 @@
       "voice": true,
       "say": "Which is harder to say? I was wrong, or I miss you?"
     },
-    "caption": "which is harder to say first: 'i was wrong' or 'i miss you'? send this to the person you owe one of them \ud83e\udd0d\n\n#honesty #relationships #apologies #feelings",
+    "caption": "which is harder to say first: 'i was wrong' or 'i miss you'? send this to the person you owe one of them 🤍\n\n#honesty #relationships #apologies #feelings",
     "ab": "voice"
   },
   {
@@ -3552,13 +3571,13 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "A small thing that made this year better\u2026",
+      "title": "A small thing that made this year better…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 1,
       "kicker": "Finish the sentence"
     },
-    "caption": "a small thing that made this year better. tiny counts. finish it \ud83d\udc47\n\n#smallwins #gratitude #yearinreview #2026",
+    "caption": "a small thing that made this year better. tiny counts. finish it 👇\n\n#smallwins #gratitude #yearinreview #2026",
     "ab": "silent"
   },
   {
@@ -3579,7 +3598,7 @@
       "voice": true,
       "say": "How often do you say 'I'm fine' when you're not? One to ten."
     },
-    "caption": "how often do you say 'i'm fine' when you're not? 1 = never, 10 = it's my catchphrase. be honest \ud83e\udd0d\n\n#imfine #feelings #honesty #selfcare",
+    "caption": "how often do you say 'i'm fine' when you're not? 1 = never, 10 = it's my catchphrase. be honest 🤍\n\n#imfine #feelings #honesty #selfcare",
     "ab": "voice"
   },
   {
@@ -3598,7 +3617,7 @@
       "seed": 3,
       "kicker": "Deep question"
     },
-    "caption": "who do you miss but would never text first? no names, just why \ud83e\udd0d\n\n#missingsomeone #deepquestions #feelings #honesty",
+    "caption": "who do you miss but would never text first? no names, just why 🤍\n\n#missingsomeone #deepquestions #feelings #honesty",
     "ab": "silent"
   },
   {
@@ -3620,7 +3639,7 @@
         "Who you were with them"
       ]
     },
-    "caption": "which is harder to let go of: the person, or who you were with them? send it to someone who'll get it \ud83e\udd0d\n\n#lettinggo #healing #relationships #growth",
+    "caption": "which is harder to let go of: the person, or who you were with them? send it to someone who'll get it 🤍\n\n#lettinggo #healing #relationships #growth",
     "ab": "silent"
   },
   {
@@ -3633,7 +3652,7 @@
     "props": {
       "layout": "choice",
       "bg": "ring",
-      "title": "Would you rather know\u2026",
+      "title": "Would you rather know…",
       "cta": "Which one, and why?",
       "seconds": 10,
       "seed": 2,
@@ -3642,9 +3661,9 @@
         "Who secretly can't stand you"
       ],
       "voice": true,
-      "say": "Would you rather know\u2026 Who secretly misses you, or Who secretly can't stand you?"
+      "say": "Would you rather know… Who secretly misses you, or Who secretly can't stand you?"
     },
-    "caption": "would you rather know who secretly misses you, or who secretly can't stand you? pick one \ud83d\udc47\n\n#wouldyourather #friendship #honesty #relatable",
+    "caption": "would you rather know who secretly misses you, or who secretly can't stand you? pick one 👇\n\n#wouldyourather #friendship #honesty #relatable",
     "ab": "voice"
   },
   {
@@ -3657,15 +3676,15 @@
     "props": {
       "layout": "finish",
       "bg": "ring",
-      "title": "Something I forgave but never said out loud\u2026",
+      "title": "Something I forgave but never said out loud…",
       "cta": "Finish it in the comments",
       "seconds": 10,
       "seed": 3,
       "kicker": "Finish the sentence",
       "voice": true,
-      "say": "Something I forgave but never said out loud\u2026"
+      "say": "Something I forgave but never said out loud…"
     },
-    "caption": "something you forgave but never said out loud. you can say it here \ud83e\udd0d\n\n#forgiveness #healing #feelings #honesty",
+    "caption": "something you forgave but never said out loud. you can say it here 🤍\n\n#forgiveness #healing #feelings #honesty",
     "ab": "voice"
   },
   {
@@ -3684,7 +3703,7 @@
       "seed": 0,
       "kicker": "Rate it"
     },
-    "caption": "replying 'haha' to things that weren't funny at all. rate how guilty you are, 1 to 10 \ud83d\ude05\n\n#texting #relatable #socialawkward #honesty",
+    "caption": "replying 'haha' to things that weren't funny at all. rate how guilty you are, 1 to 10 😅\n\n#texting #relatable #socialawkward #honesty",
     "ab": "silent"
   },
   {
@@ -3705,7 +3724,7 @@
       "voice": true,
       "say": "Who do you owe a thank-you you never said?"
     },
-    "caption": "who do you owe a thank-you you never said? no names needed, just tell us what they did \ud83e\udd0d\n\n#gratitude #deepquestions #friendship #thoughts",
+    "caption": "who do you owe a thank-you you never said? no names needed, just tell us what they did 🤍\n\n#gratitude #deepquestions #friendship #thoughts",
     "ab": "voice"
   },
   {
@@ -3724,7 +3743,7 @@
       "seed": 2,
       "kicker": "Honesty check"
     },
-    "caption": "how good are you at letting people go? 1 = still holding on, 10 = gone without a goodbye. be honest \ud83d\udc47\n\n#lettinggo #selfgrowth #friendship #honesty",
+    "caption": "how good are you at letting people go? 1 = still holding on, 10 = gone without a goodbye. be honest 👇\n\n#lettinggo #selfgrowth #friendship #honesty",
     "ab": "silent"
   },
   {
@@ -3748,7 +3767,7 @@
       "voice": true,
       "say": "Which is harder to hear? 'You've changed', or 'I'm not mad, just disappointed'?"
     },
-    "caption": "which hurts more to hear: 'you've changed' or 'i'm not mad, just disappointed'? pick one and say why \ud83d\udc47\n\n#family #friendship #feelings #relatable",
+    "caption": "which hurts more to hear: 'you've changed' or 'i'm not mad, just disappointed'? pick one and say why 👇\n\n#family #friendship #feelings #relatable",
     "ab": "voice"
   },
   {
@@ -3783,7 +3802,7 @@
       ],
       "question": "What's missing from S tier?"
     },
-    "caption": "ways friends say 'i care' without saying it, ranked. send this to the friend who does the S tier one \ud83e\udd0d\n\n#friendship #bestfriend #wholesome #lovelanguages"
+    "caption": "ways friends say 'i care' without saying it, ranked. send this to the friend who does the S tier one 🤍\n\n#friendship #bestfriend #wholesome #lovelanguages"
   },
   {
     "code": "igb-sb-13",
@@ -3807,7 +3826,7 @@
         },
         {
           "type": "emoji",
-          "emoji": "\ud83e\udd79",
+          "emoji": "🥹",
           "bg": "cream"
         },
         {
@@ -3819,7 +3838,7 @@
         }
       ]
     },
-    "caption": "dear santa, i just want the group chat loud again. what would you ask for? send this to yours \ud83e\udd79\n\n#christmas #friendship #groupchat #nostalgia"
+    "caption": "dear santa, i just want the group chat loud again. what would you ask for? send this to yours 🥹\n\n#christmas #friendship #groupchat #nostalgia"
   },
   {
     "code": "igb-fin-07",
@@ -3837,7 +3856,7 @@
       "seed": 6,
       "kicker": "Finish the sentence"
     },
-    "caption": "a small win from this year that nobody clapped for. tell us yours and we'll clap \ud83d\udc4f\n\n#smallwins #proudofyou #yearinreview #wholesome",
+    "caption": "a small win from this year that nobody clapped for. tell us yours and we'll clap 👏\n\n#smallwins #proudofyou #yearinreview #wholesome",
     "ab": "silent"
   },
   {
@@ -3850,7 +3869,7 @@
     "props": {
       "layout": "choice",
       "bg": "ring",
-      "title": "Would you rather\u2026",
+      "title": "Would you rather…",
       "cta": "Which one, and why?",
       "seconds": 10,
       "seed": 5,
@@ -3859,9 +3878,9 @@
         "Send one letter to your younger self"
       ],
       "voice": true,
-      "say": "Would you rather\u2026 Get one letter from your future self, or Send one letter to your younger self?"
+      "say": "Would you rather… Get one letter from your future self, or Send one letter to your younger self?"
     },
-    "caption": "would you rather get one honest letter from your future self, or send one to your younger self? \ud83d\udc47\n\n#wouldyourather #selfgrowth #deepquestions #thoughts",
+    "caption": "would you rather get one honest letter from your future self, or send one to your younger self? 👇\n\n#wouldyourather #selfgrowth #deepquestions #thoughts",
     "ab": "voice"
   },
   {
@@ -3925,7 +3944,7 @@
       "handle": "whispers_app",
       "dark": true
     },
-    "caption": "texts that actually mean 'i'm not okay'. which one do you send the most? check on the friend who always says they're fine \ud83e\udd0d\n\n#mentalhealth #imfine #friendship #texting"
+    "caption": "texts that actually mean 'i'm not okay'. which one do you send the most? check on the friend who always says they're fine 🤍\n\n#mentalhealth #imfine #friendship #texting"
   },
   {
     "code": "igb-tht-01",
@@ -3943,7 +3962,7 @@
       "seconds": 7,
       "seed": 1
     },
-    "caption": "is it just me or\u2026 \ud83e\udee0\n\n#overthinking #relatable #daydreaming"
+    "caption": "is it just me or… 🫠\n\n#overthinking #relatable #daydreaming"
   },
   {
     "code": "igb-tier-03",
@@ -3977,7 +3996,7 @@
       ],
       "question": "Which one gets you every time?"
     },
-    "caption": "ways people say 'i missed you', ranked. which one gets you every time, and why? send it to the friend who does the S tier \ud83e\udd0d\n\n#friendship #missingyou #wholesome #bestfriend"
+    "caption": "ways people say 'i missed you', ranked. which one gets you every time, and why? send it to the friend who does the S tier 🤍\n\n#friendship #missingyou #wholesome #bestfriend"
   },
   {
     "code": "igb-ask-01",
@@ -3997,10 +4016,11 @@
       "music": {
         "mood": "tender",
         "turn": "i",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "say it here. it stays here \ud83e\udd0d\n\n#confessions #anonymous #honesty"
+    "caption": "say it here. it stays here 🤍\n\n#confessions #anonymous #honesty"
   },
   {
     "code": "igb-wyr-04",
@@ -4023,10 +4043,11 @@
       "music": {
         "mood": "uneasy",
         "turn": "forever.",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash"
       }
     },
-    "caption": "always know what people really think of you, or never find out? which one, and why? \ud83d\udc47\n\n#wouldyourather #honesty #deepthoughts #relatable",
+    "caption": "always know what people really think of you, or never find out? which one, and why? 👇\n\n#wouldyourather #honesty #deepthoughts #relatable",
     "ab": "silent"
   },
   {
@@ -4050,7 +4071,7 @@
       "handle": "whispers_app",
       "dark": true
     },
-    "caption": "things people only admit anonymously. which one could you actually say out loud? \ud83e\udd0d\n\n#confessions #honesty #relatable #anonymous"
+    "caption": "things people only admit anonymously. which one could you actually say out loud? 🤍\n\n#confessions #honesty #relatable #anonymous"
   },
   {
     "code": "igb-wyr-05",
@@ -4075,10 +4096,11 @@
       "music": {
         "mood": "longing",
         "turn": "one:",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "would you want your best friend to always tell you the brutal truth, or always protect your feelings? which one, and why? \ud83d\udc47\n\n#wouldyourather #bestfriend #honesty #friendship",
+    "caption": "would you want your best friend to always tell you the brutal truth, or always protect your feelings? which one, and why? 👇\n\n#wouldyourather #bestfriend #honesty #friendship",
     "ab": "voice"
   },
   {
@@ -4099,10 +4121,11 @@
       "music": {
         "mood": "awkward",
         "turn": "10",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash"
       }
     },
-    "caption": "cancelling plans 10 minutes before you meet, by text. rate it 1 to 10, and be honest \ud83d\udc47\n\n#cancelledplans #friendship #etiquette #relatable",
+    "caption": "cancelling plans 10 minutes before you meet, by text. rate it 1 to 10, and be honest 👇\n\n#cancelledplans #friendship #etiquette #relatable",
     "ab": "silent"
   },
   {
@@ -4116,7 +4139,7 @@
       "bg": "plain",
       "seconds": 10,
       "layout": "choice",
-      "title": "Would you rather have\u2026",
+      "title": "Would you rather have…",
       "cta": "Which one, and why?",
       "seed": 1,
       "items": [
@@ -4124,13 +4147,14 @@
         "Ten friends who are always fun"
       ],
       "voice": true,
-      "say": "Would you rather have\u2026 One friend who would do anything for you, or Ten friends who are always fun?",
+      "say": "Would you rather have… One friend who would do anything for you, or Ten friends who are always fun?",
       "music": {
         "mood": "tender",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "one friend who'd do anything for you, or ten who are always fun? which one, and why? \ud83d\udc47\n\n#wouldyourather #friendship #bestfriend #realtalk",
+    "caption": "one friend who'd do anything for you, or ten who are always fun? which one, and why? 👇\n\n#wouldyourather #friendship #bestfriend #realtalk",
     "ab": "voice"
   },
   {
@@ -4151,10 +4175,11 @@
       "music": {
         "mood": "hopeful",
         "turn": "nothing",
-        "ending": "resolve"
+        "ending": "resolve",
+        "style": "wash"
       }
     },
-    "caption": "pov: you said no without explaining yourself and nothing bad happened. when did you last do this? \ud83e\udd0d\n\n#pov #boundaries #growth #selfrespect",
+    "caption": "pov: you said no without explaining yourself and nothing bad happened. when did you last do this? 🤍\n\n#pov #boundaries #growth #selfrespect",
     "ab": "silent"
   },
   {
@@ -4168,7 +4193,7 @@
       "bg": "plain",
       "seconds": 10,
       "layout": "choice",
-      "title": "Would you rather relive\u2026",
+      "title": "Would you rather relive…",
       "cta": "Which one, and why?",
       "seed": 2,
       "items": [
@@ -4176,13 +4201,14 @@
         "Your worst day, with a do-over"
       ],
       "voice": true,
-      "say": "Would you rather relive\u2026 Your best day, exactly the same, or Your worst day, with a do-over?",
+      "say": "Would you rather relive… Your best day, exactly the same, or Your worst day, with a do-over?",
       "music": {
         "mood": "nostalgic",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "relive your best day exactly the same, or your worst day with a do-over? which one, and why? \ud83d\udc47\n\n#wouldyourather #nostalgia #deepthoughts #growth",
+    "caption": "relive your best day exactly the same, or your worst day with a do-over? which one, and why? 👇\n\n#wouldyourather #nostalgia #deepthoughts #growth",
     "ab": "voice"
   },
   {
@@ -4205,10 +4231,11 @@
       "music": {
         "mood": "uneasy",
         "turn": "after",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash"
       }
     },
-    "caption": "renaming your partner in your phone after every fight. red flag or fair enough? say why \ud83d\udc47\n\n#relationships #redflags #couples #texting",
+    "caption": "renaming your partner in your phone after every fight. red flag or fair enough? say why 👇\n\n#relationships #redflags #couples #texting",
     "ab": "voice"
   },
   {
@@ -4232,10 +4259,11 @@
       "music": {
         "mood": "ache",
         "turn": "parents?",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "telling your parents 'i made a mistake' or 'i need help with money': which is harder? pick one and say why. send it to your sibling \ud83d\udc40\n\n#family #parents #money #honesty",
+    "caption": "telling your parents 'i made a mistake' or 'i need help with money': which is harder? pick one and say why. send it to your sibling 👀\n\n#family #parents #money #honesty",
     "ab": "silent"
   },
   {
@@ -4258,10 +4286,11 @@
       "music": {
         "mood": "awkward",
         "turn": "so",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash"
       }
     },
-    "caption": "reading messages from the notification so they don't see you read it. how bad is it, 1 to 10? send it to the friend who does this \ud83d\udc47\n\n#texting #friends #relatable #leftonread",
+    "caption": "reading messages from the notification so they don't see you read it. how bad is it, 1 to 10? send it to the friend who does this 👇\n\n#texting #friends #relatable #leftonread",
     "ab": "voice"
   },
   {
@@ -4282,10 +4311,11 @@
       "music": {
         "mood": "uneasy",
         "turn": "'it's",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "still having your ex on your phone wallpaper because 'it's a nice photo'. red flag or fair? tell us why \ud83d\udc47\n\n#exes #redflags #dating #relationships",
+    "caption": "still having your ex on your phone wallpaper because 'it's a nice photo'. red flag or fair? tell us why 👇\n\n#exes #redflags #dating #relationships",
     "ab": "silent"
   },
   {
@@ -4311,10 +4341,11 @@
       "music": {
         "mood": "ache",
         "turn": "best",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash"
       }
     },
-    "caption": "hearing 'you've changed' or 'i'm moving away' from your best friend: which hurts more? pick one and say why. send it to your best friend \ud83e\udec2\n\n#bestfriends #friendship #bff #relatable",
+    "caption": "hearing 'you've changed' or 'i'm moving away' from your best friend: which hurts more? pick one and say why. send it to your best friend 🫂\n\n#bestfriends #friendship #bff #relatable",
     "ab": "voice"
   },
   {
@@ -4327,7 +4358,7 @@
     "props": {
       "layout": "finish",
       "bg": "plain",
-      "title": "The text I'm most glad I never sent said\u2026",
+      "title": "The text I'm most glad I never sent said…",
       "cta": "Finish it in the comments",
       "kicker": "Finish the sentence",
       "seconds": 10,
@@ -4335,10 +4366,11 @@
       "music": {
         "mood": "nostalgic",
         "turn": "never",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "the text i'm most glad i never sent\u2026 finish it below. we've all got one \ud83d\udc47\n\n#texting #unsent #exes #relatable",
+    "caption": "the text i'm most glad i never sent… finish it below. we've all got one 👇\n\n#texting #unsent #exes #relatable",
     "ab": "silent"
   },
   {
@@ -4361,7 +4393,8 @@
       "music": {
         "mood": "awkward",
         "turn": "without",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash"
       }
     },
     "caption": "leaving a group chat without saying anything. how rude is it, 1 to 10? send it to the group chat and see who flinches\n\n#groupchat #friends #etiquette #relatable",
@@ -4385,10 +4418,11 @@
       "music": {
         "mood": "uneasy",
         "turn": "'for",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "sharing your location with your ex 'for safety'. red flag or fair enough? explain yourself \ud83d\udc47\n\n#exes #redflags #locationsharing #relationships",
+    "caption": "sharing your location with your ex 'for safety'. red flag or fair enough? explain yourself 👇\n\n#exes #redflags #locationsharing #relationships",
     "ab": "silent"
   },
   {
@@ -4414,10 +4448,11 @@
       "music": {
         "mood": "ache",
         "turn": "forgive?",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash"
       }
     },
-    "caption": "forgiving a friend who lied vs a friend who just left: which is harder? pick one and say why \ud83d\udc47\n\n#friendship #forgiveness #trust #relatable",
+    "caption": "forgiving a friend who lied vs a friend who just left: which is harder? pick one and say why 👇\n\n#friendship #forgiveness #trust #relatable",
     "ab": "voice"
   },
   {
@@ -4438,10 +4473,11 @@
       "music": {
         "mood": "awkward",
         "turn": "in",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "re-gifting a present inside the same friend group. how risky is it, 1 to 10? send it to the friend who gave you that candle \ud83c\udf81\n\n#christmas #gifts #regifting #friends",
+    "caption": "re-gifting a present inside the same friend group. how risky is it, 1 to 10? send it to the friend who gave you that candle 🎁\n\n#christmas #gifts #regifting #friends",
     "ab": "silent"
   },
   {
@@ -4464,10 +4500,11 @@
       "music": {
         "mood": "uneasy",
         "turn": "you",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash"
       }
     },
-    "caption": "finding out your partner has a second account by accident. red flag or fair? say why \ud83d\udc47\n\n#redflags #finsta #relationships #trust",
+    "caption": "finding out your partner has a second account by accident. red flag or fair? say why 👇\n\n#redflags #finsta #relationships #trust",
     "ab": "voice"
   },
   {
@@ -4491,10 +4528,11 @@
       "music": {
         "mood": "longing",
         "turn": "first",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "saying 'i'm sorry' or 'you were right' first in a fight: which is harder? pick one and tell us why. send it to the one who never says either \ud83d\udc40\n\n#couples #arguments #relationships #honesty",
+    "caption": "saying 'i'm sorry' or 'you were right' first in a fight: which is harder? pick one and tell us why. send it to the one who never says either 👀\n\n#couples #arguments #relationships #honesty",
     "ab": "silent"
   },
   {
@@ -4549,10 +4587,11 @@
       "music": {
         "mood": "uneasy",
         "ending": "hang",
-        "turn_at": 27.31
+        "turn_at": 27.31,
+        "style": "wash"
       }
     },
-    "caption": "a stranger texted asking for my best friend's number\u2026 then said they had her phone. do you give it to them?\n\nDramatised story.\n\n#storytime #texting #bestfriends #funny"
+    "caption": "a stranger texted asking for my best friend's number… then said they had her phone. do you give it to them?\n\nDramatised story.\n\n#storytime #texting #bestfriends #funny"
   },
   {
     "code": "ig-rate-10",
@@ -4574,10 +4613,11 @@
       "music": {
         "mood": "awkward",
         "turn": "then",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "cancelling plans because you're 'sick' and then posting from somewhere else. how bad, 1 to 10? send it to the friend who got caught \ud83d\udc47\n\n#cancelledplans #friends #caughtout #relatable",
+    "caption": "cancelling plans because you're 'sick' and then posting from somewhere else. how bad, 1 to 10? send it to the friend who got caught 👇\n\n#cancelledplans #friends #caughtout #relatable",
     "ab": "voice"
   },
   {
@@ -4590,7 +4630,7 @@
     "props": {
       "layout": "finish",
       "bg": "plain",
-      "title": "I knew the friendship was over when\u2026",
+      "title": "I knew the friendship was over when…",
       "cta": "Finish it in the comments",
       "kicker": "Finish the sentence",
       "seconds": 10,
@@ -4598,10 +4638,11 @@
       "music": {
         "mood": "ache",
         "turn": "over",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash"
       }
     },
-    "caption": "the moment you knew a friendship was over. finish the sentence below \ud83d\udc47\n\n#friendship #exfriends #growingapart #relatable",
+    "caption": "the moment you knew a friendship was over. finish the sentence below 👇\n\n#friendship #exfriends #growingapart #relatable",
     "ab": "silent"
   },
   {
@@ -4624,10 +4665,11 @@
       "music": {
         "mood": "uneasy",
         "turn": "before",
-        "ending": "hang"
+        "ending": "hang",
+        "style": "wash-piano"
       }
     },
-    "caption": "telling your best friend about every fight before talking to your partner. red flag or fair? tell us why \ud83d\udc47\n\n#relationships #redflags #couples #communication",
+    "caption": "telling your best friend about every fight before talking to your partner. red flag or fair? tell us why 👇\n\n#relationships #redflags #couples #communication",
     "ab": "voice"
   }
 ]

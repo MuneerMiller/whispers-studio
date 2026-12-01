@@ -38,7 +38,7 @@ export const SaidReel: React.FC<SaidReelProps> = ({label, lines, last, audio, mu
       {audio && <Audio src={staticFile(audio)} />}
       <Waves frame={frame} mood={music?.mood} strength={t >= lastAt ? 1 + 0.3 * la : 1} />
       {/* who is speaking, quiet, at the top, from frame 0 */}
-      <div style={{position: 'absolute', top: 260, left: 90, right: 160, fontFamily: sans, fontWeight: 500, fontSize: 38, letterSpacing: 0.5, color: MUTED, opacity: interpolate(t, [lastAt, lastAt + 0.8], [1, 0.35], clamp)}}>{label}</div>
+      <div style={{position: 'absolute', top: 260, left: 90, right: 160, fontFamily: sans, fontWeight: 500, fontSize: 38, letterSpacing: 0.5, color: MUTED, opacity: interpolate(t, [lastAt, lastAt + 0.8], [1, 0.35], clamp)}}>{label}<span style={{opacity: 0.6}}>{'  ·  dramatised'}</span></div>
       <AbsoluteFill style={{justifyContent: 'center', padding: '0 160px 0 90px'}}>
         {showing && (
           <div style={{fontFamily: serif, fontWeight: 500, fontSize: 78, lineHeight: 1.15, color: PAPER, opacity: a, transform: `translateY(${(1 - inA) * 10}px)`}}>{lines[idx]}</div>
@@ -47,7 +47,7 @@ export const SaidReel: React.FC<SaidReelProps> = ({label, lines, last, audio, mu
           <div style={{fontFamily: serif, fontStyle: 'italic', fontWeight: 500, fontSize: lastSize, lineHeight: 1.12, color: PAPER, opacity: la, transform: `scale(${push})`, transformOrigin: 'left center'}}>{last}</div>
         )}
       </AbsoluteFill>
-      <div style={{position: 'absolute', bottom: 460, left: 90, fontFamily: sans, fontWeight: 500, fontSize: 22, letterSpacing: 1, color: 'rgba(246,239,226,0.35)'}}>dramatised</div>
+      {/* the "dramatised" tag (CLAUDE.md) sits at the end of the label line, in the same quiet type: no separate watermark (Muneer, 1 Dec) */}
     </AbsoluteFill>
   );
 };

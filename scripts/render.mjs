@@ -126,10 +126,13 @@ try { execFileSync('python3', ['-c', 'import numpy, scipy, soundfile'], { stdio:
 catch { execFileSync('python3', ['-m', 'pip', 'install', '--break-system-packages', '-q', '-r', 'audio/requirements.txt'], { stdio: 'inherit' }); }
 // A score written for this quote (props.music: mood, turn, ending), timed to the words fading in. Voiced posts keep mixgen.
 if (P.music && !voice) {
+  // Default since 1 Dec: the held, slowed "wash" sound (audio/wash_score.js), in two versions on trial for a week:
+  // props.music.style "wash" or "wash-piano". "solo" keeps the 30 Nov solo piano/guitar (audio/quote_score.js).
+  const style = process.env.MUSIC || P.music.style || 'wash';
+  if (!P.music.style) P.music.style = style;
   const spec = path.join('work', `${code}.music.json`);
-  fs.writeFileSync(spec, JSON.stringify({ seconds, words: String(P.title ?? P.hook ?? '').split(' ').filter(Boolean), music: { seed: P.seed ?? 1, ...P.music } }));
-  // MUSIC=wash (or props.music.style "wash"): the held, slowed sound from Muneer's 1 Dec references (audio/wash_score.js)
-  const scorer = (process.env.MUSIC || P.music.style) === 'wash' ? 'audio/wash_score.js' : 'audio/quote_score.js';
+  fs.writeFileSync(spec, JSON.stringify({ seconds, words: String(P.title ?? P.hook ?? '').split(' ').filter(Boolean), music: { seed: P.seed ?? 1, ...P.music, style } }));
+  const scorer = style === 'solo' ? 'audio/quote_score.js' : 'audio/wash_score.js';
   execFileSync('node', [scorer, spec, audioPath], { stdio: 'inherit' });
   fs.rmSync(spec, { force: true });
 } else execFileSync('python3', ['audio/mixgen.py', voice ? voice.vo : 'none', audioPath, String(seconds), String(post.props?.seed ?? 1)], { stdio: 'inherit' });
