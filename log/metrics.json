@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-01T05:41:27.120Z",
+  "updated": "2026-12-02T05:41:29.875Z",
   "posts": [
+    {
+      "code": "ig-said-01",
+      "account": "stories",
+      "format": "Things they say",
+      "posted_at": "2026-12-01T16:44:59+0000",
+      "permalink": "https://www.instagram.com/reel/DgacCU-tGix/",
+      "views": 113,
+      "reach": 101,
+      "shares": 0,
+      "saves": 1,
+      "reposts": null,
+      "avg_watch_s": 4.4,
+      "skip_rate": 53.5,
+      "likes": 1,
+      "comments": 0,
+      "vs_median": 0.79,
+      "outlier": false
+    },
     {
       "code": "ig-tier-06",
       "account": "stories",
@@ -1298,21 +1316,57 @@
       "outlier": false
     },
     {
+      "code": "igb-said-03",
+      "account": "brand",
+      "format": "Things they say",
+      "posted_at": "2026-12-01T18:44:57+0000",
+      "permalink": "https://www.instagram.com/reel/DgapxnOhsz_/",
+      "views": 90,
+      "reach": 79,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 2.7,
+      "skip_rate": 77.1,
+      "likes": 1,
+      "comments": 0,
+      "vs_median": 0.6,
+      "outlier": false
+    },
+    {
+      "code": "igb-said-02",
+      "account": "brand",
+      "format": "Things they say",
+      "posted_at": "2026-12-01T10:43:43+0000",
+      "permalink": "https://www.instagram.com/reel/DgZysI1CubD/",
+      "views": 163,
+      "reach": 136,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 4.1,
+      "skip_rate": 62.3,
+      "likes": 4,
+      "comments": 0,
+      "vs_median": 1.08,
+      "outlier": false
+    },
+    {
       "code": "igb-said-01",
       "account": "brand",
       "format": "Things they say",
       "posted_at": "2026-11-30T18:45:00+0000",
       "permalink": "https://www.instagram.com/reel/DgYE_VaAMUU/",
-      "views": 68,
-      "reach": 64,
+      "views": 155,
+      "reach": 135,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 3.1,
-      "skip_rate": 67.7,
-      "likes": 0,
+      "avg_watch_s": 2.9,
+      "skip_rate": 71,
+      "likes": 3,
       "comments": 0,
-      "vs_median": 0.45,
+      "vs_median": 1.03,
       "outlier": false
     },
     {
@@ -1330,7 +1384,7 @@
       "skip_rate": 42,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.49,
+      "vs_median": 1.48,
       "outlier": false
     },
     {
@@ -1339,14 +1393,14 @@
       "format": "Story film",
       "posted_at": "2026-11-29T18:49:05+0000",
       "permalink": "https://www.instagram.com/reel/DgVgpzXvfsf/",
-      "views": 216,
-      "reach": 187,
+      "views": 218,
+      "reach": 189,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 18,
-      "skip_rate": 32.4,
-      "likes": 2,
+      "avg_watch_s": 17.8,
+      "skip_rate": 32.6,
+      "likes": 3,
       "comments": 0,
       "vs_median": 1.44,
       "outlier": false
@@ -1375,16 +1429,16 @@
       "format": "Thought",
       "posted_at": "2026-11-28T18:42:53+0000",
       "permalink": "https://www.instagram.com/reel/DgS7J_BBYMR/",
-      "views": 220,
-      "reach": 153,
+      "views": 221,
+      "reach": 154,
       "shares": 1,
       "saves": 0,
       "reposts": null,
       "avg_watch_s": 4.7,
-      "skip_rate": 57.9,
-      "likes": 5,
+      "skip_rate": 57.5,
+      "likes": 6,
       "comments": 0,
-      "vs_median": 1.47,
+      "vs_median": 1.46,
       "outlier": false
     },
     {
@@ -1393,14 +1447,14 @@
       "format": "Meme carousel",
       "posted_at": "2026-11-28T11:45:29+0000",
       "permalink": "https://www.instagram.com/p/DgSLZt2lN0S/",
-      "views": 4,
-      "reach": 3,
+      "views": 5,
+      "reach": 4,
       "shares": 0,
       "saves": 0,
       "reposts": null,
       "avg_watch_s": null,
       "skip_rate": null,
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "vs_median": 0.03,
       "outlier": false
@@ -1411,16 +1465,16 @@
       "format": "Deep question",
       "posted_at": "2026-11-28T07:45:06+0000",
       "permalink": "https://www.instagram.com/reel/DgRv3tyvVmn/",
-      "views": 38,
-      "reach": 25,
+      "views": 39,
+      "reach": 26,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 8.2,
-      "skip_rate": 32,
-      "likes": 3,
+      "avg_watch_s": 8.1,
+      "skip_rate": 30.8,
+      "likes": 4,
       "comments": 0,
-      "vs_median": 0.25,
+      "vs_median": 0.26,
       "outlier": false
     },
     {
@@ -1438,7 +1492,7 @@
       "skip_rate": 39.6,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.56,
+      "vs_median": 1.55,
       "outlier": false
     },
     {
@@ -1447,14 +1501,14 @@
       "format": "Would you rather",
       "posted_at": "2026-11-27T16:45:07+0000",
       "permalink": "https://www.instagram.com/reel/DgQI3rMqOGK/",
-      "views": 231,
-      "reach": 156,
+      "views": 232,
+      "reach": 157,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 6.7,
-      "skip_rate": 45.6,
-      "likes": 2,
+      "avg_watch_s": 6.6,
+      "skip_rate": 45.9,
+      "likes": 3,
       "comments": 2,
       "vs_median": 1.54,
       "outlier": false
@@ -1474,7 +1528,7 @@
       "skip_rate": 41.9,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.38,
+      "vs_median": 1.37,
       "outlier": false
     },
     {
@@ -1483,14 +1537,14 @@
       "format": "Storyboard",
       "posted_at": "2026-11-27T07:44:33+0000",
       "permalink": "https://www.instagram.com/reel/DgPLAyJiHqN/",
-      "views": 187,
-      "reach": 164,
+      "views": 188,
+      "reach": 165,
       "shares": 7,
       "saves": 0,
       "reposts": null,
       "avg_watch_s": 2.6,
-      "skip_rate": 79.5,
-      "likes": 4,
+      "skip_rate": 79.6,
+      "likes": 5,
       "comments": 0,
       "vs_median": 1.25,
       "outlier": false
@@ -1510,7 +1564,7 @@
       "skip_rate": 37,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.37,
+      "vs_median": 1.36,
       "outlier": false
     },
     {
@@ -1546,7 +1600,7 @@
       "skip_rate": 37.6,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.79,
+      "vs_median": 1.77,
       "outlier": false
     },
     {
@@ -1555,16 +1609,16 @@
       "format": "Deep question",
       "posted_at": "2026-11-26T07:44:52+0000",
       "permalink": "https://www.instagram.com/reel/DgMmRdxhLHP/",
-      "views": 36,
-      "reach": 22,
+      "views": 37,
+      "reach": 23,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 7.4,
-      "skip_rate": 40.9,
+      "avg_watch_s": 7.2,
+      "skip_rate": 43.5,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.24,
+      "vs_median": 0.25,
       "outlier": false
     },
     {
@@ -1609,14 +1663,14 @@
       "format": "Would you rather",
       "posted_at": "2026-11-25T11:45:16+0000",
       "permalink": "https://www.instagram.com/reel/DgKc-MWK5es/",
-      "views": 99,
-      "reach": 65,
+      "views": 100,
+      "reach": 66,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 6.4,
-      "skip_rate": 47.7,
-      "likes": 1,
+      "avg_watch_s": 6.3,
+      "skip_rate": 48.5,
+      "likes": 2,
       "comments": 0,
       "vs_median": 0.66,
       "outlier": false
@@ -1627,14 +1681,14 @@
       "format": "Which is harder",
       "posted_at": "2026-11-25T07:44:03+0000",
       "permalink": "https://www.instagram.com/reel/DgKBXdOKuQm/",
-      "views": 210,
-      "reach": 157,
+      "views": 211,
+      "reach": 158,
       "shares": 0,
       "saves": 0,
       "reposts": null,
       "avg_watch_s": 5.4,
-      "skip_rate": 57.1,
-      "likes": 1,
+      "skip_rate": 57.3,
+      "likes": 2,
       "comments": 0,
       "vs_median": 1.4,
       "outlier": false
@@ -1654,7 +1708,7 @@
       "skip_rate": 38.7,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.31,
+      "vs_median": 0.3,
       "outlier": false
     },
     {
@@ -1672,7 +1726,7 @@
       "skip_rate": 42.9,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.75,
+      "vs_median": 0.74,
       "outlier": false
     },
     {
@@ -1690,7 +1744,7 @@
       "skip_rate": 39.3,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.29,
+      "vs_median": 0.28,
       "outlier": false
     },
     {
@@ -1744,7 +1798,7 @@
       "skip_rate": 48.7,
       "likes": 3,
       "comments": 0,
-      "vs_median": 0.61,
+      "vs_median": 0.6,
       "outlier": false
     },
     {
@@ -1762,7 +1816,7 @@
       "skip_rate": 46.2,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.44,
+      "vs_median": 1.43,
       "outlier": false
     },
     {
@@ -1780,7 +1834,7 @@
       "skip_rate": 75,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.02,
+      "vs_median": 1.01,
       "outlier": false
     },
     {
@@ -1798,7 +1852,7 @@
       "skip_rate": 42.2,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.58,
+      "vs_median": 1.57,
       "outlier": false
     },
     {
@@ -1816,7 +1870,7 @@
       "skip_rate": 76.9,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.17,
+      "vs_median": 1.16,
       "outlier": false
     },
     {
@@ -1843,14 +1897,14 @@
       "format": "Storyboard",
       "posted_at": "2026-11-21T16:45:45+0000",
       "permalink": "https://www.instagram.com/reel/DgAsL69gC2r/",
-      "views": 150,
-      "reach": 129,
+      "views": 151,
+      "reach": 130,
       "shares": 0,
       "saves": 0,
       "reposts": null,
       "avg_watch_s": 2.7,
-      "skip_rate": 72.5,
-      "likes": 2,
+      "skip_rate": 72,
+      "likes": 3,
       "comments": 0,
       "vs_median": 1,
       "outlier": false
@@ -1870,7 +1924,7 @@
       "skip_rate": 43.8,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.55,
+      "vs_median": 1.54,
       "outlier": false
     },
     {
@@ -1888,7 +1942,7 @@
       "skip_rate": 46.4,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.61,
+      "vs_median": 0.6,
       "outlier": false
     },
     {
@@ -1906,7 +1960,7 @@
       "skip_rate": 42.6,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.55,
+      "vs_median": 1.54,
       "outlier": false
     },
     {
@@ -1960,7 +2014,7 @@
       "skip_rate": 48.7,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.47,
+      "vs_median": 1.46,
       "outlier": false
     },
     {
@@ -1969,13 +2023,13 @@
       "format": "Pause challenge",
       "posted_at": "2026-11-19T10:44:20+0000",
       "permalink": "https://www.instagram.com/reel/Df65OhgkSXF/",
-      "views": 191,
-      "reach": 160,
+      "views": 192,
+      "reach": 161,
       "shares": 0,
       "saves": 0,
       "reposts": null,
       "avg_watch_s": 3.8,
-      "skip_rate": 69.8,
+      "skip_rate": 69.9,
       "likes": 3,
       "comments": 0,
       "vs_median": 1.27,
@@ -1987,13 +2041,13 @@
       "format": "Would you rather",
       "posted_at": "2026-11-18T20:46:27+0000",
       "permalink": "https://www.instagram.com/reel/Df5ZVn9jK-c/",
-      "views": 213,
-      "reach": 142,
+      "views": 214,
+      "reach": 143,
       "shares": 0,
       "saves": 0,
       "reposts": null,
       "avg_watch_s": 7.4,
-      "skip_rate": 44.7,
+      "skip_rate": 45.1,
       "likes": 2,
       "comments": 0,
       "vs_median": 1.42,
@@ -2005,16 +2059,16 @@
       "format": "Unpopular opinion",
       "posted_at": "2026-11-18T16:44:04+0000",
       "permalink": "https://www.instagram.com/reel/Df49mfikfAb/",
-      "views": 38,
-      "reach": 28,
+      "views": 39,
+      "reach": 29,
       "shares": 0,
       "saves": 0,
       "reposts": null,
       "avg_watch_s": 4.4,
-      "skip_rate": 53.6,
-      "likes": 1,
+      "skip_rate": 55.2,
+      "likes": 2,
       "comments": 0,
-      "vs_median": 0.25,
+      "vs_median": 0.26,
       "outlier": false
     },
     {
@@ -2023,13 +2077,13 @@
       "format": "Unpopular opinion",
       "posted_at": "2026-11-18T10:45:13+0000",
       "permalink": "https://www.instagram.com/reel/Df4UiX5EyNb/",
-      "views": 94,
-      "reach": 63,
+      "views": 95,
+      "reach": 64,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 6.8,
-      "skip_rate": 36.5,
+      "avg_watch_s": 6.7,
+      "skip_rate": 35.9,
       "likes": 2,
       "comments": 0,
       "vs_median": 0.63,
@@ -2050,7 +2104,7 @@
       "skip_rate": 65.7,
       "likes": 3,
       "comments": 1,
-      "vs_median": 0.85,
+      "vs_median": 0.84,
       "outlier": false
     },
     {
@@ -2068,7 +2122,7 @@
       "skip_rate": 71.3,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.13,
+      "vs_median": 1.12,
       "outlier": false
     },
     {
@@ -2086,7 +2140,7 @@
       "skip_rate": 66.5,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.27,
+      "vs_median": 1.26,
       "outlier": false
     },
     {
@@ -2104,7 +2158,7 @@
       "skip_rate": 88.3,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.02,
+      "vs_median": 1.01,
       "outlier": false
     },
     {
@@ -2140,7 +2194,7 @@
       "skip_rate": 66.9,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.95,
+      "vs_median": 0.94,
       "outlier": false
     },
     {
@@ -2176,7 +2230,7 @@
       "skip_rate": 66.4,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.14,
+      "vs_median": 1.13,
       "outlier": false
     },
     {
@@ -2194,7 +2248,7 @@
       "skip_rate": 80.1,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.07,
+      "vs_median": 1.06,
       "outlier": false
     },
     {
@@ -2212,7 +2266,7 @@
       "skip_rate": 44.1,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.55,
+      "vs_median": 0.54,
       "outlier": false
     },
     {
@@ -2248,7 +2302,7 @@
       "skip_rate": 80.8,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.57,
+      "vs_median": 0.56,
       "outlier": false
     },
     {
@@ -2266,7 +2320,7 @@
       "skip_rate": 77.9,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.24,
+      "vs_median": 1.23,
       "outlier": false
     },
     {
@@ -2284,7 +2338,7 @@
       "skip_rate": 93.8,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.97,
+      "vs_median": 0.96,
       "outlier": false
     },
     {
@@ -2356,7 +2410,7 @@
       "skip_rate": 90.2,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.08,
+      "vs_median": 1.07,
       "outlier": false
     },
     {
@@ -2410,7 +2464,7 @@
       "skip_rate": 57.3,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.44,
+      "vs_median": 1.43,
       "outlier": false
     },
     {
@@ -2428,7 +2482,7 @@
       "skip_rate": 82.9,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.98,
+      "vs_median": 0.97,
       "outlier": false
     },
     {
@@ -2464,7 +2518,7 @@
       "skip_rate": 83.5,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.44,
+      "vs_median": 1.43,
       "outlier": false
     },
     {
@@ -2518,7 +2572,7 @@
       "skip_rate": 97.6,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.92,
+      "vs_median": 0.91,
       "outlier": false
     },
     {
@@ -2536,7 +2590,7 @@
       "skip_rate": 79.9,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.01,
+      "vs_median": 1,
       "outlier": false
     },
     {
@@ -2554,7 +2608,7 @@
       "skip_rate": 88.8,
       "likes": 2,
       "comments": 0,
-      "vs_median": 0.99,
+      "vs_median": 0.98,
       "outlier": false
     },
     {
@@ -2563,13 +2617,13 @@
       "format": null,
       "posted_at": "2026-11-14T22:53:29+0000",
       "permalink": "https://www.instagram.com/reel/DfvUsXHDe_b/",
-      "views": 177,
-      "reach": 159,
+      "views": 178,
+      "reach": 160,
       "shares": 0,
       "saves": 0,
       "reposts": null,
       "avg_watch_s": 3,
-      "skip_rate": 71.1,
+      "skip_rate": 71.3,
       "likes": 3,
       "comments": 1,
       "vs_median": 1.18,
@@ -2590,7 +2644,7 @@
       "skip_rate": 83.8,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.89,
+      "vs_median": 0.88,
       "outlier": false
     }
   ]
