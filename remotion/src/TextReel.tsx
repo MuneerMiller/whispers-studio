@@ -73,8 +73,10 @@ export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, it
       <AbsoluteFill style={{padding: busy ? '150px 80px 0' : '0 90px', justifyContent: busy ? 'flex-start' : 'center', transform: `scale(${push})`}}>
         <div style={{marginTop: 0, fontFamily: serif, fontWeight: 500, fontSize: titleSize, lineHeight: 1.08, color: PAPER, ...(busy ? stroke : {})}}>
           {Number.isFinite(shownWords) ? title.split(' ').map((w, i, all) => {
-            const at = i < 3 ? 0 : (i - 2) / 5;
-            const o = i < 3 ? 0.5 + 0.5 * fade(t, 0) : fade(t, at);
+            // 3 Dec: the whole line is readable by ~1.5 s (it used to take 3+ s and the hook was 3 words): the first five
+            // words are there on frame 0, then nine words a second
+            const at = i < 5 ? 0 : (i - 4) / 9;
+            const o = i < 5 ? 0.6 + 0.4 * fade(t, 0) : fade(t, at);
             return <span key={i} style={{opacity: o}}>{w}{i < all.length - 1 ? ' ' : ''}</span>;
           }) : typed}{layout === 'finish' && <span style={{opacity: cursor ? 1 : 0, color: BRASS}}>|</span>}
         </div>

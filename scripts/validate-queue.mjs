@@ -112,6 +112,9 @@ for (const p of q) {
   }
   if (/\bwhispers?\b is a place|opening soon|follow to be first/i.test(p.caption ?? '')) problems.push(`${where}: no ad lines in captions; keep them organic`);
   if (!p.caption || p.caption.length > 2000) problems.push(`${where}: caption missing or too long`);
+  // 3 Dec: captions are one quiet line, never a question or a call to comment, tag or send (Muneer, 30 Nov: not organic)
+  if (!POSTED.has(p.code) && (/\?|👇|\b(comment|tag (a|your|the|someone)|send (it|this) to|pick a side|say why|be honest|finish the sentence|drop (a|your)|let me know|tell (me|us))\b/i.test((p.caption ?? '').split('\n\n')[0]))) problems.push(`${where}: caption asks for engagement (a question or a call to comment/tag/send); write one quiet line instead`);
+  if (!POSTED.has(p.code) && ['SaidReel', 'MemeCarousel', 'ChatReel'].includes(p.composition)) problems.push(`${where}: ${p.composition} is parked (3 Dec data review: weakest formats); write a Thought or another TextReel`);
   const k = norm(p.caption);
   if (starts.has(k)) problems.push(`${where}: caption starts the same as ${starts.get(k)} (first 80 characters must differ)`); else starts.set(k, p.code);
   const text = `${p.caption} ${JSON.stringify(p.props ?? {})}`;

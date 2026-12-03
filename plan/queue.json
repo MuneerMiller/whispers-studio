@@ -158,32 +158,6 @@
     "caption": "twelve years and she still says it before work. Dramatised story.\n\n#family #parents #love #relatable #feelings"
   },
   {
-    "code": "ig-said-04",
-    "account": "stories",
-    "format": "Things they say",
-    "content_type": "Story",
-    "composition": "SaidReel",
-    "props": {
-      "label": "things my best friend says",
-      "lines": [
-        "omw (hasn't left)",
-        "this is so us",
-        "screenshot that",
-        "i'll call you later"
-      ],
-      "last": "you're the only one who stayed.",
-      "seed": 7,
-      "music": {
-        "mood": "tender",
-        "ending": "hang",
-        "turn_at": 6.65,
-        "quiet_before": true,
-        "style": "wash-piano"
-      }
-    },
-    "caption": "friendships like this don't happen twice. Dramatised story.\n\n#family #parents #love #relatable #feelings"
-  },
-  {
     "code": "igb-said-04",
     "account": "brand",
     "format": "Things they say",
@@ -210,64 +184,6 @@
     "caption": "i'd give anything to hear one more of them. Dramatised story.\n\n#family #parents #love #relatable #feelings"
   },
   {
-    "code": "ig-chat-08",
-    "account": "stories",
-    "format": "Text story",
-    "content_type": "Dramatised",
-    "composition": "ChatReel",
-    "props": {
-      "hook": "My sister sent this to the family group chat by accident",
-      "contact": "Sister",
-      "messages": [
-        {
-          "from": "them",
-          "text": "ok I'm telling them tonight. wish me luck"
-        },
-        {
-          "from": "me",
-          "text": "telling who what??"
-        },
-        {
-          "from": "them",
-          "text": "WRONG CHAT"
-        },
-        {
-          "from": "them",
-          "text": "delete delete delete"
-        },
-        {
-          "from": "me",
-          "text": "mom has already seen it"
-        },
-        {
-          "from": "me",
-          "text": "she's typing"
-        },
-        {
-          "from": "them",
-          "text": "fine. I quit my job 3 months ago"
-        },
-        {
-          "from": "me",
-          "text": "so where do you go every morning"
-        },
-        {
-          "from": "them",
-          "text": "a cafe. I've been writing a book. about us"
-        }
-      ],
-      "question": "Who should she tell first?",
-      "seed": 4,
-      "music": {
-        "mood": "relatable",
-        "ending": "resolve",
-        "turn_at": 24.75,
-        "style": "wash"
-      }
-    },
-    "caption": "my sister sent a secret to the family group chat by accident… and it was about us. who does she tell first?\n\nDramatised story.\n\n#familygroupchat #siblings #storytime #secrets"
-  },
-  {
     "code": "igb-said-05",
     "account": "brand",
     "format": "Things they say",
@@ -292,56 +208,6 @@
       }
     },
     "caption": "fourteen and still sneaking it in. Dramatised story.\n\n#family #parents #love #relatable #feelings"
-  },
-  {
-    "code": "ig-tht-02",
-    "account": "stories",
-    "format": "Thought",
-    "content_type": "Prompt",
-    "composition": "TextReel",
-    "seconds": 7,
-    "props": {
-      "layout": "question",
-      "bg": "plain",
-      "title": "they replied 'ok.' with a full stop and i've reread it for 3 hours like it's evidence",
-      "cta": "just me?",
-      "seconds": 7,
-      "seed": 4,
-      "music": {
-        "mood": "awkward",
-        "turn": "like",
-        "ending": "hang",
-        "style": "wash-piano"
-      }
-    },
-    "caption": "overthinking one full stop for 3 hours, a normal tuesday 🫠\n\n#overthinking #texting #relatable",
-    "ab": "exp-thought"
-  },
-  {
-    "code": "igb-said-06",
-    "account": "brand",
-    "format": "Things they say",
-    "content_type": "Story",
-    "composition": "SaidReel",
-    "props": {
-      "label": "things my sister says",
-      "lines": [
-        "that's mine.",
-        "get out of my room.",
-        "you're so annoying.",
-        "can i borrow your hoodie?"
-      ],
-      "last": "i only learned to be brave by watching you.",
-      "seed": 12,
-      "music": {
-        "mood": "tender",
-        "ending": "resolve",
-        "turn_at": 6.65,
-        "quiet_before": true,
-        "style": "wash-piano"
-      }
-    },
-    "caption": "she'll deny ever saying this. Dramatised story.\n\n#family #parents #love #relatable #feelings"
   },
   {
     "code": "igb-sec-01",
@@ -586,138 +452,6 @@
     },
     "caption": "the pettiest thing you've ever done and never told anyone. go, nobody knows it's you 🤫\n\n#confessions #petty #anonymous #tellme",
     "ab": "exp-askconfess"
-  },
-  {
-    "code": "ig-said-05",
-    "account": "stories",
-    "format": "Things they say",
-    "content_type": "Story",
-    "composition": "SaidReel",
-    "props": {
-      "label": "texts from my ex, in order",
-      "lines": [
-        "you're my favourite person",
-        "can't wait to see you",
-        "we need to talk",
-        "i just need some space"
-      ],
-      "last": "i hope you find someone who stays.",
-      "seed": 9,
-      "music": {
-        "mood": "ache",
-        "ending": "hang",
-        "turn_at": 6.65,
-        "quiet_before": true,
-        "style": "wash"
-      }
-    },
-    "caption": "read from top to bottom, it's the whole story. Dramatised story.\n\n#family #parents #love #relatable #feelings"
-  },
-  {
-    "code": "ig-chat-09",
-    "account": "stories",
-    "format": "Text story",
-    "content_type": "Dramatised",
-    "composition": "ChatReel",
-    "props": {
-      "hook": "My partner said they'd do anything for me. So I tested it.",
-      "contact": "Partner",
-      "messages": [
-        {
-          "from": "me",
-          "text": "would you take a bullet for me"
-        },
-        {
-          "from": "them",
-          "text": "obviously"
-        },
-        {
-          "from": "me",
-          "text": "drive 3 hours to pick me up at 2am"
-        },
-        {
-          "from": "them",
-          "text": "already in the car"
-        },
-        {
-          "from": "me",
-          "text": "give me the last chicken nugget"
-        },
-        {
-          "from": "them",
-          "text": "..."
-        },
-        {
-          "from": "them",
-          "text": "let's not get crazy"
-        },
-        {
-          "from": "me",
-          "text": "you hesitated"
-        },
-        {
-          "from": "them",
-          "text": "it's the LAST one"
-        }
-      ],
-      "question": "Red flag or fair?",
-      "seed": 9,
-      "music": {
-        "mood": "relatable",
-        "turn_at": 22.23,
-        "style": "wash"
-      }
-    },
-    "caption": "they said they'd do anything for me, so i tested it with the last chicken nugget. red flag or fair?\n\nDramatised story.\n\n#couples #relationships #funny #textstory"
-  },
-  {
-    "code": "ig-chat-04",
-    "account": "stories",
-    "format": "Text story",
-    "content_type": "Dramatised",
-    "composition": "ChatReel",
-    "props": {
-      "hook": "My mom sent this to me instead of my dad",
-      "contact": "Mom",
-      "messages": [
-        {
-          "from": "them",
-          "text": "don't tell her yet but I already paid for it"
-        },
-        {
-          "from": "them",
-          "text": "she's going to cry when she sees it"
-        },
-        {
-          "from": "me",
-          "text": "mom… this is me"
-        },
-        {
-          "from": "them",
-          "text": "WRONG CHAT"
-        },
-        {
-          "from": "them",
-          "text": "forget you saw that"
-        },
-        {
-          "from": "me",
-          "text": "you bought me something??"
-        },
-        {
-          "from": "them",
-          "text": "no. go to sleep"
-        }
-      ],
-      "question": "Would you pretend you never saw it?",
-      "seed": 10,
-      "music": {
-        "mood": "relatable",
-        "turn_at": 19.23,
-        "style": "wash-piano"
-      }
-    },
-    "caption": "My mom sent this to me instead of my dad… would you pretend you never saw it?\n\n(dramatised story)\n\n#storytime #family #wholesome #funny #whispers"
   },
   {
     "code": "ig-chat-01",
@@ -2134,88 +1868,6 @@
     "caption": "go. nobody knows it's you 🤫\n\n#confessions #anonymous #tellme"
   },
   {
-    "code": "ig-said-06",
-    "account": "stories",
-    "format": "Things they say",
-    "content_type": "Story",
-    "composition": "SaidReel",
-    "props": {
-      "label": "things my dad says when he drops me off",
-      "lines": [
-        "got everything?",
-        "check your tyres.",
-        "call your mother.",
-        "you okay for money?"
-      ],
-      "last": "i'm proud of you, you know. i should say it more.",
-      "seed": 11,
-      "music": {
-        "mood": "tender",
-        "ending": "resolve",
-        "turn_at": 6.65,
-        "quiet_before": true,
-        "style": "wash-piano"
-      }
-    },
-    "caption": "he waited until the engine was running. Dramatised story.\n\n#family #parents #love #relatable #feelings"
-  },
-  {
-    "code": "ig-rate-03",
-    "account": "stories",
-    "format": "Rate it 1-10",
-    "content_type": "Prompt",
-    "composition": "TextReel",
-    "seconds": 9,
-    "props": {
-      "layout": "scale",
-      "bg": "plain",
-      "title": "Pretending you didn't see someone at the shops.",
-      "cta": "Rate it 1 to 10",
-      "seconds": 9,
-      "seed": 1,
-      "kicker": "How bad is it?",
-      "voice": true,
-      "say": "Pretending you didn't see someone at the shops. One to ten.",
-      "music": {
-        "mood": "awkward",
-        "turn": "at",
-        "ending": "hang",
-        "style": "wash"
-      }
-    },
-    "caption": "We've all done it. How bad is it, 1 to 10? 👇\n\n#whispers #anonymous #relatable #unpopularopinion",
-    "ab": "voice"
-  },
-  {
-    "code": "ig-rnk-03",
-    "account": "stories",
-    "format": "Ranking",
-    "content_type": "Prompt",
-    "composition": "TextReel",
-    "seconds": 13,
-    "props": {
-      "layout": "rank",
-      "bg": "plain",
-      "title": "Rank these from most to least awkward",
-      "cta": "Comment your order, like 4-1-3-2",
-      "seconds": 13,
-      "seed": 1,
-      "items": [
-        "Waving back at someone who wasn't waving at you",
-        "Saying 'you too' when the waiter says enjoy your meal",
-        "Being caught talking to yourself",
-        "Laughing at a joke you didn't hear"
-      ],
-      "music": {
-        "mood": "awkward",
-        "turn": "awkward",
-        "style": "wash-piano"
-      }
-    },
-    "caption": "Most awkward first 👇\n\n#whispers #anonymous #confessions #secrets #relatable",
-    "ab": "silent"
-  },
-  {
     "code": "ig-sb-11",
     "account": "stories",
     "format": "Storyboard",
@@ -2254,60 +1906,6 @@
       ]
     },
     "caption": "me: totally over it. also me at 2am: rereading the whole chat 💀 what's your 2am relapse?\n\n#relatable #exes #2am #memes"
-  },
-  {
-    "code": "ig-wyr-03",
-    "account": "stories",
-    "format": "Would you rather",
-    "content_type": "Prompt",
-    "composition": "TextReel",
-    "seconds": 10,
-    "props": {
-      "layout": "choice",
-      "bg": "plain",
-      "title": "Would you rather…",
-      "cta": "Which one, and why?",
-      "seconds": 10,
-      "seed": 3,
-      "items": [
-        "Know exactly what everyone thinks of you",
-        "Never find out"
-      ],
-      "voice": true,
-      "say": "Would you rather… Know exactly what everyone thinks of you, or Never find out?",
-      "music": {
-        "mood": "longing",
-        "ending": "hang",
-        "style": "wash"
-      }
-    },
-    "caption": "Choose wisely 👀\n\n#whispers #anonymous #relatable #unpopularopinion",
-    "ab": "voice"
-  },
-  {
-    "code": "ig-fin-03",
-    "account": "stories",
-    "format": "Finish the sentence",
-    "content_type": "Prompt",
-    "composition": "TextReel",
-    "seconds": 10,
-    "props": {
-      "layout": "finish",
-      "bg": "plain",
-      "title": "I've never told anyone that I…",
-      "cta": "Finish it in the comments",
-      "seconds": 10,
-      "seed": 0,
-      "kicker": "Finish the sentence",
-      "music": {
-        "mood": "lonely",
-        "turn": "told",
-        "ending": "hang",
-        "style": "wash-piano"
-      }
-    },
-    "caption": "Anonymous accounts welcome. Finish the sentence 👇\n\n#whispers #anonymous #confessions #secrets #relatable",
-    "ab": "silent"
   },
   {
     "code": "ig-sb-12",
@@ -2432,30 +2030,6 @@
     },
     "caption": "a whole year you weren't sure about, and you're still here. quietly proud of you too 🤍\n\n#selfgrowth #proudofyou #yearend",
     "ab": "exp-thought"
-  },
-  {
-    "code": "igb-rate-08",
-    "account": "brand",
-    "format": "Rate it 1-10",
-    "content_type": "Prompt",
-    "composition": "TextReel",
-    "seconds": 9,
-    "props": {
-      "layout": "scale",
-      "bg": "plain",
-      "title": "How well did you actually look after yourself this year?",
-      "cta": "Drop a number",
-      "seconds": 9,
-      "seed": 4,
-      "music": {
-        "mood": "hopeful",
-        "turn": "after",
-        "ending": "resolve",
-        "style": "wash"
-      }
-    },
-    "caption": "how well did you actually look after yourself this year? 1 = running on empty, 10 = finally put myself first. be honest 👇\n\n#selfcare #yearend #healing #honesty",
-    "ab": "silent"
   },
   {
     "code": "igb-hot-04",
@@ -3999,217 +3573,402 @@
     "caption": "ways people say 'i missed you', ranked. which one gets you every time, and why? send it to the friend who does the S tier 🤍\n\n#friendship #missingyou #wholesome #bestfriend"
   },
   {
-    "code": "igb-ask-01",
-    "account": "brand",
-    "format": "Ask confess",
+    "code": "ig-tht-03",
+    "account": "stories",
+    "format": "Thought",
     "content_type": "Prompt",
     "composition": "TextReel",
-    "seconds": 6,
-    "ab": "exp-askconfess",
+    "seconds": 7,
     "props": {
       "layout": "question",
       "bg": "plain",
-      "title": "tell me something you've never told anyone. i won't judge",
-      "cta": "comments are open",
-      "seconds": 6,
-      "seed": 1,
-      "music": {
-        "mood": "tender",
-        "turn": "i",
-        "ending": "hang",
-        "style": "wash-piano"
-      }
-    },
-    "caption": "say it here. it stays here 🤍\n\n#confessions #anonymous #honesty"
-  },
-  {
-    "code": "igb-wyr-04",
-    "account": "brand",
-    "content_type": "Prompt",
-    "format": "Would you rather",
-    "composition": "TextReel",
-    "seconds": 10,
-    "props": {
-      "bg": "plain",
-      "seconds": 10,
-      "layout": "choice",
-      "title": "Pick one. Forever.",
-      "cta": "Which one, and why?",
+      "title": "i still have the voice note you sent me at 2am. i never play it. i just need it to exist",
+      "cta": "-",
+      "seconds": 7,
       "seed": 3,
-      "items": [
-        "Always know what people really think of you",
-        "Never find out"
-      ],
-      "music": {
-        "mood": "uneasy",
-        "turn": "forever.",
-        "ending": "hang",
-        "style": "wash"
-      }
-    },
-    "caption": "always know what people really think of you, or never find out? which one, and why? 👇\n\n#wouldyourather #honesty #deepthoughts #relatable",
-    "ab": "silent"
-  },
-  {
-    "code": "igb-car-06",
-    "account": "brand",
-    "format": "Meme carousel",
-    "content_type": "Prompt",
-    "composition": "MemeCarousel",
-    "ab": "exp-carousel",
-    "props": {
-      "hook": "Things people only admit anonymously",
-      "slides": [
-        "I still check my ex's profile",
-        "I'm jealous of my best friend",
-        "I pretend to be busy so I don't have to go out",
-        "I've never felt good enough for my family",
-        "I miss who I was before this year"
-      ],
-      "question": "Which one could you say out loud?",
-      "sendTo": "Send this to someone you'd tell the truth to.",
-      "handle": "whispers_app",
-      "dark": true
-    },
-    "caption": "things people only admit anonymously. which one could you actually say out loud? 🤍\n\n#confessions #honesty #relatable #anonymous"
-  },
-  {
-    "code": "igb-wyr-05",
-    "account": "brand",
-    "content_type": "Prompt",
-    "format": "Would you rather",
-    "composition": "TextReel",
-    "seconds": 10,
-    "props": {
-      "bg": "plain",
-      "seconds": 10,
-      "layout": "choice",
-      "title": "Your best friend has to pick one:",
-      "cta": "Which one, and why?",
-      "seed": 0,
-      "items": [
-        "Tell you the brutal truth, always",
-        "Protect your feelings, always"
-      ],
-      "voice": true,
-      "say": "Your best friend has to pick one: Tell you the brutal truth, always, or Protect your feelings, always?",
       "music": {
         "mood": "longing",
-        "turn": "one:",
-        "ending": "hang",
-        "style": "wash-piano"
-      }
-    },
-    "caption": "would you want your best friend to always tell you the brutal truth, or always protect your feelings? which one, and why? 👇\n\n#wouldyourather #bestfriend #honesty #friendship",
-    "ab": "voice"
-  },
-  {
-    "code": "igb-rate-04",
-    "account": "brand",
-    "content_type": "Prompt",
-    "format": "Rate it 1-10",
-    "composition": "TextReel",
-    "seconds": 9,
-    "props": {
-      "bg": "plain",
-      "seconds": 9,
-      "layout": "scale",
-      "kicker": "How bad is it?",
-      "title": "Cancelling plans by text 10 minutes before you were meant to meet.",
-      "cta": "Rate it 1 to 10",
-      "seed": 2,
-      "music": {
-        "mood": "awkward",
-        "turn": "10",
         "ending": "hang",
         "style": "wash"
       }
     },
-    "caption": "cancelling plans 10 minutes before you meet, by text. rate it 1 to 10, and be honest 👇\n\n#cancelledplans #friendship #etiquette #relatable",
-    "ab": "silent"
+    "caption": "it's still there. that's all.\n\n#voicenotes #missingyou #exes #feelings"
   },
   {
-    "code": "igb-wyr-06",
-    "account": "brand",
+    "code": "ig-tht-04",
+    "account": "stories",
+    "format": "Thought",
     "content_type": "Prompt",
-    "format": "Would you rather",
     "composition": "TextReel",
-    "seconds": 10,
+    "seconds": 7,
     "props": {
+      "layout": "question",
       "bg": "plain",
-      "seconds": 10,
-      "layout": "choice",
-      "title": "Would you rather have…",
-      "cta": "Which one, and why?",
-      "seed": 1,
-      "items": [
-        "One friend who would do anything for you",
-        "Ten friends who are always fun"
-      ],
-      "voice": true,
-      "say": "Would you rather have… One friend who would do anything for you, or Ten friends who are always fun?",
+      "title": "i reread our old texts like i'll find the exact moment you stopped trying",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 4,
       "music": {
-        "mood": "tender",
+        "mood": "ache",
         "ending": "hang",
         "style": "wash-piano"
       }
     },
-    "caption": "one friend who'd do anything for you, or ten who are always fun? which one, and why? 👇\n\n#wouldyourather #friendship #bestfriend #realtalk",
-    "ab": "voice"
+    "caption": "scrolling up until the thumb gives out.\n\n#oldtexts #heartbreak #overthinking #exes"
   },
   {
-    "code": "igb-pov-03",
-    "account": "brand",
+    "code": "ig-tht-02",
+    "account": "stories",
+    "format": "Thought",
     "content_type": "Prompt",
-    "format": "POV",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "they replied 'ok.' with a full stop and i've reread it for 3 hours like it's evidence",
+      "cta": "just me?",
+      "seconds": 7,
+      "seed": 4,
+      "music": {
+        "mood": "awkward",
+        "turn": "like",
+        "ending": "hang",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "overthinking one full stop for 3 hours, a normal tuesday 🫠\n\n#overthinking #texting #relatable",
+    "ab": "exp-thought"
+  },
+  {
+    "code": "ig-tht-05",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i act like i don't care when you post someone new. i've watched your story four times",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 5,
+      "music": {
+        "mood": "awkward",
+        "ending": "hang",
+        "style": "wash"
+      }
+    },
+    "caption": "four. maybe five.\n\n#exes #instagramstories #relatable #movingon"
+  },
+  {
+    "code": "ig-tht-06",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i typed 'are we okay?' and deleted it eleven times. we were not okay",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 6,
+      "music": {
+        "mood": "ache",
+        "ending": "hang",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "the draft knew before i did.\n\n#texting #relationships #overthinking #unsent"
+  },
+  {
+    "code": "ig-rate-03",
+    "account": "stories",
+    "format": "Rate it 1-10",
+    "content_type": "Prompt",
     "composition": "TextReel",
     "seconds": 9,
     "props": {
+      "layout": "scale",
       "bg": "plain",
+      "title": "Pretending you didn't see someone at the shops.",
+      "cta": "Rate it 1 to 10",
       "seconds": 9,
-      "layout": "question",
-      "kicker": "POV",
-      "title": "You finally said no without explaining yourself, and nothing bad happened.",
-      "cta": "When did you last do this?",
-      "seed": 3,
+      "seed": 1,
+      "kicker": "How bad is it?",
+      "voice": true,
+      "say": "Pretending you didn't see someone at the shops. One to ten.",
       "music": {
-        "mood": "hopeful",
-        "turn": "nothing",
+        "mood": "awkward",
+        "turn": "at",
+        "ending": "hang",
+        "style": "wash"
+      }
+    },
+    "caption": "we've all done it at least once.\n\n#whispers #anonymous #relatable #unpopularopinion",
+    "ab": "voice"
+  },
+  {
+    "code": "ig-tht-07",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i don't miss you. i miss who i was when i thought you'd stay",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 7,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "wash"
+      }
+    },
+    "caption": "two different things, it turns out.\n\n#movingon #heartbreak #growth #feelings"
+  },
+  {
+    "code": "ig-tht-08",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "my friends ask if i'm over it and i say yes so fast it's suspicious",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 8,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "very convincing, apparently not.\n\n#friends #movingon #relatable #situationship"
+  },
+  {
+    "code": "ig-rnk-03",
+    "account": "stories",
+    "format": "Ranking",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 13,
+    "props": {
+      "layout": "rank",
+      "bg": "plain",
+      "title": "Rank these from most to least awkward",
+      "cta": "Comment your order, like 4-1-3-2",
+      "seconds": 13,
+      "seed": 1,
+      "items": [
+        "Waving back at someone who wasn't waving at you",
+        "Saying 'you too' when the waiter says enjoy your meal",
+        "Being caught talking to yourself",
+        "Laughing at a joke you didn't hear"
+      ],
+      "music": {
+        "mood": "awkward",
+        "turn": "awkward",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "first dates, ranked by how much we wanted to leave.\n\n#whispers #anonymous #confessions #secrets #relatable",
+    "ab": "silent"
+  },
+  {
+    "code": "ig-tht-09",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "you said you were just bad at texting. then i watched you reply to everyone else",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 9,
+      "music": {
+        "mood": "bold",
         "ending": "resolve",
         "style": "wash"
       }
     },
-    "caption": "pov: you said no without explaining yourself and nothing bad happened. when did you last do this? 🤍\n\n#pov #boundaries #growth #selfrespect",
-    "ab": "silent"
+    "caption": "bad at texting me, specifically.\n\n#mixedsignals #situationship #dating #redflags"
   },
   {
-    "code": "igb-wyr-07",
-    "account": "brand",
+    "code": "ig-tht-10",
+    "account": "stories",
+    "format": "Thought",
     "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "two hours getting ready for the date. the whole night i just wanted my hoodie and my bed",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 10,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "the hoodie was the real date.\n\n#datinglife #introvert #relatable #homebody"
+  },
+  {
+    "code": "ig-wyr-03",
+    "account": "stories",
     "format": "Would you rather",
+    "content_type": "Prompt",
     "composition": "TextReel",
     "seconds": 10,
     "props": {
-      "bg": "plain",
-      "seconds": 10,
       "layout": "choice",
-      "title": "Would you rather relive…",
+      "bg": "plain",
+      "title": "Would you rather…",
       "cta": "Which one, and why?",
-      "seed": 2,
+      "seconds": 10,
+      "seed": 3,
       "items": [
-        "Your best day, exactly the same",
-        "Your worst day, with a do-over"
+        "Know exactly what everyone thinks of you",
+        "Never find out"
       ],
       "voice": true,
-      "say": "Would you rather relive… Your best day, exactly the same, or Your worst day, with a do-over?",
+      "say": "Would you rather… Know exactly what everyone thinks of you, or Never find out?",
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "wash"
+      }
+    },
+    "caption": "Choose wisely 👀\n\n#whispers #anonymous #relatable #unpopularopinion",
+    "ab": "voice"
+  },
+  {
+    "code": "ig-tht-11",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "he remembered my order from one coffee three weeks ago. i've been in love ever since",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 11,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "wash"
+      }
+    },
+    "caption": "oat milk, no sugar. he listened.\n\n#smallthings #crush #love #butterflies"
+  },
+  {
+    "code": "ig-tht-12",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i keep your hoodie at the back of the cupboard like it's evidence",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 12,
       "music": {
         "mood": "nostalgic",
         "ending": "hang",
         "style": "wash-piano"
       }
     },
-    "caption": "relive your best day exactly the same, or your worst day with a do-over? which one, and why? 👇\n\n#wouldyourather #nostalgia #deepthoughts #growth",
-    "ab": "voice"
+    "caption": "can't wear it, can't give it back.\n\n#exes #missingyou #nostalgia #feelings"
+  },
+  {
+    "code": "ig-fin-03",
+    "account": "stories",
+    "format": "Finish the sentence",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 10,
+    "props": {
+      "layout": "finish",
+      "bg": "plain",
+      "title": "I've never told anyone that I…",
+      "cta": "Finish it in the comments",
+      "seconds": 10,
+      "seed": 0,
+      "kicker": "Finish the sentence",
+      "music": {
+        "mood": "lonely",
+        "turn": "told",
+        "ending": "hang",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "the sentence everyone has half-written somewhere.\n\n#whispers #anonymous #confessions #secrets #relatable",
+    "ab": "silent"
+  },
+  {
+    "code": "ig-tht-13",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i win every argument we never had, in the shower, at 1am",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 13,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "style": "wash"
+      }
+    },
+    "caption": "undefeated in hypotheticals.\n\n#overthinking #relatable #showerthoughts #arguments"
+  },
+  {
+    "code": "ig-tht-14",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i said 'no worries' and i have been worrying about it for three days",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 14,
+      "music": {
+        "mood": "awkward",
+        "ending": "hang",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "very many worries, actually.\n\n#overthinking #anxiety #relatable #texting"
   },
   {
     "code": "ig-flg-10",
@@ -4235,7 +3994,7 @@
         "style": "wash"
       }
     },
-    "caption": "renaming your partner in your phone after every fight. red flag or fair enough? say why 👇\n\n#relationships #redflags #couples #texting",
+    "caption": "renaming your partner in your phone after every fight\n\n#relationships #redflags #couples #texting",
     "ab": "voice"
   },
   {
@@ -4263,7 +4022,7 @@
         "style": "wash-piano"
       }
     },
-    "caption": "telling your parents 'i made a mistake' or 'i need help with money': which is harder? pick one and say why. send it to your sibling 👀\n\n#family #parents #money #honesty",
+    "caption": "both of these sit in your throat for days.\n\n#family #parents #money #honesty",
     "ab": "silent"
   },
   {
@@ -4290,7 +4049,7 @@
         "style": "wash"
       }
     },
-    "caption": "reading messages from the notification so they don't see you read it. how bad is it, 1 to 10? send it to the friend who does this 👇\n\n#texting #friends #relatable #leftonread",
+    "caption": "reading messages from the notification so they don't see you read it\n\n#texting #friends #relatable #leftonread",
     "ab": "voice"
   },
   {
@@ -4315,7 +4074,7 @@
         "style": "wash-piano"
       }
     },
-    "caption": "still having your ex on your phone wallpaper because 'it's a nice photo'. red flag or fair? tell us why 👇\n\n#exes #redflags #dating #relationships",
+    "caption": "still having your ex on your phone wallpaper because 'it's a nice photo'\n\n#exes #redflags #dating #relationships",
     "ab": "silent"
   },
   {
@@ -4345,7 +4104,7 @@
         "style": "wash"
       }
     },
-    "caption": "hearing 'you've changed' or 'i'm moving away' from your best friend: which hurts more? pick one and say why. send it to your best friend 🫂\n\n#bestfriends #friendship #bff #relatable",
+    "caption": "some sentences end a friendship without meaning to.\n\n#bestfriends #friendship #bff #relatable",
     "ab": "voice"
   },
   {
@@ -4370,7 +4129,7 @@
         "style": "wash-piano"
       }
     },
-    "caption": "the text i'm most glad i never sent… finish it below. we've all got one 👇\n\n#texting #unsent #exes #relatable",
+    "caption": "the text i'm most glad i never sent. we've all got one.\n\n#texting #unsent #exes #relatable",
     "ab": "silent"
   },
   {
@@ -4397,7 +4156,7 @@
         "style": "wash"
       }
     },
-    "caption": "leaving a group chat without saying anything. how rude is it, 1 to 10? send it to the group chat and see who flinches\n\n#groupchat #friends #etiquette #relatable",
+    "caption": "leaving a group chat without saying anything\n\n#groupchat #friends #etiquette #relatable",
     "ab": "voice"
   },
   {
@@ -4422,7 +4181,7 @@
         "style": "wash-piano"
       }
     },
-    "caption": "sharing your location with your ex 'for safety'. red flag or fair enough? explain yourself 👇\n\n#exes #redflags #locationsharing #relationships",
+    "caption": "sharing your location with your ex 'for safety'\n\n#exes #redflags #locationsharing #relationships",
     "ab": "silent"
   },
   {
@@ -4452,7 +4211,7 @@
         "style": "wash"
       }
     },
-    "caption": "forgiving a friend who lied vs a friend who just left: which is harder? pick one and say why 👇\n\n#friendship #forgiveness #trust #relatable",
+    "caption": "one hurts loud, the other hurts quiet.\n\n#friendship #forgiveness #trust #relatable",
     "ab": "voice"
   },
   {
@@ -4477,7 +4236,7 @@
         "style": "wash-piano"
       }
     },
-    "caption": "re-gifting a present inside the same friend group. how risky is it, 1 to 10? send it to the friend who gave you that candle 🎁\n\n#christmas #gifts #regifting #friends",
+    "caption": "re-gifting a present inside the same friend group\n\n#christmas #gifts #regifting #friends",
     "ab": "silent"
   },
   {
@@ -4504,7 +4263,7 @@
         "style": "wash"
       }
     },
-    "caption": "finding out your partner has a second account by accident. red flag or fair? say why 👇\n\n#redflags #finsta #relationships #trust",
+    "caption": "finding out your partner has a second account by accident\n\n#redflags #finsta #relationships #trust",
     "ab": "voice"
   },
   {
@@ -4532,66 +4291,8 @@
         "style": "wash-piano"
       }
     },
-    "caption": "saying 'i'm sorry' or 'you were right' first in a fight: which is harder? pick one and tell us why. send it to the one who never says either 👀\n\n#couples #arguments #relationships #honesty",
+    "caption": "pride is expensive.\n\n#couples #arguments #relationships #honesty",
     "ab": "silent"
-  },
-  {
-    "code": "ig-chat-07",
-    "account": "stories",
-    "format": "Text story",
-    "content_type": "Dramatised",
-    "composition": "ChatReel",
-    "props": {
-      "hook": "A stranger texted me asking for my best friend's number",
-      "contact": "Unknown number",
-      "messages": [
-        {
-          "from": "them",
-          "text": "hey sorry, is this Jess's friend?"
-        },
-        {
-          "from": "me",
-          "text": "who's asking"
-        },
-        {
-          "from": "them",
-          "text": "we met last night and I forgot to get her number"
-        },
-        {
-          "from": "them",
-          "text": "she said you'd vouch for me"
-        },
-        {
-          "from": "me",
-          "text": "vouch for what exactly"
-        },
-        {
-          "from": "them",
-          "text": "that I'm not weird"
-        },
-        {
-          "from": "me",
-          "text": "you're texting a stranger at 7am"
-        },
-        {
-          "from": "them",
-          "text": "fair. tell her the person who has her phone says hi"
-        },
-        {
-          "from": "me",
-          "text": "she's been looking for her phone all morning"
-        }
-      ],
-      "question": "Do you give them the number?",
-      "seed": 7,
-      "music": {
-        "mood": "uneasy",
-        "ending": "hang",
-        "turn_at": 27.31,
-        "style": "wash"
-      }
-    },
-    "caption": "a stranger texted asking for my best friend's number… then said they had her phone. do you give it to them?\n\nDramatised story.\n\n#storytime #texting #bestfriends #funny"
   },
   {
     "code": "ig-rate-10",
@@ -4617,7 +4318,7 @@
         "style": "wash-piano"
       }
     },
-    "caption": "cancelling plans because you're 'sick' and then posting from somewhere else. how bad, 1 to 10? send it to the friend who got caught 👇\n\n#cancelledplans #friends #caughtout #relatable",
+    "caption": "cancelling plans because you're 'sick' and then posting from somewhere else\n\n#cancelledplans #friends #caughtout #relatable",
     "ab": "voice"
   },
   {
@@ -4642,7 +4343,7 @@
         "style": "wash"
       }
     },
-    "caption": "the moment you knew a friendship was over. finish the sentence below 👇\n\n#friendship #exfriends #growingapart #relatable",
+    "caption": "the moment you knew a friendship was over\n\n#friendship #exfriends #growingapart #relatable",
     "ab": "silent"
   },
   {
@@ -4669,7 +4370,485 @@
         "style": "wash-piano"
       }
     },
-    "caption": "telling your best friend about every fight before talking to your partner. red flag or fair? tell us why 👇\n\n#relationships #redflags #couples #communication",
+    "caption": "telling your best friend about every fight before talking to your partner\n\n#relationships #redflags #couples #communication",
+    "ab": "voice"
+  },
+  {
+    "code": "igb-tht-03",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i got through this year quietly. nobody clapped. i'm clapping",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 3,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "wash"
+      }
+    },
+    "caption": "a small round of applause, from me to me.\n\n#proudofme #selfgrowth #yearend #quietwins"
+  },
+  {
+    "code": "igb-tht-04",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "some days the bravest thing i do is answer one email",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 4,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "one email is still a win.\n\n#smallwins #adulting #relatable #gentle"
+  },
+  {
+    "code": "igb-rate-08",
+    "account": "brand",
+    "format": "Rate it 1-10",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "scale",
+      "bg": "plain",
+      "title": "How well did you actually look after yourself this year?",
+      "cta": "Drop a number",
+      "seconds": 9,
+      "seed": 4,
+      "music": {
+        "mood": "hopeful",
+        "turn": "after",
+        "ending": "resolve",
+        "style": "wash"
+      }
+    },
+    "caption": "a year of looking after everyone except yourself.\n\n#selfcare #yearend #healing #honesty",
+    "ab": "silent"
+  },
+  {
+    "code": "igb-tht-05",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i miss when the whole weekend plan was 'outside' and that was enough",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 5,
+      "music": {
+        "mood": "nostalgic",
+        "ending": "resolve",
+        "style": "wash"
+      }
+    },
+    "caption": "back when outside was the plan.\n\n#childhood #nostalgia #simplelife #memories"
+  },
+  {
+    "code": "igb-tht-06",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i'm the friend who gives great advice and then does the exact opposite",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 6,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "do as i say, not as i do.\n\n#friendship #relatable #advice #bestfriends"
+  },
+  {
+    "code": "igb-ask-01",
+    "account": "brand",
+    "format": "Ask confess",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 6,
+    "ab": "exp-askconfess",
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "tell me something you've never told anyone. i won't judge",
+      "cta": "comments are open",
+      "seconds": 6,
+      "seed": 1,
+      "music": {
+        "mood": "tender",
+        "turn": "i",
+        "ending": "hang",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "say it here. it stays here 🤍\n\n#confessions #anonymous #honesty"
+  },
+  {
+    "code": "igb-tht-07",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "my mom asks if i've eaten before she asks how i am. it's the same question",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 7,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "wash"
+      }
+    },
+    "caption": "the same question, every time.\n\n#mom #family #love #smallthings"
+  },
+  {
+    "code": "igb-tht-08",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i left the party early and i've never felt more like myself",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 8,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "home by ten, fully myself.\n\n#introvert #selfcare #homebody #peace"
+  },
+  {
+    "code": "igb-wyr-04",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "Would you rather",
+    "composition": "TextReel",
+    "seconds": 10,
+    "props": {
+      "bg": "plain",
+      "seconds": 10,
+      "layout": "choice",
+      "title": "Pick one. Forever.",
+      "cta": "Which one, and why?",
+      "seed": 3,
+      "items": [
+        "Always know what people really think of you",
+        "Never find out"
+      ],
+      "music": {
+        "mood": "uneasy",
+        "turn": "forever.",
+        "ending": "hang",
+        "style": "wash"
+      }
+    },
+    "caption": "knowing everything might be the heavier option.\n\n#wouldyourather #honesty #deepthoughts #relatable",
+    "ab": "silent"
+  },
+  {
+    "code": "igb-tht-09",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i say 'i'm fine' so often it's basically my ringtone",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 9,
+      "music": {
+        "mood": "awkward",
+        "ending": "hang",
+        "style": "wash"
+      }
+    },
+    "caption": "fine. totally. ringing again.\n\n#imfine #relatable #overthinking #honesty"
+  },
+  {
+    "code": "igb-tht-10",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i want a love that feels like a sunday morning, not a rollercoaster",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 10,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "slow coffee, no loops.\n\n#love #softlife #relationships #peace"
+  },
+  {
+    "code": "igb-wyr-05",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "Would you rather",
+    "composition": "TextReel",
+    "seconds": 10,
+    "props": {
+      "bg": "plain",
+      "seconds": 10,
+      "layout": "choice",
+      "title": "Your best friend has to pick one:",
+      "cta": "Which one, and why?",
+      "seed": 0,
+      "items": [
+        "Tell you the brutal truth, always",
+        "Protect your feelings, always"
+      ],
+      "voice": true,
+      "say": "Your best friend has to pick one: Tell you the brutal truth, always, or Protect your feelings, always?",
+      "music": {
+        "mood": "longing",
+        "turn": "one:",
+        "ending": "hang",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "the truth, gently, is the dream.\n\n#wouldyourather #bestfriend #honesty #friendship",
+    "ab": "voice"
+  },
+  {
+    "code": "igb-tht-11",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "growing up is realising your parents were guessing too",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 11,
+      "music": {
+        "mood": "nostalgic",
+        "ending": "resolve",
+        "style": "wash"
+      }
+    },
+    "caption": "they were figuring it out as well.\n\n#growingup #parents #family #adulting"
+  },
+  {
+    "code": "igb-tht-12",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i hope the version of me from five years ago would be proud of today",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 12,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "i think they would be.\n\n#growth #selflove #proudofme #healing"
+  },
+  {
+    "code": "igb-rate-04",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "Rate it 1-10",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "bg": "plain",
+      "seconds": 9,
+      "layout": "scale",
+      "kicker": "How bad is it?",
+      "title": "Cancelling plans by text 10 minutes before you were meant to meet.",
+      "cta": "Rate it 1 to 10",
+      "seed": 2,
+      "music": {
+        "mood": "awkward",
+        "turn": "10",
+        "ending": "hang",
+        "style": "wash"
+      }
+    },
+    "caption": "cancelling plans 10 minutes before you meet, by text\n\n#cancelledplans #friendship #etiquette #relatable",
+    "ab": "silent"
+  },
+  {
+    "code": "igb-tht-13",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i still say thank you to the driver every time. some habits are worth keeping",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 13,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "wash"
+      }
+    },
+    "caption": "small manners, kept on purpose.\n\n#kindness #smallthings #manners #goodpeople"
+  },
+  {
+    "code": "igb-tht-14",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i'm not lazy. i'm tired in a way a nap won't fix",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 14,
+      "music": {
+        "mood": "ache",
+        "ending": "hang",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "a deeper kind of tired.\n\n#tired #burnout #relatable #rest"
+  },
+  {
+    "code": "igb-wyr-06",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "Would you rather",
+    "composition": "TextReel",
+    "seconds": 10,
+    "props": {
+      "bg": "plain",
+      "seconds": 10,
+      "layout": "choice",
+      "title": "Would you rather have…",
+      "cta": "Which one, and why?",
+      "seed": 1,
+      "items": [
+        "One friend who would do anything for you",
+        "Ten friends who are always fun"
+      ],
+      "voice": true,
+      "say": "Would you rather have… One friend who would do anything for you, or Ten friends who are always fun?",
+      "music": {
+        "mood": "tender",
+        "ending": "hang",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "quality over quantity, every time.\n\n#wouldyourather #friendship #bestfriend #realtalk",
+    "ab": "voice"
+  },
+  {
+    "code": "igb-pov-03",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "POV",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "bg": "plain",
+      "seconds": 9,
+      "layout": "question",
+      "kicker": "POV",
+      "title": "You finally said no without explaining yourself, and nothing bad happened.",
+      "cta": "When did you last do this?",
+      "seed": 3,
+      "music": {
+        "mood": "hopeful",
+        "turn": "nothing",
+        "ending": "resolve",
+        "style": "wash"
+      }
+    },
+    "caption": "pov: you said no without explaining yourself and nothing bad happened\n\n#pov #boundaries #growth #selfrespect",
+    "ab": "silent"
+  },
+  {
+    "code": "igb-wyr-07",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "Would you rather",
+    "composition": "TextReel",
+    "seconds": 10,
+    "props": {
+      "bg": "plain",
+      "seconds": 10,
+      "layout": "choice",
+      "title": "Would you rather relive…",
+      "cta": "Which one, and why?",
+      "seed": 2,
+      "items": [
+        "Your best day, exactly the same",
+        "Your worst day, with a do-over"
+      ],
+      "voice": true,
+      "say": "Would you rather relive… Your best day, exactly the same, or Your worst day, with a do-over?",
+      "music": {
+        "mood": "nostalgic",
+        "ending": "hang",
+        "style": "wash-piano"
+      }
+    },
+    "caption": "some days deserve a rerun. some deserve a rewrite.\n\n#wouldyourather #nostalgia #deepthoughts #growth",
     "ab": "voice"
   }
 ]
