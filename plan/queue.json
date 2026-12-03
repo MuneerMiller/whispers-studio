@@ -210,30 +210,62 @@
     "caption": "i'd give anything to hear one more of them. Dramatised story.\n\n#family #parents #love #relatable #feelings"
   },
   {
-    "code": "ig-said-05",
+    "code": "ig-chat-08",
     "account": "stories",
-    "format": "Things they say",
-    "content_type": "Story",
-    "composition": "SaidReel",
+    "format": "Text story",
+    "content_type": "Dramatised",
+    "composition": "ChatReel",
     "props": {
-      "label": "texts from my ex, in order",
-      "lines": [
-        "you're my favourite person",
-        "can't wait to see you",
-        "we need to talk",
-        "i just need some space"
+      "hook": "My sister sent this to the family group chat by accident",
+      "contact": "Sister",
+      "messages": [
+        {
+          "from": "them",
+          "text": "ok I'm telling them tonight. wish me luck"
+        },
+        {
+          "from": "me",
+          "text": "telling who what??"
+        },
+        {
+          "from": "them",
+          "text": "WRONG CHAT"
+        },
+        {
+          "from": "them",
+          "text": "delete delete delete"
+        },
+        {
+          "from": "me",
+          "text": "mom has already seen it"
+        },
+        {
+          "from": "me",
+          "text": "she's typing"
+        },
+        {
+          "from": "them",
+          "text": "fine. I quit my job 3 months ago"
+        },
+        {
+          "from": "me",
+          "text": "so where do you go every morning"
+        },
+        {
+          "from": "them",
+          "text": "a cafe. I've been writing a book. about us"
+        }
       ],
-      "last": "i hope you find someone who stays.",
-      "seed": 9,
+      "question": "Who should she tell first?",
+      "seed": 4,
       "music": {
-        "mood": "ache",
-        "ending": "hang",
-        "turn_at": 6.65,
-        "quiet_before": true,
+        "mood": "relatable",
+        "ending": "resolve",
+        "turn_at": 24.75,
         "style": "wash"
       }
     },
-    "caption": "read from top to bottom, it's the whole story. Dramatised story.\n\n#family #parents #love #relatable #feelings"
+    "caption": "my sister sent a secret to the family group chat by accident… and it was about us. who does she tell first?\n\nDramatised story.\n\n#familygroupchat #siblings #storytime #secrets"
   },
   {
     "code": "igb-said-05",
@@ -262,30 +294,28 @@
     "caption": "fourteen and still sneaking it in. Dramatised story.\n\n#family #parents #love #relatable #feelings"
   },
   {
-    "code": "ig-said-06",
+    "code": "ig-tht-02",
     "account": "stories",
-    "format": "Things they say",
-    "content_type": "Story",
-    "composition": "SaidReel",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
     "props": {
-      "label": "things my dad says when he drops me off",
-      "lines": [
-        "got everything?",
-        "check your tyres.",
-        "call your mother.",
-        "you okay for money?"
-      ],
-      "last": "i'm proud of you, you know. i should say it more.",
-      "seed": 11,
+      "layout": "question",
+      "bg": "plain",
+      "title": "they replied 'ok.' with a full stop and i've reread it for 3 hours like it's evidence",
+      "cta": "just me?",
+      "seconds": 7,
+      "seed": 4,
       "music": {
-        "mood": "tender",
-        "ending": "resolve",
-        "turn_at": 6.65,
-        "quiet_before": true,
+        "mood": "awkward",
+        "turn": "like",
+        "ending": "hang",
         "style": "wash-piano"
       }
     },
-    "caption": "he waited until the engine was running. Dramatised story.\n\n#family #parents #love #relatable #feelings"
+    "caption": "overthinking one full stop for 3 hours, a normal tuesday 🫠\n\n#overthinking #texting #relatable",
+    "ab": "exp-thought"
   },
   {
     "code": "igb-said-06",
@@ -558,86 +588,30 @@
     "ab": "exp-askconfess"
   },
   {
-    "code": "ig-chat-08",
+    "code": "ig-said-05",
     "account": "stories",
-    "format": "Text story",
-    "content_type": "Dramatised",
-    "composition": "ChatReel",
+    "format": "Things they say",
+    "content_type": "Story",
+    "composition": "SaidReel",
     "props": {
-      "hook": "My sister sent this to the family group chat by accident",
-      "contact": "Sister",
-      "messages": [
-        {
-          "from": "them",
-          "text": "ok I'm telling them tonight. wish me luck"
-        },
-        {
-          "from": "me",
-          "text": "telling who what??"
-        },
-        {
-          "from": "them",
-          "text": "WRONG CHAT"
-        },
-        {
-          "from": "them",
-          "text": "delete delete delete"
-        },
-        {
-          "from": "me",
-          "text": "mom has already seen it"
-        },
-        {
-          "from": "me",
-          "text": "she's typing"
-        },
-        {
-          "from": "them",
-          "text": "fine. I quit my job 3 months ago"
-        },
-        {
-          "from": "me",
-          "text": "so where do you go every morning"
-        },
-        {
-          "from": "them",
-          "text": "a cafe. I've been writing a book. about us"
-        }
+      "label": "texts from my ex, in order",
+      "lines": [
+        "you're my favourite person",
+        "can't wait to see you",
+        "we need to talk",
+        "i just need some space"
       ],
-      "question": "Who should she tell first?",
-      "seed": 4,
+      "last": "i hope you find someone who stays.",
+      "seed": 9,
       "music": {
-        "mood": "relatable",
-        "ending": "resolve",
-        "turn_at": 24.75,
+        "mood": "ache",
+        "ending": "hang",
+        "turn_at": 6.65,
+        "quiet_before": true,
         "style": "wash"
       }
     },
-    "caption": "my sister sent a secret to the family group chat by accident… and it was about us. who does she tell first?\n\nDramatised story.\n\n#familygroupchat #siblings #storytime #secrets"
-  },
-  {
-    "code": "ig-tht-02",
-    "account": "stories",
-    "format": "Thought",
-    "content_type": "Prompt",
-    "composition": "TextReel",
-    "seconds": 7,
-    "props": {
-      "layout": "question",
-      "bg": "plain",
-      "title": "they replied 'ok.' with a full stop and i've reread it for 3 hours like it's evidence",
-      "cta": "just me?",
-      "seconds": 7,
-      "seed": 4,
-      "music": {
-        "mood": "awkward",
-        "turn": "like",
-        "ending": "hang",
-        "style": "wash-piano"
-      }
-    },
-    "caption": "overthinking one full stop for 3 hours, a normal tuesday 🫠\n\n#overthinking #texting #relatable",
-    "ab": "exp-thought"
+    "caption": "read from top to bottom, it's the whole story. Dramatised story.\n\n#family #parents #love #relatable #feelings"
   },
   {
     "code": "ig-chat-09",
@@ -695,6 +669,55 @@
       }
     },
     "caption": "they said they'd do anything for me, so i tested it with the last chicken nugget. red flag or fair?\n\nDramatised story.\n\n#couples #relationships #funny #textstory"
+  },
+  {
+    "code": "ig-chat-04",
+    "account": "stories",
+    "format": "Text story",
+    "content_type": "Dramatised",
+    "composition": "ChatReel",
+    "props": {
+      "hook": "My mom sent this to me instead of my dad",
+      "contact": "Mom",
+      "messages": [
+        {
+          "from": "them",
+          "text": "don't tell her yet but I already paid for it"
+        },
+        {
+          "from": "them",
+          "text": "she's going to cry when she sees it"
+        },
+        {
+          "from": "me",
+          "text": "mom… this is me"
+        },
+        {
+          "from": "them",
+          "text": "WRONG CHAT"
+        },
+        {
+          "from": "them",
+          "text": "forget you saw that"
+        },
+        {
+          "from": "me",
+          "text": "you bought me something??"
+        },
+        {
+          "from": "them",
+          "text": "no. go to sleep"
+        }
+      ],
+      "question": "Would you pretend you never saw it?",
+      "seed": 10,
+      "music": {
+        "mood": "relatable",
+        "turn_at": 19.23,
+        "style": "wash-piano"
+      }
+    },
+    "caption": "My mom sent this to me instead of my dad… would you pretend you never saw it?\n\n(dramatised story)\n\n#storytime #family #wholesome #funny #whispers"
   },
   {
     "code": "ig-chat-01",
@@ -2111,53 +2134,30 @@
     "caption": "go. nobody knows it's you 🤫\n\n#confessions #anonymous #tellme"
   },
   {
-    "code": "ig-chat-04",
+    "code": "ig-said-06",
     "account": "stories",
-    "format": "Text story",
-    "content_type": "Dramatised",
-    "composition": "ChatReel",
+    "format": "Things they say",
+    "content_type": "Story",
+    "composition": "SaidReel",
     "props": {
-      "hook": "My mom sent this to me instead of my dad",
-      "contact": "Mom",
-      "messages": [
-        {
-          "from": "them",
-          "text": "don't tell her yet but I already paid for it"
-        },
-        {
-          "from": "them",
-          "text": "she's going to cry when she sees it"
-        },
-        {
-          "from": "me",
-          "text": "mom… this is me"
-        },
-        {
-          "from": "them",
-          "text": "WRONG CHAT"
-        },
-        {
-          "from": "them",
-          "text": "forget you saw that"
-        },
-        {
-          "from": "me",
-          "text": "you bought me something??"
-        },
-        {
-          "from": "them",
-          "text": "no. go to sleep"
-        }
+      "label": "things my dad says when he drops me off",
+      "lines": [
+        "got everything?",
+        "check your tyres.",
+        "call your mother.",
+        "you okay for money?"
       ],
-      "question": "Would you pretend you never saw it?",
-      "seed": 10,
+      "last": "i'm proud of you, you know. i should say it more.",
+      "seed": 11,
       "music": {
-        "mood": "relatable",
-        "turn_at": 19.23,
+        "mood": "tender",
+        "ending": "resolve",
+        "turn_at": 6.65,
+        "quiet_before": true,
         "style": "wash-piano"
       }
     },
-    "caption": "My mom sent this to me instead of my dad… would you pretend you never saw it?\n\n(dramatised story)\n\n#storytime #family #wholesome #funny #whispers"
+    "caption": "he waited until the engine was running. Dramatised story.\n\n#family #parents #love #relatable #feelings"
   },
   {
     "code": "ig-rate-03",
