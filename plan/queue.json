@@ -3672,7 +3672,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "i typed 'are we okay?' and deleted it eleven times. we were not okay",
+      "title": "deleted 'are we okay?' eleven times. we were not okay",
       "cta": "-",
       "seconds": 7,
       "seed": 6,
@@ -3745,7 +3745,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "my friends ask if i'm over it and i say yes so fast it's suspicious",
+      "title": "i say i'm over it so fast my friends don't believe me",
       "cta": "-",
       "seconds": 7,
       "seed": 8,
@@ -3797,7 +3797,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "you said you were just bad at texting. then i watched you reply to everyone else",
+      "title": "'i'm just bad at texting.' then replied to everyone except me",
       "cta": "-",
       "seconds": 7,
       "seed": 9,
@@ -3820,7 +3820,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "two hours getting ready for the date. the whole night i just wanted my hoodie and my bed",
+      "title": "the whole date, i just wanted my hoodie and my bed",
       "cta": "-",
       "seconds": 7,
       "seed": 10,
@@ -3872,7 +3872,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "he remembered my order from one coffee three weeks ago. i've been in love ever since",
+      "title": "in love because he remembered my coffee order from three weeks ago",
       "cta": "-",
       "seconds": 7,
       "seed": 11,
@@ -3895,7 +3895,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "i keep your hoodie at the back of the cupboard like it's evidence",
+      "title": "your hoodie is still hidden in my cupboard like evidence",
       "cta": "-",
       "seconds": 7,
       "seed": 12,
@@ -3966,7 +3966,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "i said 'no worries' and i have been worrying about it for three days",
+      "title": "'no worries,' i said. three days of worrying later",
       "cta": "-",
       "seconds": 7,
       "seed": 14,
@@ -4482,7 +4482,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "i'm the friend who gives great advice and then does the exact opposite",
+      "title": "great advice for everyone else. the exact opposite for myself",
       "cta": "-",
       "seconds": 7,
       "seed": 6,
@@ -4529,7 +4529,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "my mom asks if i've eaten before she asks how i am. it's the same question",
+      "title": "'have you eaten?' is my mom's way of asking how i am",
       "cta": "-",
       "seconds": 7,
       "seed": 7,
@@ -4552,7 +4552,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "i left the party early and i've never felt more like myself",
+      "title": "left the party early. never felt more like myself",
       "cta": "-",
       "seconds": 7,
       "seed": 8,
@@ -4603,7 +4603,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "i say 'i'm fine' so often it's basically my ringtone",
+      "title": "'i'm fine' is basically my ringtone at this point",
       "cta": "-",
       "seconds": 7,
       "seed": 9,
@@ -4679,7 +4679,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "growing up is realising your parents were guessing too",
+      "title": "nobody tells you your parents were guessing too",
       "cta": "-",
       "seconds": 7,
       "seed": 11,
@@ -4702,7 +4702,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "i hope the version of me from five years ago would be proud of today",
+      "title": "would me from five years ago be proud of today? i think so",
       "cta": "-",
       "seconds": 7,
       "seed": 12,
@@ -4773,7 +4773,7 @@
     "props": {
       "layout": "question",
       "bg": "ring",
-      "title": "i'm not lazy. i'm tired in a way a nap won't fix",
+      "title": "not lazy. tired in a way a nap won't fix",
       "cta": "-",
       "seconds": 7,
       "seed": 14,
