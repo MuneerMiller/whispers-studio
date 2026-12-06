@@ -77,7 +77,7 @@ const put = (bus, s, t, g, pan = 0, send = 0.6) => {
 const sect = (m) => (m < 55 ? 'cello' : m < 67 ? 'viola' : 'violin');
 for (let t = 0, i = 0; t < RDUR - 1; t += hold, i++) {
   const c = loop[i % loop.length], len = hold + 1.2; // each chord overlaps the next: they blur
-  if (!PIANO_ONLY) c.forEach((m, k) => put(strings, held(sect(m), m, len, {attack: i === 0 ? 0.8 : 1.8}), t, k === 0 ? 0.45 : 0.3, (k - 1.5) * 0.3));
+  if (!PIANO_ONLY) c.forEach((m, k) => put(strings, held(sect(m), m, len, {attack: i === 0 ? 0.05 : 1.8}), t, k === 0 ? 0.45 : 0.3, (k - 1.5) * 0.3));
   // the piano: one soft chord as each new one arrives (rolled slowly and left to ring when it plays alone)
   c.forEach((m, k) => put(piano, held('piano', k === 0 ? m + 12 : m, PIANO_ONLY ? len : hold, {attack: 0.01, release: PIANO_ONLY ? 2.2 : 1.5}), t + (PIANO_ONLY ? 0.12 : 0.05) * k + rnd() * 0.02, PIANO_ONLY ? 0.42 : 0.22, (k - 1.5) * 0.2, PIANO_ONLY ? 1 : 0.8));
 }

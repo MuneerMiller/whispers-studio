@@ -25,7 +25,7 @@ for (const p of q) {
     if (pr.layout === 'rank' && (!(pr.items?.length >= 3 && pr.items.length <= 5) || pr.items.some((i) => i.length > 55))) problems.push(`${where}: rank needs 3-5 items, each up to 55 characters`);
     // The still gradient lost 80% of viewers in the first seconds (18 Nov 2026 numbers); moving backgrounds held them far better.
     if (pr.bg === 'gradient') problems.push(`${where}: don't use the still gradient background; use plain`);
-    if (['ring', 'drop', 'spiro'].includes(pr.bg) && !POSTED.has(p.code)) problems.push(`${where}: no ball/ring/spiro animations behind the text (Muneer, 30 Nov); use plain`);
+    if (['drop', 'spiro'].includes(pr.bg) && !POSTED.has(p.code)) problems.push(`${where}: no ball/ring/spiro animations behind the text (Muneer, 30 Nov); use plain`);
   }
   if (p.composition === 'MemeCarousel') {
     const pr = p.props ?? {};

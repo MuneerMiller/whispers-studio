@@ -125,7 +125,8 @@ const seconds = lengths[post.composition] ? Math.ceil(lengths[post.composition](
 try { execFileSync('python3', ['-c', 'import numpy, scipy, soundfile'], { stdio: 'ignore' }); }
 catch { execFileSync('python3', ['-m', 'pip', 'install', '--break-system-packages', '-q', '-r', 'audio/requirements.txt'], { stdio: 'inherit' }); }
 // A score written for this quote (props.music: mood, turn, ending), timed to the words fading in. Voiced posts keep mixgen.
-if (P.music && !voice) {
+// 6 Dec test: props.music.style "old" plays the 28-30 Nov bed (mixgen), the best numbers so far
+if (P.music && !voice && P.music.style !== 'old' && process.env.MUSIC !== 'old') {
   // Default since 1 Dec: the held, slowed "wash" sound (audio/wash_score.js), in two versions on trial for a week:
   // props.music.style "wash" or "wash-piano". "solo" keeps the 30 Nov solo piano/guitar (audio/quote_score.js).
   const style = process.env.MUSIC || P.music.style || 'wash';
