@@ -3713,6 +3713,264 @@
     "ab": "look-B"
   },
   {
+    "code": "ig-tht-15",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "ring",
+      "title": "felt like i did nothing this year. then i remembered i stopped texting first",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 15,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "wash",
+        "turn": "then"
+      }
+    },
+    "caption": "the quietest glow up of the year.\n\n#yearinreview #growth #texting #relatable",
+    "ab": "look-C",
+    "exp": "exp-yearend"
+  },
+  {
+    "code": "ig-tht-16",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "ring",
+      "title": "dear santa, i'm a size 'replies within the hour, no full stops'",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 16,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "style": "old",
+        "turn": "replies"
+      }
+    },
+    "caption": "that's all. that's the whole list.\n\n#dearsanta #christmas #texting #relatable",
+    "ab": "look-A",
+    "exp": "exp-santa"
+  },
+  {
+    "code": "ig-rnk-04",
+    "account": "stories",
+    "format": "Ranking",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 10,
+    "props": {
+      "layout": "rank",
+      "bg": "plain",
+      "title": "5 stages of being left on read",
+      "cta": "-",
+      "items": [
+        "they're probably busy",
+        "they're probably asleep",
+        "wait, they're online",
+        "they just watched my story",
+        "i'm being very normal about it"
+      ],
+      "seconds": 10,
+      "seed": 4,
+      "music": {
+        "mood": "awkward",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "it always ends at stage five.\n\n#leftonread #texting #overthinking #relatable",
+    "ab": "look-B",
+    "exp": "exp-stages"
+  },
+  {
+    "code": "ig-tht-17",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "ring",
+      "title": "born to say 'i miss you'. forced to say 'haha we should catch up sometime'",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 17,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "wash",
+        "turn": "forced"
+      }
+    },
+    "caption": "every single time.\n\n#missingyou #situationship #texting #feelings",
+    "ab": "look-C",
+    "exp": "exp-bornforced"
+  },
+  {
+    "code": "ig-flg-15",
+    "account": "stories",
+    "format": "Red flag or fair",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "flag",
+      "bg": "ring",
+      "title": "They bought their ex a Christmas present. 'It's just polite.'",
+      "cta": "-",
+      "kicker": "Red flag or fair enough?",
+      "seconds": 9,
+      "seed": 15,
+      "music": {
+        "mood": "uneasy",
+        "ending": "hang",
+        "style": "old",
+        "turn": "just"
+      }
+    },
+    "caption": "a christmas gift for the ex, wrapped and everything\n\n#redflags #relationships #christmas #exes",
+    "ab": "look-A"
+  },
+  {
+    "code": "ig-hard-08",
+    "account": "stories",
+    "format": "Which is harder",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 10,
+    "props": {
+      "layout": "choice",
+      "bg": "plain",
+      "title": "Which is harder to say this December?",
+      "cta": "-",
+      "items": [
+        "I can't afford gifts this year",
+        "I'm not coming home this year"
+      ],
+      "seconds": 10,
+      "seed": 8,
+      "music": {
+        "mood": "ache",
+        "turn": "December?",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "the two december sentences nobody wants to say out loud\n\n#christmas #family #money #honesty",
+    "ab": "look-B"
+  },
+  {
+    "code": "ig-ask-03",
+    "account": "stories",
+    "format": "Ask confess",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 6,
+    "props": {
+      "layout": "question",
+      "bg": "ring",
+      "title": "it's december. tell me the thing you never admitted this year",
+      "cta": "comments are open",
+      "seconds": 6,
+      "seed": 3,
+      "music": {
+        "mood": "lonely",
+        "ending": "hang",
+        "style": "wash",
+        "turn": "the"
+      }
+    },
+    "caption": "no names. it stays here.\n\n#confessions #anonymous #yearend #secrets",
+    "ab": "look-C",
+    "exp": "exp-askconfess"
+  },
+  {
+    "code": "ig-tht-19",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "ring",
+      "title": "we're not together but i still bought you a christmas gift. it's in my drawer",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 19,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "old",
+        "turn": "it's"
+      }
+    },
+    "caption": "it'll probably stay there.\n\n#christmas #missingyou #situationship #unsaid",
+    "ab": "look-A"
+  },
+  {
+    "code": "ig-rate-11",
+    "account": "stories",
+    "format": "Rate it 1-10",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "scale",
+      "bg": "plain",
+      "title": "Muting the family group chat for the whole of December.",
+      "cta": "-",
+      "kicker": "How bad is it?",
+      "seconds": 9,
+      "seed": 11,
+      "music": {
+        "mood": "awkward",
+        "ending": "hang",
+        "style": "old",
+        "turn": "whole"
+      }
+    },
+    "caption": "muting the family group chat until january\n\n#family #groupchat #christmas #relatable",
+    "ab": "look-B"
+  },
+  {
+    "code": "ig-tht-20",
+    "account": "stories",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "ring",
+      "title": "my 2026 wrapped: top genre, overthinking. most replayed: one voice note",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 20,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "style": "wash",
+        "turn": "most"
+      }
+    },
+    "caption": "a very consistent listener.\n\n#wrapped #overthinking #voicenote #relatable",
+    "ab": "look-C",
+    "exp": "exp-wrapped"
+  },
+  {
     "code": "ig-tht-07",
     "account": "stories",
     "format": "Thought",
@@ -4494,6 +4752,264 @@
     },
     "caption": "do as i say, not as i do.\n\n#friendship #relatable #advice #bestfriends",
     "ab": "look-A"
+  },
+  {
+    "code": "igb-tht-15",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "felt like i did nothing this year. then i noticed i stopped saying sorry for existing",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 15,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "old",
+        "turn": "then"
+      }
+    },
+    "caption": "small change, big year.\n\n#yearinreview #growth #selfworth #healing",
+    "ab": "look-B",
+    "exp": "exp-yearend"
+  },
+  {
+    "code": "igb-tht-16",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "ring",
+      "title": "dear santa, i'm a size 'grandma's phone call that goes on way too long'",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 16,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "wash",
+        "turn": "grandma's"
+      }
+    },
+    "caption": "no rush on the delivery, just don't skip it.\n\n#dearsanta #grandma #family #christmas",
+    "ab": "look-C",
+    "exp": "exp-santa"
+  },
+  {
+    "code": "igb-rnk-01",
+    "account": "brand",
+    "format": "Ranking",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 10,
+    "props": {
+      "layout": "rank",
+      "bg": "ring",
+      "title": "5 stages of finally saying no",
+      "cta": "-",
+      "items": [
+        "i'll just say yes",
+        "maybe i'll say maybe",
+        "typed 'no', deleted it",
+        "said no. heart racing",
+        "nothing bad happened"
+      ],
+      "seconds": 10,
+      "seed": 1,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "stage five is the whole point.\n\n#boundaries #sayingno #growth #peopleplease",
+    "ab": "look-A",
+    "exp": "exp-stages"
+  },
+  {
+    "code": "igb-tht-17",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "born to send four-minute voice notes. forced to reply 'haha same'",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 17,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "style": "old",
+        "turn": "forced"
+      }
+    },
+    "caption": "the voice note is drafted, just not sent.\n\n#voicenotes #friends #texting #relatable",
+    "ab": "look-B",
+    "exp": "exp-bornforced"
+  },
+  {
+    "code": "igb-tht-18",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "ring",
+      "title": "both true: i miss them, and i'm so glad it ended",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 18,
+      "music": {
+        "mood": "ache",
+        "ending": "hang",
+        "style": "wash",
+        "turn": "and"
+      }
+    },
+    "caption": "two things at once, all year.\n\n#movingon #healing #growth #feelings",
+    "ab": "look-C",
+    "exp": "exp-coexist"
+  },
+  {
+    "code": "igb-ask-02",
+    "account": "brand",
+    "format": "Ask confess",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 6,
+    "props": {
+      "layout": "question",
+      "bg": "ring",
+      "title": "tell me one thing you finally forgave yourself for this year",
+      "cta": "comments are open",
+      "seconds": 6,
+      "seed": 2,
+      "music": {
+        "mood": "tender",
+        "ending": "hang",
+        "style": "old",
+        "turn": "forgave"
+      }
+    },
+    "caption": "go easy on that person. they did their best.\n\n#forgiveness #selflove #yearend #healing",
+    "ab": "look-A",
+    "exp": "exp-askconfess"
+  },
+  {
+    "code": "igb-tht-19",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "my 2026 wrapped: top habit, saying 'almost there' while still at home",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 19,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "style": "old",
+        "turn": "saying"
+      }
+    },
+    "caption": "on repeat since january.\n\n#wrapped #friends #runninglate #relatable",
+    "ab": "look-B",
+    "exp": "exp-wrapped"
+  },
+  {
+    "code": "igb-hard-05",
+    "account": "brand",
+    "format": "Which is harder",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 10,
+    "props": {
+      "layout": "choice",
+      "bg": "ring",
+      "title": "Which is harder to hear at the family table?",
+      "cta": "-",
+      "items": [
+        "So, are you seeing anyone?",
+        "So, what's the plan with your life?"
+      ],
+      "seconds": 10,
+      "seed": 5,
+      "music": {
+        "mood": "awkward",
+        "ending": "hang",
+        "style": "wash",
+        "turn": "family"
+      }
+    },
+    "caption": "the december dinner table questions\n\n#family #christmas #holidays #awkward",
+    "ab": "look-C"
+  },
+  {
+    "code": "igb-fin-10",
+    "account": "brand",
+    "format": "Finish the sentence",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 10,
+    "props": {
+      "layout": "finish",
+      "bg": "ring",
+      "title": "The kindest thing anyone did for me this year was…",
+      "cta": "-",
+      "seconds": 10,
+      "seed": 10,
+      "music": {
+        "mood": "tender",
+        "turn": "did",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "the small kindnesses that carried this year\n\n#kindness #yearend #gratitude #smallthings",
+    "ab": "look-A"
+  },
+  {
+    "code": "igb-rate-09",
+    "account": "brand",
+    "format": "Rate it 1-10",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "scale",
+      "bg": "plain",
+      "title": "How good are you at asking for help?",
+      "cta": "-",
+      "kicker": "Honesty check",
+      "seconds": 9,
+      "seed": 9,
+      "music": {
+        "mood": "lonely",
+        "turn": "asking",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "asking for help, the thing most of us leave too late\n\n#askingforhelp #selfgrowth #honesty #healing",
+    "ab": "look-B"
   },
   {
     "code": "igb-ask-01",

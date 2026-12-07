@@ -126,63 +126,59 @@ Source of truth for research is now `C:\Users\munee\Videos\VideoStudy\PLAYBOOK.m
    - Style: flat colours, chunky shapes, warm light, no faces with detail (the low-poly look of tinyplanetlab and _paradox_pixel). Part 1 of a "One more day" series (mom, best friend, grandparent next).
 
 ## Right now (updated weekly by the trend scout)
-Scout run 2026-11-30 (our 140 posts to 29 Nov, focus on 23–29 Nov; research from 24–27 Nov 2026).
+Scout run 2026-12-07 (our 162 posts to 6 Dec, `log/metrics.json` of 7 Dec 04:13 UTC; research from 1–6 Dec 2026).
 
-**What's working on our accounts** (still no outliers: nothing has reached 2x median; best is igb-rate-05 at 1.79x):
-- **Medians:** stories 143 overall, **158 for 23–29 Nov** (24 posts, 41% skip, 6.4s watch). Brand 149 overall but **106 for 23–29 Nov**: 7 of its 24 posts that week got only 30–46 views (deep questions, finish the sentence, rate it), while the rest got 99–268. The low ones were all before the 28 Nov timing split. Keep watching whether the split ends this pattern. Two stories posts show 0 views (ig-rate-05, ig-tier-04): check them in the app.
-- **The only real conversation and sends this week came from the confession ask.** `ig-ask-01` ("guys i'm bored. tell me a random confession") got **5 shares, 2 comments and 1 save** from 111 reach, the most shares, comments and saves of any stories post ever. Views were only average (158).
-- **First-person thoughts reach best of the text cards.** `ig-tht-01` got 180 views and `igb-tht-01` got 220 (brand's 2nd best of the week, 1 share). Both had high skip (41–58%), so the reach comes from the topic, not the hold.
-- **Red flag or fair is still the most reliable stories format:** 9 posts, median 179, 37% skip; best `ig-flg-06` 244 ("is it cheating?" scenario).
-- **The story film is the best hold we've ever had:** `igb-sec-01` got 211 views, the **highest reach of the week (182)**, 32% skip and **17.8s average watch**. Long stories hold too (`ig-lst-01` 11.2s, `ig-voice-02` 12s), but they didn't reach more people.
-- **Brand's best:** rate it "How good are you at letting people go?" 268; deep question "What are you outgrowing" 234 (but other deep questions got 36–46); would you rather 231 (2 comments); tier list "friend group roles" 206 (1 save); "which is harder" 210–216.
-- **Shares still cluster on "send it to…" posts:** Dear Santa storyboard `igb-sb-13` got 7 shares despite 80% skip.
-- **Weak:** storyboards (66–77% skip), pause challenges (64–73% skip), chat stories on stories (125 median, 55% skip), meme carousels and bingo (2–4 views: still images don't reach non-followers).
+**What's working on our accounts** (still no outliers: nothing at 2x median on either account):
+- **Medians:** stories 142.5 views (74 posts with reach; 7 more got 0–2 views), brand 145 (81 posts). **The last week is the worst yet:** since 30 Nov stories 128 views, 4.4 s watch, 62% skip (7 posts with reach); brand 104 views, 2.9 s, 75% skip (11 posts). That's the SaidReel run, then Thoughts on plain waves + wash music.
+- **Held-back posts are spreading:** stories now has 7 posts at 0–2 views (ig-tht-05 1, ig-tht-06 2 after 20 h), and **brand had its first one** (igb-tht-06, 3 views after 18 h). Both of the 6 Dec look-A posts are among them. Muneer: check Account status → "What can't be recommended" on both accounts.
+- **Best formats by views and hold (all-time medians):** stories: **red flag or fair 180 views, 7.2 s, 38% skip** (9 posts; best ig-flg-06 247, ig-flg-04 204), which is harder 168 / 6.5 s / 41%, finish the sentence 160 / 5.8 s / 43%. Brand: **which is harder 168 / 6.9 s / 41%**, finish the sentence 151 / 5.8 s / 44%, would you rather 148 / 6.6 s / 46% (2 comments), rate it 145 / 5.7 s / 48% (best igb-rate-05 269), deep question 137 / 6.5 s / 44%.
+- **Thoughts have dropped to the bottom:** stories 130 / 4.7 s / 68% skip, brand **82 / 2.4 s / 72% skip** (6 posts). The early ones did well (igb-tht-01 221, 1 share) but every Thought since 3 Dec sits at 64–131. Part of that is the look and sound change, so the look test will tell; until then Thoughts are 1 in 2 new posts, not 2 in 3.
+- **Sends and comments still come only from asks and "which is harder to say":** ig-ask-01 (5 shares, 2 comments, 1 save) and ig-ask-02 (197 views) are stories' best engagement; brand's 21-share igb-cho-01 ("Which is harder to say?") and 7-share Dear Santa storyboard igb-sb-13 are still its only real sends.
+- **Look and sound test (6–12 Dec):** 3 posts in so far (A: ig-tht-06 2, igb-tht-06 3; B: ig-rate-03 62). Too early; decide on 12–13 Dec as RUN.md says.
 
 **What the research says this week:**
-- **No algorithm change.** Nothing new was announced in November. The newest Mosseri statement (Stories Q&A, 23 Oct): Instagram focuses "a lot more" on content people send to friends than on comments, and sends per reach is "probably one of the most important metrics" for new creators ([ZoomSphere, 30 Oct](https://www.zoomsphere.com/blog/instagram-algorithm-2026-what-actually-gets-reach)). Mosseri has also said more impressions now go to posts under 24 hours old, so the first day decides each post ([Giovanni Perilli, 24 Nov](https://giovanniperilli.com/en/blog/new-instagram-features-november-2026/)). November's changes were tools, not ranking: the Edits app on Mac (5 Nov), carousels in Edits (8 Oct), and a test of 90-minute horizontal "Features" (26 Oct).
-- **Trending text formats (late Nov):**
-  - **"5 stages of being…":** 5 numbered beats of 2–3s each, going from confident to chaos, under 15s ([NewEngen, 27 Nov](https://newengen.com/insights/instagram-trends/)).
-  - **"These can coexist btw":** two thoughts that seem to contradict each other, both true ([SocialBee, 26 Nov](https://socialbee.com/blog/latest-instagram-trends/)).
-  - **"Paid me no mind":** naming a tiny thing you can't let go of ("when they leave my email on read"). It's the overthinking angle ([NewEngen, 27 Nov](https://newengen.com/insights/instagram-trends/)).
-  - **"I would do anything for you":** jokes about the small things you won't do for someone you love ([SocialBee, 26 Nov](https://socialbee.com/blog/latest-instagram-trends/), via search summary).
-  - **Year-end "I feel like I haven't done much this year":** an example has 480K views; the format lasts 3–4 weeks ([Chatfuel, 25 Nov](https://chatfuel.com/blog/instagram-reels-trends)). "Dear Santa, I'm a size…" runs through December; NO-vember expires 1 Dec.
-- **Hooks:** guides keep pointing to "precision oversharing", a hyper-specific confession that names a feeling people couldn't put into words. It's the same thing our thought posts do. Staged-feeling confessions backfire ([captain-hook.ai](https://captain-hook.ai/article/reels-hook-formats-2026), [Medium](https://medium.com/@viralboris/the-reel-hooks-that-are-actually-going-viral-right-now-2026-breakdown-5ad6af6fad06); both undated 2026 guides).
-- I found no new Robert McKeaveney material this week, so the tactics above stand.
+- **No ranking change for us.** The newest confirmed changes: unlabeled realistic AI images and video lose recommendation eligibility (2 Dec; our text posts aren't affected), and from Meta's Q3 call (21 Oct) Reels are now ranked as sequences and **nearly 45% of recommended Reels are under a day old**, so the first hours decide each post ([Keywords Everywhere tracker, read 7 Dec](https://keywordseverywhere.com/news/instagram-algorithm-updates/)). Sends per reach and watch time remain the named top signals; no new statement from Mosseri on them.
+- **December text trends with real volume** ([NewEngen, updated 4 Dec](https://newengen.com/insights/instagram-trends/); [Startups.co.uk, 1 Dec](https://startups.co.uk/news/social-media-trends-december-2026/)):
+  - **"I feel like I haven't done much this year…"** then the proof you did: over 154K Reels. Our version: the hook is the doubt, the turn is one quiet win.
+  - **"Dear Santa, I'm a size…"** finished with something that doesn't come in sizes. Runs to Christmas.
+  - **"5 stages of being…"**: 5 numbered beats from calm to chaos, under 15 s (original sound in 561+ Reels).
+  - **"Wrapped"** year-in-review labels ("top genre", "most played") are everywhere this week.
+- **Text templates still circulating from November** ([SocialBee, 26 Nov–3 Dec](https://socialbee.com/blog/latest-instagram-trends/)): "born to… / forced to…", "these can coexist btw", "life never handed me lemons. it handed me…", "things I'd tell my younger self". All are a fixed opening plus one specific twist, which fits our one-line text posts.
+- **Hooks:** guides agree on 3–8 words of on-screen text that already carry the tension, and on hooks that name who it's for ([Creator Lane](https://creatorlanehq.com/blog/how-to-write-instagram-reel-hooks), [Fobet Media](https://fobetmedia.com/instagram-reel-hooks/); undated 2026 guides). No new Robert McKeaveney material found this week.
 
 **Formats to lean on this week:**
-1. **Confession asks and first-person thoughts** (exp-askconfess, exp-thought, both accounts). These are our only real comment and send signal. Keep them hyper-specific and lowercase. Overthinking ("paid me no mind") and year-end pride are this week's angles.
-2. **Red flag or fair, also as tier lists:** "is it cheating?" scenarios. Text cards are capped at 1 in 4, so put the red-flag topics into `TierList` too (moving, 37% skip on stories).
-3. **"Send it to…" tier lists on brand:** hard-to-say phrases (the "which is harder" send play), texts that fix a day, apologies, year-end "things I stopped doing".
-4. **"5 stages of…" and "these can coexist" storyboards** (new experiments exp-stages and exp-coexist, at most 1 in 8 posts): a bold slam on frame 0, one beat every 2–3s, end on "which stage are you at?" or "which two are true for you?".
-5. **Twist stories with a warm payoff** (guess the ending, chat stories) on stories: "I would do anything for you" and secret-box/locked-door setups. "Dramatised story." always.
+1. **Red flag or fair (stories) and "which is harder" (both):** our best holds (38–41% skip, 6.5–7.2 s). Give them December topics: exes and Christmas gifts, money, going home.
+2. **Seasonal trend templates as one-line posts** (new experiments, 5 per account each): `exp-yearend` ("felt like i did nothing this year. then…"), `exp-santa` ("dear santa, i'm a size…"), `exp-wrapped` ("my 2026 wrapped: top genre…"), `exp-bornforced` ("born to… forced to…"). These replace generic Thoughts: same look, but a hook people already recognise from their feed.
+3. **"5 stages of…" as a `rank` TextReel** (`exp-stages`): 5 short beats on screen, no new code needed.
+4. **Confession asks** (`exp-askconfess`): still our only comment and send source. One per account per week, year-end angle.
+5. **Brand: finish the sentence, rate it and deep questions are back at normal share** (medians now 137–151, above the 100 bar set on 27 Nov). Self-rating questions ("how good are you at…") are brand's best post ever.
 
 **Hooks to try:**
-- "ok be honest. what's the pettiest thing you've ever done and never admitted?"
-- "they replied 'ok.' with a full stop and i've reread it for 3 hours like it's evidence"
-- "5 stages of finding out there's a group chat without you."
-- "These can both be true."
-- "My partner said they'd do anything for me. So I tested it."
-- "'Is it cheating?' moments, ranked"
-- "Texts that live in my head rent free, ranked"
-- "not to be dramatic but i got through a year i wasn't sure i'd survive. quietly proud of me"
-- "Things I stopped doing this year, ranked by how much lighter I feel"
-- "Dear Santa, I'm a size 'text me back first'." (December only)
+- "felt like i did nothing this year. then i remembered i stopped texting first"
+- "dear santa, i'm a size 'replies within the hour, no full stops'"
+- "5 stages of being left on read"
+- "born to say 'i miss you'. forced to say 'haha we should catch up sometime'"
+- "They bought their ex a Christmas present. 'It's just polite.'"
+- "my 2026 wrapped: top genre, overthinking. most replayed: one voice note"
+- "it's december. tell me the thing you never admitted this year"
+- "Which is harder to say this December? I can't afford gifts / I'm not coming home"
+- "both true: i miss them, and i'm so glad it ended"
+- "How good are you at asking for help?"
 
 **Retire:**
-- NO-vember posts from 1 Dec. If one is still unposted, skip it.
-- New brand deep questions and finish-the-sentence posts: 6 of the week's 9 lowest brand posts were these. Already-queued ones can run.
-- Meme carousels, bingo and other still images until 1,000 followers (2–4 views each).
-- New pause challenges (64–73% skip, no shares) and plain storyboards without a "5 stages" or "send it to" angle.
-- Still retired: brand hot takes and unpopular opinions, storyboard `list` scenes, new AI-voiced posts, 3am searches, prompt posts and the still gradient.
+- Generic Thoughts without a trend frame or a hard first five words: down to 1 in 2 new posts until the look test says otherwise.
+- "Dear Santa" and "wrapped" posts after 25 Dec; year-end posts after 3 Jan.
+- Still retired: SaidReel, meme carousels, bingo and other still images, chat stories, storyboards and pause challenges (66–76% skip), brand hot takes and unpopular opinions, 3am searches, prompt posts, the still gradient, new AI-voiced posts, TierList and TwistReel.
 
 **Ideas to build** (don't build these from a posting run):
-- **Bigger tier-list hook on frame 0:** right now frame 0 is a small title over an empty grid (rendered check 30 Nov, `igb-tier-09`). Show the title at about 2x size in the middle for the first 1.2s, then shrink it to the top as the first item drops. Tier lists have the lowest skip of the moving formats, so the opening is the cheapest win.
-- **`stages` storyboard scene:** a big numeral (1–5) slams in with a short line beside it, one per beat, at 2–3s each, with a progress bar of 5 dots, e.g. `{"type":"stages","items":["it's probably nothing","it's not nothing",…]}`. The "5 stages of…" trend.
-- **`coexist` storyboard scene:** a split screen where two lines appear top and bottom at the same time, joined by "and" (not "VS"), e.g. `{"type":"coexist","top":"You can miss them","bottom":"and be glad it ended."}`. The current `versus` scene stamps "VS", which says the opposite.
-- Still open from last week: list scene opens full, `fineprint` scene, `center` option on TextReel, the "No, no, no… yes!" scene.
+- **`stages` layout for TextReel:** the title stays on top and the 5 beats appear one at a time every 1.5–2 s with a big numeral (1–5), instead of the `rank` list, so the post escalates and holds to the end. `{"layout":"stages","title":"5 stages of…","items":[5 lines]}`.
+- **`wrapped` layout:** a year-in-review card (2–3 label/value rows like "top genre: overthinking") that types in row by row, with the value of the last row landing on the music's turn.
+- **`coexist` storyboard scene / two-line layout:** two lines top and bottom joined by "and" (not "VS"). Still open from last week, along with the bigger tier-list hook, the list scene that opens full, `center` on TextReel and the "No, no, no… yes!" scene.
 
 ## Log of experiments
 Each line gives the date, what was tried and what happened. The scout appends here.
+- 2026-12-07: **trend scout.** Our numbers: no outliers; last week was the weakest yet (stories 128 views / 62% skip, brand 104 / 75%), Thoughts fell to the bottom on brand (82 views, 72% skip), and held-back posts reached brand (igb-tht-06, 3 views). Red flag or fair and "which is harder" hold best. New experiments from December trends, marked `"exp"` on each entry (the `ab` field stays the look arm): exp-yearend (ig-tht-15, igb-tht-15), exp-santa (ig-tht-16, igb-tht-16), exp-wrapped (ig-tht-20, igb-tht-19), exp-bornforced (ig-tht-17, igb-tht-17), exp-stages as `rank` posts (ig-rnk-04, igb-rnk-01), exp-coexist as a one-liner (igb-tht-18). Results pending.
+- 2026-12-07: exp-askconfess continued with a year-end angle (ig-ask-03, igb-ask-02). December topics on the holding formats: ig-flg-15 (Christmas gift for the ex), ig-hard-08 and igb-hard-05 (December "which is harder"), ig-rate-11, igb-fin-10, igb-rate-09. Results pending.
 - 2026-12-06: **skills pass** (Muneer added Viral Swipe File, ViralHunt, Marketing and Marketing Ideas plugins). instagram-growth: our stuck stage is watch time (2-6 s of 7) and then sends (0). Checked the originality gate: no reposts, no remixes posted, so not the cause of the stories zero-reach posts. hook-writer: 14 queued Thought lines rewritten so the tension sits in the first five words. Next tests, in order, each only after the current one has its numbers: (1) the look and sound test (running); (2) Trial Reels via the API (`trial_params` with `graduation_strategy: SS_PERFORMANCE`, shown to non-followers first; Meta docs, IG User Media); (3) hooks from Viral Swipe File's top relationship/confession Reels once its connection works in the scout's session.
 - 2026-12-06: **look and sound test starts** (Muneer: try anything, as long as it gets views). Arms rotate per account: A = ball/ring + old music (the 28-30 Nov winner), B = waves + old music, C = ring + wash (now opening at full level; it opened 6-8 dB quiet). wash-piano dropped. Measured openings: old bed -7 to -11 dB in the first half second, wash -21. Decide on 12-13 Dec by views.
 - 2026-12-06: **check-in.** Retention collapsed with the new look and sound. The same Thought format went from 4.7-5.8 s watched, 41-57% skip and 181-225 views (28-30 Nov: ball animation, old music) to 2.0-2.5 s, 71-85% skip and 64-131 views (3-5 Dec: plain waves, wash music). Wash vs wash-piano can't be told apart (both poor, 2-3 posts each). Measured: the strings version opens 6-8 dB quieter for the first second; the piano version drops to near silence (-38 dB) between chords. Stories had a 5th post with zero reach (ig-tht-05: 0 views). Shares 0 on every post since 1 Dec. Next: Muneer to decide on a test of the old background against the waves, same music.
