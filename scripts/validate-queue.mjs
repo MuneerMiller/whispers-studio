@@ -1,7 +1,7 @@
 // Check plan/queue.json before saving it. Exits 1 with the problems listed.  node scripts/validate-queue.mjs
 import fs from 'node:fs';
 const q = JSON.parse(fs.readFileSync('plan/queue.json', 'utf8'));
-const LAYOUTS = ['question', 'finish', 'choice', 'rank', 'flag', 'scale'];
+const LAYOUTS = ['question', 'finish', 'choice', 'rank', 'flag', 'scale', 'whisper'];
 // codes already on Instagram (rules added later don't apply to them)
 const POSTED = new Set((fs.existsSync('log/posts.jsonl') ? fs.readFileSync('log/posts.jsonl', 'utf8').split('\n') : []).filter(Boolean).map((l) => { try { return JSON.parse(l).code; } catch { return null; } }));
 const BGS = ['plain', 'gradient', 'ring', 'drop', 'spiro'];
@@ -41,8 +41,8 @@ for (const p of q) {
     if (/\p{Extended_Pictographic}/u.test(JSON.stringify(pr))) problems.push(`${where}: no emoji inside the video text (they don't render); use them in the caption only`);
   }
   const FICTION = ['ChatReel', 'NotesReel', 'TwistReel', 'VoiceStory', 'SecretsFilm', 'StoryFilm', 'SaidReel'];
-  if ((FICTION.includes(p.composition) || p.props?.tag) && !/dramatised story/i.test(p.caption ?? '')) problems.push(`${where}: fiction formats must say "Dramatised story." in the caption`);
-  if (!FICTION.includes(p.composition) && !p.props?.tag && /dramatised/i.test(p.caption ?? '')) problems.push(`${where}: only chat stories are dramatised; prompt posts must not invent stories`);
+  if ((FICTION.includes(p.composition) || p.props?.tag || p.props?.layout === 'whisper') && !/dramatised story/i.test(p.caption ?? '')) problems.push(`${where}: fiction formats must say "Dramatised story." in the caption`);
+  if (!FICTION.includes(p.composition) && !p.props?.tag && p.props?.layout !== 'whisper' && /dramatised/i.test(p.caption ?? '')) problems.push(`${where}: only chat stories are dramatised; prompt posts must not invent stories`);
   const pr2 = p.props ?? {};
   if (p.composition === 'SecretsFilm') {
     const e = pr2, CASTS = ['driver', 'neighbour', 'friend', 'teacher', 'boss', 'barista', 'coach', 'nurse', 'cousin', 'classmate', 'stranger'], HOME = ['mom', 'dad', 'grandma', 'grandpa', 'sister', 'brother', 'partner', 'roommate', 'friend', 'colleague', 'boss'], PLACES = ['city', 'holiday', 'work'], TONES = ['tender', 'funny', 'sad', 'creepy', 'twist', 'guilty'], REACTS = ['smile', 'laugh', 'cry', 'shock', 'stare'], BGS = ['bus', 'car', 'park', 'street', 'office', 'cafe', 'classroom', 'beach'], MOODS = ['calm', 'nervous', 'shy', 'sad', 'proud'];

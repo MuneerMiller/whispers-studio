@@ -3277,5 +3277,581 @@
     },
     "caption": "a stranger texted asking for my best friend's number… then said they had her phone. do you give it to them?\n\nDramatised story.\n\n#storytime #texting #bestfriends #funny",
     "parked": "3 Dec: weakest formats (Things they say: 113 views, 3 s watch, 70% skip on brand, ~1 view on stories; meme carousels ~0 reach; text stories 55% skip)"
+  },
+  {
+    "code": "ig-wsp-01",
+    "account": "stories",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i still pay for his spotify. cancelling it feels like the real breakup",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 101,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 01.\n\nDramatised story.\n\n#breakup #exes #movingon #confession"
+  },
+  {
+    "code": "ig-wsp-02",
+    "account": "stories",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i check her location every night before i sleep. we broke up in march",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 102,
+      "music": {
+        "mood": "ache",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 02.\n\nDramatised story.\n\n#exes #heartbreak #findmyfriends #confession"
+  },
+  {
+    "code": "ig-wsp-03",
+    "account": "stories",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i told everyone i ended it. he did",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 103,
+      "music": {
+        "mood": "bold",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 03.\n\nDramatised story.\n\n#breakup #pride #exes #truth"
+  },
+  {
+    "code": "ig-wsp-04",
+    "account": "stories",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i saved the voicemail where he says goodnight. i play it when i can't sleep",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 104,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 04.\n\nDramatised story.\n\n#voicenote #missingyou #heartbreak #confession"
+  },
+  {
+    "code": "ig-wsp-05",
+    "account": "stories",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "my best friend thinks i'm happy for her. i cried in the car after the engagement",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 105,
+      "music": {
+        "mood": "ache",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 05.\n\nDramatised story.\n\n#bestfriend #engagement #feelings #confession"
+  },
+  {
+    "code": "ig-wsp-06",
+    "account": "stories",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i still laugh at his jokes in my head. out loud would mean he won",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 106,
+      "music": {
+        "mood": "awkward",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 06.\n\nDramatised story.\n\n#exes #pettiness #relatable #movingon"
+  },
+  {
+    "code": "ig-wsp-07",
+    "account": "stories",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i fell for him because he was kind to the waiter. he's kind to everyone but me now",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 107,
+      "music": {
+        "mood": "ache",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 07.\n\nDramatised story.\n\n#relationships #heartbreak #redflags #confession"
+  },
+  {
+    "code": "ig-wsp-08",
+    "account": "stories",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i wear his ring on a chain under my shirt. my new boyfriend thinks it was my gran's",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 108,
+      "music": {
+        "mood": "uneasy",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 08.\n\nDramatised story.\n\n#secrets #exes #relationships #confession"
+  },
+  {
+    "code": "ig-wsp-09",
+    "account": "stories",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i read his last text every week. i blocked him before i could reply",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 109,
+      "music": {
+        "mood": "lonely",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 09.\n\nDramatised story.\n\n#unsent #exes #closure #confession"
+  },
+  {
+    "code": "ig-wsp-10",
+    "account": "stories",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i went to his wedding. i wasn't over him. i smiled in every photo",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 110,
+      "music": {
+        "mood": "ache",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 10.\n\nDramatised story.\n\n#wedding #exes #heartbreak #confession"
+  },
+  {
+    "code": "ig-wsp-11",
+    "account": "stories",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i'm the one who said 'let's stay friends'. we haven't spoken since",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 111,
+      "music": {
+        "mood": "lonely",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 11.\n\nDramatised story.\n\n#staysfriends #exes #movingon #truth"
+  },
+  {
+    "code": "ig-wsp-12",
+    "account": "stories",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i still sleep on my side of the bed. nobody's on the other side",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 112,
+      "music": {
+        "mood": "lonely",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 12.\n\nDramatised story.\n\n#breakup #alone #healing #confession"
+  },
+  {
+    "code": "igb-wsp-01",
+    "account": "brand",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i tell my mom i'm doing great. i'm doing okay. that has to be enough",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 101,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 01.\n\nDramatised story.\n\n#mom #honesty #adulting #whispers"
+  },
+  {
+    "code": "igb-wsp-02",
+    "account": "brand",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i dropped out and never told my dad. he still asks how my exams went",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 102,
+      "music": {
+        "mood": "uneasy",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 02.\n\nDramatised story.\n\n#secrets #family #university #confession"
+  },
+  {
+    "code": "igb-wsp-03",
+    "account": "brand",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i miss my school friends more than i'll ever admit to them",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 103,
+      "music": {
+        "mood": "nostalgic",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 03.\n\nDramatised story.\n\n#friendship #nostalgia #growingup #truth"
+  },
+  {
+    "code": "igb-wsp-04",
+    "account": "brand",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i rehearse phone calls in the mirror first. i'm twenty-seven",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 104,
+      "music": {
+        "mood": "awkward",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 04.\n\nDramatised story.\n\n#socialanxiety #adulting #relatable #introvert"
+  },
+  {
+    "code": "igb-wsp-05",
+    "account": "brand",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "proud of myself for the first time in years, and nobody to tell",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 105,
+      "music": {
+        "mood": "hopeful",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 05.\n\nDramatised story.\n\n#proudofme #selfgrowth #quietwins #whispers"
+  },
+  {
+    "code": "igb-wsp-06",
+    "account": "brand",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i kept my grandad's last shopping list. bread, tea, the good biscuits",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 106,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 06.\n\nDramatised story.\n\n#grandad #grief #memories #love"
+  },
+  {
+    "code": "igb-wsp-07",
+    "account": "brand",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i say i'm busy on weekends so nobody knows i spend them alone",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 107,
+      "music": {
+        "mood": "lonely",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 07.\n\nDramatised story.\n\n#alone #weekends #honesty #confession"
+  },
+  {
+    "code": "igb-wsp-08",
+    "account": "brand",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i got the job i prayed for and i'm scared i'm not good enough to keep it",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 108,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 08.\n\nDramatised story.\n\n#newjob #impostersyndrome #career #truth"
+  },
+  {
+    "code": "igb-wsp-09",
+    "account": "brand",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i still sleep with the light on. i have a mortgage",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 109,
+      "music": {
+        "mood": "awkward",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 09.\n\nDramatised story.\n\n#adulting #relatable #fears #honesty"
+  },
+  {
+    "code": "igb-wsp-10",
+    "account": "brand",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i forgave my sister months ago. i never told her. she thinks i'm still angry",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 110,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 10.\n\nDramatised story.\n\n#sisters #family #forgiveness #confession"
+  },
+  {
+    "code": "igb-wsp-11",
+    "account": "brand",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i sing in the car like nobody can hear, because nobody ever does",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 111,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 11.\n\nDramatised story.\n\n#singing #carride #smallthings #alone"
+  },
+  {
+    "code": "igb-wsp-12",
+    "account": "brand",
+    "format": "Whisper",
+    "content_type": "Dramatised whisper",
+    "composition": "TextReel",
+    "seconds": 7,
+    "ab": "whisper",
+    "hold": "next test: starts when the look test has a winner (RUN.md)",
+    "props": {
+      "layout": "whisper",
+      "bg": "ring",
+      "title": "i was the funny one at the funeral because someone had to be",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 112,
+      "music": {
+        "mood": "ache",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "unsaid, no. 12.\n\nDramatised story.\n\n#grief #family #funeral #truth"
   }
 ]

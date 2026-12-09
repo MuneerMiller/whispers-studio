@@ -10,7 +10,7 @@ import {Waves, moodInk} from './Waves';
 // Text formats with no voice and no invented whispers: questions, finish-the-sentence, this-or-that,
 // rankings and "red flag or fair enough". Every one asks the viewer for an answer in the comments.
 export type TextReelProps = {
-  layout: 'question' | 'finish' | 'choice' | 'rank' | 'flag' | 'scale';
+  layout: 'question' | 'finish' | 'choice' | 'rank' | 'flag' | 'scale' | 'whisper';
   bg: 'plain' | 'gradient' | 'ring' | 'drop' | 'spiro';
   kicker?: string;
   title: string;
@@ -71,7 +71,12 @@ export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, it
       {bg === 'drop' && <BallDrop frame={frame} />}
       {bg === 'spiro' && <Spiro frame={frame} />}
       <AbsoluteFill style={{padding: busy ? '150px 80px 0' : '0 90px', justifyContent: busy ? 'flex-start' : 'center', transform: `scale(${push})`}}>
-        <div style={{marginTop: 0, fontFamily: serif, fontWeight: 500, fontSize: titleSize, lineHeight: 1.08, color: PAPER, ...(busy ? stroke : {})}}>
+        {/* 'whisper' (9 Dec, Muneer: "what are we selling?"): the line sits on a card like the app's own whisper card
+            (plain dark surface, no border or shadow, a hanging brass quote mark, a quiet footer), so every post is a
+            preview of the product. The footer carries the "dramatised" tag the rules require for invented whispers. */}
+        <div style={layout === 'whisper' ? {position: 'relative', background: 'rgba(12,15,28,0.72)', borderRadius: 10, padding: '64px 64px 44px 76px', marginTop: busy ? 40 : 0} : {}}>
+        {layout === 'whisper' && <div style={{position: 'absolute', left: 26, top: 30, fontFamily: serif, fontSize: 110, lineHeight: 1, color: BRASS, opacity: 0.85}}>“</div>}
+        <div style={{marginTop: 0, fontFamily: serif, fontWeight: 500, fontSize: layout === 'whisper' ? Math.round(titleSize * 0.82) : titleSize, lineHeight: layout === 'whisper' ? 1.16 : 1.08, color: PAPER, ...(busy && layout !== 'whisper' ? stroke : {})}}>
           {Number.isFinite(shownWords) ? title.split(' ').map((w, i, all) => {
             // 3 Dec: the whole line is readable by ~1.5 s (it used to take 3+ s and the hook was 3 words): the first five
             // words are there on frame 0, then nine words a second
@@ -79,6 +84,8 @@ export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, it
             const o = i < 5 ? 0.6 + 0.4 * fade(t, 0) : fade(t, at);
             return <span key={i} style={{opacity: o}}>{w}{i < all.length - 1 ? ' ' : ''}</span>;
           }) : typed}{layout === 'finish' && <span style={{opacity: cursor ? 1 : 0, color: BRASS}}>|</span>}
+        </div>
+        {layout === 'whisper' && <div style={{marginTop: 40, fontFamily: sans, fontWeight: 500, fontSize: 26, letterSpacing: 1, color: 'rgba(246,239,226,0.45)'}}>anonymous · dramatised</div>}
         </div>
 
         {layout === 'choice' && (
