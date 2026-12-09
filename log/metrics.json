@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-08T05:41:14.892Z",
+  "updated": "2026-12-09T05:41:00.745Z",
   "posts": [
+    {
+      "code": "ig-tht-17",
+      "account": "stories",
+      "format": "Thought",
+      "posted_at": "2026-12-08T16:43:43+0000",
+      "permalink": "https://www.instagram.com/reel/DgsddSZuxpF/",
+      "views": 169,
+      "reach": 113,
+      "shares": 1,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 5.1,
+      "skip_rate": 44.7,
+      "likes": 2,
+      "comments": 0,
+      "vs_median": 1.22,
+      "outlier": false
+    },
+    {
+      "code": "ig-rnk-04",
+      "account": "stories",
+      "format": "Ranking",
+      "posted_at": "2026-12-08T07:42:48+0000",
+      "permalink": "https://www.instagram.com/reel/DgrfjpXAN2W/",
+      "views": 108,
+      "reach": 97,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 3.7,
+      "skip_rate": 60.4,
+      "likes": 2,
+      "comments": 0,
+      "vs_median": 0.78,
+      "outlier": false
+    },
     {
       "code": "ig-tht-16",
       "account": "stories",
@@ -1496,21 +1532,57 @@
       "outlier": false
     },
     {
+      "code": "igb-tht-17",
+      "account": "brand",
+      "format": "Thought",
+      "posted_at": "2026-12-08T18:42:25+0000",
+      "permalink": "https://www.instagram.com/reel/DgsrCquqWZT/",
+      "views": 141,
+      "reach": 115,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 2.4,
+      "skip_rate": 78.4,
+      "likes": 1,
+      "comments": 0,
+      "vs_median": 1,
+      "outlier": false
+    },
+    {
+      "code": "igb-rnk-01",
+      "account": "brand",
+      "format": "Ranking",
+      "posted_at": "2026-12-08T10:42:08+0000",
+      "permalink": "https://www.instagram.com/reel/Dgr0FBLhaiv/",
+      "views": 60,
+      "reach": 43,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 6.3,
+      "skip_rate": 37.2,
+      "likes": 0,
+      "comments": 0,
+      "vs_median": 0.43,
+      "outlier": false
+    },
+    {
       "code": "igb-tht-16",
       "account": "brand",
       "format": "Thought",
       "posted_at": "2026-12-07T18:43:32+0000",
       "permalink": "https://www.instagram.com/reel/DgqGYONynaN/",
-      "views": 2,
-      "reach": 1,
+      "views": 8,
+      "reach": 2,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 13.9,
-      "skip_rate": 0,
+      "avg_watch_s": 8.4,
+      "skip_rate": 66.7,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.01,
+      "vs_median": 0.06,
       "outlier": false
     },
     {
@@ -1564,7 +1636,7 @@
       "skip_rate": 70.1,
       "likes": 0,
       "comments": 0,
-      "vs_median": 0.65,
+      "vs_median": 0.66,
       "outlier": false
     },
     {
@@ -1582,7 +1654,7 @@
       "skip_rate": 80.8,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.83,
+      "vs_median": 0.84,
       "outlier": false
     },
     {
@@ -1618,7 +1690,7 @@
       "skip_rate": 80.9,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.49,
+      "vs_median": 0.5,
       "outlier": false
     },
     {
@@ -1672,7 +1744,7 @@
       "skip_rate": 78.9,
       "likes": 2,
       "comments": 0,
-      "vs_median": 0.73,
+      "vs_median": 0.74,
       "outlier": false
     },
     {
@@ -1690,7 +1762,7 @@
       "skip_rate": 61.4,
       "likes": 6,
       "comments": 0,
-      "vs_median": 1.16,
+      "vs_median": 1.17,
       "outlier": false
     },
     {
@@ -1708,7 +1780,7 @@
       "skip_rate": 70.5,
       "likes": 4,
       "comments": 0,
-      "vs_median": 1.1,
+      "vs_median": 1.11,
       "outlier": false
     },
     {
@@ -1726,7 +1798,7 @@
       "skip_rate": 41.7,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.58,
+      "vs_median": 1.6,
       "outlier": false
     },
     {
@@ -1744,7 +1816,7 @@
       "skip_rate": 32.4,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.54,
+      "vs_median": 1.55,
       "outlier": false
     },
     {
@@ -1780,7 +1852,7 @@
       "skip_rate": 57.5,
       "likes": 6,
       "comments": 0,
-      "vs_median": 1.56,
+      "vs_median": 1.57,
       "outlier": false
     },
     {
@@ -1834,7 +1906,7 @@
       "skip_rate": 40,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.65,
+      "vs_median": 1.67,
       "outlier": false
     },
     {
@@ -1852,7 +1924,7 @@
       "skip_rate": 46.3,
       "likes": 3,
       "comments": 2,
-      "vs_median": 1.65,
+      "vs_median": 1.67,
       "outlier": false
     },
     {
@@ -1870,7 +1942,7 @@
       "skip_rate": 42.3,
       "likes": 4,
       "comments": 0,
-      "vs_median": 1.46,
+      "vs_median": 1.48,
       "outlier": false
     },
     {
@@ -1888,7 +1960,7 @@
       "skip_rate": 79.6,
       "likes": 5,
       "comments": 0,
-      "vs_median": 1.32,
+      "vs_median": 1.33,
       "outlier": false
     },
     {
@@ -1906,7 +1978,7 @@
       "skip_rate": 37.4,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.46,
+      "vs_median": 1.47,
       "outlier": false
     },
     {
@@ -1924,7 +1996,7 @@
       "skip_rate": 35.4,
       "likes": 2,
       "comments": 0,
-      "vs_median": 0.87,
+      "vs_median": 0.88,
       "outlier": false
     },
     {
@@ -1942,7 +2014,7 @@
       "skip_rate": 37.9,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.89,
+      "vs_median": 1.91,
       "outlier": false
     },
     {
@@ -1978,7 +2050,7 @@
       "skip_rate": 41.9,
       "likes": 2,
       "comments": 0,
-      "vs_median": 0.32,
+      "vs_median": 0.33,
       "outlier": false
     },
     {
@@ -2014,7 +2086,7 @@
       "skip_rate": 48.5,
       "likes": 2,
       "comments": 0,
-      "vs_median": 0.7,
+      "vs_median": 0.71,
       "outlier": false
     },
     {
@@ -2032,7 +2104,7 @@
       "skip_rate": 57.3,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.49,
+      "vs_median": 1.5,
       "outlier": false
     },
     {
@@ -2104,7 +2176,7 @@
       "skip_rate": 34.8,
       "likes": 2,
       "comments": 0,
-      "vs_median": 0.7,
+      "vs_median": 0.71,
       "outlier": false
     },
     {
@@ -2158,7 +2230,7 @@
       "skip_rate": 46.5,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.53,
+      "vs_median": 1.54,
       "outlier": false
     },
     {
@@ -2176,7 +2248,7 @@
       "skip_rate": 75.2,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.08,
+      "vs_median": 1.09,
       "outlier": false
     },
     {
@@ -2194,7 +2266,7 @@
       "skip_rate": 42.5,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.68,
+      "vs_median": 1.69,
       "outlier": false
     },
     {
@@ -2212,7 +2284,7 @@
       "skip_rate": 76.4,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.24,
+      "vs_median": 1.25,
       "outlier": false
     },
     {
@@ -2248,7 +2320,7 @@
       "skip_rate": 72,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.06,
+      "vs_median": 1.07,
       "outlier": false
     },
     {
@@ -2266,7 +2338,7 @@
       "skip_rate": 44.1,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.64,
+      "vs_median": 1.65,
       "outlier": false
     },
     {
@@ -2302,7 +2374,7 @@
       "skip_rate": 42.9,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.65,
+      "vs_median": 1.66,
       "outlier": false
     },
     {
@@ -2356,7 +2428,7 @@
       "skip_rate": 48.4,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.57,
+      "vs_median": 1.58,
       "outlier": false
     },
     {
@@ -2374,7 +2446,7 @@
       "skip_rate": 70.3,
       "likes": 4,
       "comments": 0,
-      "vs_median": 1.37,
+      "vs_median": 1.38,
       "outlier": false
     },
     {
@@ -2392,7 +2464,7 @@
       "skip_rate": 45.1,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.51,
+      "vs_median": 1.52,
       "outlier": false
     },
     {
@@ -2410,7 +2482,7 @@
       "skip_rate": 55.2,
       "likes": 2,
       "comments": 0,
-      "vs_median": 0.27,
+      "vs_median": 0.28,
       "outlier": false
     },
     {
@@ -2446,7 +2518,7 @@
       "skip_rate": 65.7,
       "likes": 3,
       "comments": 1,
-      "vs_median": 0.89,
+      "vs_median": 0.9,
       "outlier": false
     },
     {
@@ -2464,7 +2536,7 @@
       "skip_rate": 71.3,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.19,
+      "vs_median": 1.2,
       "outlier": false
     },
     {
@@ -2500,7 +2572,7 @@
       "skip_rate": 88.3,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.08,
+      "vs_median": 1.09,
       "outlier": false
     },
     {
@@ -2518,7 +2590,7 @@
       "skip_rate": 75.6,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.15,
+      "vs_median": 1.16,
       "outlier": false
     },
     {
@@ -2536,7 +2608,7 @@
       "skip_rate": 66.9,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1,
+      "vs_median": 1.01,
       "outlier": false
     },
     {
@@ -2554,7 +2626,7 @@
       "skip_rate": 75.4,
       "likes": 4,
       "comments": 0,
-      "vs_median": 1.07,
+      "vs_median": 1.08,
       "outlier": false
     },
     {
@@ -2572,7 +2644,7 @@
       "skip_rate": 66.4,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.2,
+      "vs_median": 1.21,
       "outlier": false
     },
     {
@@ -2626,7 +2698,7 @@
       "skip_rate": 77.7,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.15,
+      "vs_median": 1.16,
       "outlier": false
     },
     {
@@ -2662,7 +2734,7 @@
       "skip_rate": 77.9,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.31,
+      "vs_median": 1.32,
       "outlier": false
     },
     {
@@ -2680,7 +2752,7 @@
       "skip_rate": 93.8,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.02,
+      "vs_median": 1.03,
       "outlier": false
     },
     {
@@ -2698,7 +2770,7 @@
       "skip_rate": 85.3,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.07,
+      "vs_median": 1.08,
       "outlier": false
     },
     {
@@ -2752,7 +2824,7 @@
       "skip_rate": 90.2,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.14,
+      "vs_median": 1.15,
       "outlier": false
     },
     {
@@ -2770,7 +2842,7 @@
       "skip_rate": 69.4,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.09,
+      "vs_median": 1.1,
       "outlier": false
     },
     {
@@ -2788,7 +2860,7 @@
       "skip_rate": 85.4,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.96,
+      "vs_median": 0.97,
       "outlier": false
     },
     {
@@ -2806,7 +2878,7 @@
       "skip_rate": 57.3,
       "likes": 3,
       "comments": 0,
-      "vs_median": 1.52,
+      "vs_median": 1.53,
       "outlier": false
     },
     {
@@ -2860,7 +2932,7 @@
       "skip_rate": 83.5,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.52,
+      "vs_median": 1.53,
       "outlier": false
     },
     {
@@ -2914,7 +2986,7 @@
       "skip_rate": 97.6,
       "likes": 1,
       "comments": 0,
-      "vs_median": 0.97,
+      "vs_median": 0.98,
       "outlier": false
     },
     {
@@ -2932,7 +3004,7 @@
       "skip_rate": 79.9,
       "likes": 1,
       "comments": 0,
-      "vs_median": 1.06,
+      "vs_median": 1.07,
       "outlier": false
     },
     {
@@ -2950,7 +3022,7 @@
       "skip_rate": 88.8,
       "likes": 2,
       "comments": 0,
-      "vs_median": 1.04,
+      "vs_median": 1.05,
       "outlier": false
     },
     {
@@ -2968,7 +3040,7 @@
       "skip_rate": 71.3,
       "likes": 3,
       "comments": 1,
-      "vs_median": 1.25,
+      "vs_median": 1.26,
       "outlier": false
     },
     {
