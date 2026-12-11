@@ -7,6 +7,7 @@ import {ChatReel, chatReelMeta} from './ChatReel';
 import {TierList, tierListMeta, NotesReel, notesReelMeta, SearchReel, searchReelMeta, TwistReel, twistReelMeta, VoiceStory, voiceStoryMeta, BingoCard} from './MoreReels';
 import {StoryboardReel, storyboardMeta} from './StoryboardReel';
 import {SaidReel, saidReelMeta} from './SaidReel';
+import {LockReel, lockReelMeta, CensorReel, censorReelMeta, ReceiptReel, receiptReelMeta} from './PhoneFormats';
 import {Toon, Story} from './Toon';
 import {Film} from './Film';
 import {StoryTime} from './StoryTime';
@@ -38,6 +39,9 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{title: 'unsent', lines: ['hi'], question: 'Would you send it?'}} />
     <Composition id="SearchReel" component={SearchReel} calculateMetadata={searchReelMeta} durationInFrames={300} fps={30} width={1080} height={1920}
       defaultProps={{hook: 'Things we search at 3am', query: 'is it normal to ', suggestions: ['miss someone you never dated'], question: 'Which one have you searched?'}} />
+    <Composition id="LockReel" component={LockReel} calculateMetadata={lockReelMeta} durationInFrames={300} fps={30} width={1080} height={1920} defaultProps={{time: '2:47', date: 'Sunday 14 December', items: []}} />
+    <Composition id="CensorReel" component={CensorReel} calculateMetadata={censorReelMeta} durationInFrames={300} fps={30} width={1080} height={1920} defaultProps={{lines: []}} />
+    <Composition id="ReceiptReel" component={ReceiptReel} calculateMetadata={receiptReelMeta} durationInFrames={300} fps={30} width={1080} height={1920} defaultProps={{store: '', when: '', items: [], total: ''}} />
     <Composition id="SaidReel" component={SaidReel} calculateMetadata={saidReelMeta} durationInFrames={300} fps={30} width={1080} height={1920}
       defaultProps={{label: 'things my mom says', lines: ['did you eat?'], last: "i'm proud of you."}} />
     <Composition id="TwistReel" component={TwistReel} calculateMetadata={twistReelMeta} durationInFrames={300} fps={30} width={1080} height={1920}

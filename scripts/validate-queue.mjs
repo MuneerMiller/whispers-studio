@@ -41,7 +41,7 @@ for (const p of q) {
     if (!/dramatised story/i.test(p.caption ?? '')) problems.push(`${where}: chat stories must say "Dramatised story" in the caption`);
     if (/\p{Extended_Pictographic}/u.test(JSON.stringify(pr))) problems.push(`${where}: no emoji inside the video text (they don't render); use them in the caption only`);
   }
-  const FICTION = ['ChatReel', 'NotesReel', 'TwistReel', 'VoiceStory', 'SecretsFilm', 'StoryFilm', 'SaidReel'];
+  const FICTION = ['ChatReel', 'NotesReel', 'TwistReel', 'VoiceStory', 'SecretsFilm', 'StoryFilm', 'SaidReel', 'LockReel', 'CensorReel', 'ReceiptReel'];
   if ((FICTION.includes(p.composition) || p.props?.tag || p.props?.layout === 'whisper') && !/dramatised story/i.test(p.caption ?? '')) problems.push(`${where}: fiction formats must say "Dramatised story." in the caption`);
   if (!FICTION.includes(p.composition) && !p.props?.tag && p.props?.layout !== 'whisper' && /dramatised/i.test(p.caption ?? '')) problems.push(`${where}: only chat stories are dramatised; prompt posts must not invent stories`);
   const pr2 = p.props ?? {};
@@ -115,7 +115,7 @@ for (const p of q) {
   if (!p.caption || p.caption.length > 2000) problems.push(`${where}: caption missing or too long`);
   // 3 Dec: captions are one quiet line, never a question or a call to comment, tag or send (Muneer, 30 Nov: not organic)
   if (!POSTED.has(p.code) && (/\?|👇|\b(comment|tag (a|your|the|someone)|send (it|this) to|pick a side|say why|be honest|finish the sentence|drop (a|your)|let me know|tell (me|us))\b/i.test((p.caption ?? '').split('\n\n')[0]))) problems.push(`${where}: caption asks for engagement (a question or a call to comment/tag/send); write one quiet line instead`);
-  if (!POSTED.has(p.code) && ['SaidReel', 'MemeCarousel', 'ChatReel'].includes(p.composition)) problems.push(`${where}: ${p.composition} is parked (3 Dec data review: weakest formats); write a Thought or another TextReel`);
+  if (!POSTED.has(p.code) && ['SaidReel', 'MemeCarousel'].includes(p.composition)) problems.push(`${where}: ${p.composition} is parked (3 Dec data review: weakest formats); write a Thought or another TextReel`);
   const k = norm(p.caption);
   if (starts.has(k)) problems.push(`${where}: caption starts the same as ${starts.get(k)} (first 80 characters must differ)`); else starts.set(k, p.code);
   const text = `${p.caption} ${JSON.stringify(p.props ?? {})}`;
