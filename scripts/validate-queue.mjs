@@ -1,7 +1,7 @@
 // Check plan/queue.json before saving it. Exits 1 with the problems listed.  node scripts/validate-queue.mjs
 import fs from 'node:fs';
 const q = JSON.parse(fs.readFileSync('plan/queue.json', 'utf8'));
-const LAYOUTS = ['question', 'finish', 'choice', 'rank', 'flag', 'scale', 'whisper'];
+const LAYOUTS = ['question', 'finish', 'choice', 'rank', 'flag', 'scale', 'whisper', 'list'];
 // codes already on Instagram (rules added later don't apply to them)
 const POSTED = new Set((fs.existsSync('log/posts.jsonl') ? fs.readFileSync('log/posts.jsonl', 'utf8').split('\n') : []).filter(Boolean).map((l) => { try { return JSON.parse(l).code; } catch { return null; } }));
 const BGS = ['plain', 'gradient', 'ring', 'drop', 'spiro'];
@@ -21,6 +21,7 @@ for (const p of q) {
     if (!BGS.includes(pr.bg)) problems.push(`${where}: bg must be one of ${BGS}`);
     if (!pr.title || pr.title.length > 90) problems.push(`${where}: title missing or over 90 characters`);
     if (!pr.cta || pr.cta.length > 34) problems.push(`${where}: cta missing or over 34 characters`);
+    if (pr.layout === 'list' && (!(pr.items?.length >= 8 && pr.items.length <= 16) || pr.items.some((i) => i.length > 38))) problems.push(`${where}: list needs 8-16 items, each up to 38 characters`);
     if (pr.layout === 'choice' && (pr.items?.length !== 2 || pr.items.some((i) => i.length > 60))) problems.push(`${where}: choice needs exactly 2 items, each up to 60 characters`);
     if (pr.layout === 'rank' && (!(pr.items?.length >= 3 && pr.items.length <= 5) || pr.items.some((i) => i.length > 55))) problems.push(`${where}: rank needs 3-5 items, each up to 55 characters`);
     // The still gradient lost 80% of viewers in the first seconds (18 Nov 2026 numbers); moving backgrounds held them far better.

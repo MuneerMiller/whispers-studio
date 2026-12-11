@@ -3853,5 +3853,233 @@
       }
     },
     "caption": "unsaid, no. 12.\n\nDramatised story.\n\n#grief #family #funeral #truth"
+  },
+  {
+    "code": "ig-lst-01",
+    "account": "stories",
+    "format": "List",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 10,
+    "ab": "list",
+    "hold": "test after whispers vs thoughts (RUN.md)",
+    "props": {
+      "layout": "list",
+      "bg": "ring",
+      "title": "who's gonna tell my ex about…",
+      "items": [
+        "my new haircut",
+        "the gym arc",
+        "the glow up",
+        "the playlist i made",
+        "his hoodie i kept",
+        "the 3am texts i deleted",
+        "how fast i healed",
+        "how slow i healed",
+        "his mom still follows me",
+        "the song i can't skip",
+        "the new number",
+        "the closure i gave myself"
+      ],
+      "cta": "-",
+      "seconds": 10,
+      "seed": 201,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "the list keeps growing.\n\n#exes #glowup #movingon #relatable"
+  },
+  {
+    "code": "ig-lst-02",
+    "account": "stories",
+    "format": "List",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 10,
+    "ab": "list",
+    "hold": "test after whispers vs thoughts (RUN.md)",
+    "props": {
+      "layout": "list",
+      "bg": "ring",
+      "title": "who's gonna tell my situationship about…",
+      "items": [
+        "the 'wyd' i didn't send",
+        "my time on his profile",
+        "the drafts folder",
+        "the playlist called 'him'",
+        "the group chat about him",
+        "the outfit i planned",
+        "the 'k' that ruined my day",
+        "the location i checked",
+        "the good morning i screenshotted",
+        "the fake 'i'm busy'",
+        "the future i already planned",
+        "the label i never asked for"
+      ],
+      "cta": "-",
+      "seconds": 10,
+      "seed": 202,
+      "music": {
+        "mood": "awkward",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "nobody, hopefully.\n\n#situationship #dating #overthinking #relatable"
+  },
+  {
+    "code": "ig-lst-03",
+    "account": "stories",
+    "format": "List",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 10,
+    "ab": "list",
+    "hold": "test after whispers vs thoughts (RUN.md)",
+    "props": {
+      "layout": "list",
+      "bg": "ring",
+      "title": "things i'll never say out loud:",
+      "items": [
+        "i miss who we were",
+        "i'm not okay with it",
+        "i read it. i'm ignoring you",
+        "i lied about being busy",
+        "i still check",
+        "i wanted you to stay",
+        "i hope she's worse",
+        "i'm proud of me",
+        "it wasn't 'fine'",
+        "i'm scared of starting over",
+        "i'd say yes again",
+        "i blame myself sometimes"
+      ],
+      "cta": "-",
+      "seconds": 10,
+      "seed": 203,
+      "music": {
+        "mood": "ache",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "said here instead.\n\n#unsaid #heartbreak #feelings #honesty"
+  },
+  {
+    "code": "igb-lst-01",
+    "account": "brand",
+    "format": "List",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 10,
+    "ab": "list",
+    "hold": "test after whispers vs thoughts (RUN.md)",
+    "props": {
+      "layout": "list",
+      "bg": "ring",
+      "title": "who's gonna tell my mom about…",
+      "items": [
+        "the tattoo",
+        "the second piercing",
+        "the money i 'saved'",
+        "the friend she warned me about",
+        "the 'study group'",
+        "the job i quit",
+        "the takeaway budget",
+        "the 3am bedtime",
+        "the 'i'm on my way'",
+        "the scratch on the car",
+        "how much i miss home",
+        "how much i need her"
+      ],
+      "cta": "-",
+      "seconds": 10,
+      "seed": 201,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "not me, that's for sure.\n\n#mom #family #growingup #relatable"
+  },
+  {
+    "code": "igb-lst-02",
+    "account": "brand",
+    "format": "List",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 10,
+    "ab": "list",
+    "hold": "test after whispers vs thoughts (RUN.md)",
+    "props": {
+      "layout": "list",
+      "bg": "ring",
+      "title": "who's gonna tell my 15-year-old self about…",
+      "items": [
+        "the friends who stayed",
+        "the ones who didn't",
+        "the job you'll love",
+        "the heartbreak you'll survive",
+        "the skin you'll stop hating",
+        "the bedroom you'll miss",
+        "the apology you'll get",
+        "the one you won't",
+        "how loud you'll laugh",
+        "the city you'll call home",
+        "the dog",
+        "that it gets better"
+      ],
+      "cta": "-",
+      "seconds": 10,
+      "seed": 202,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "someone should.\n\n#youngerself #growth #nostalgia #healing"
+  },
+  {
+    "code": "igb-lst-03",
+    "account": "brand",
+    "format": "List",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 10,
+    "ab": "list",
+    "hold": "test after whispers vs thoughts (RUN.md)",
+    "props": {
+      "layout": "list",
+      "bg": "ring",
+      "title": "small things that saved my year:",
+      "items": [
+        "a stranger's compliment",
+        "the 6pm sunset walks",
+        "one honest friend",
+        "a playlist on repeat",
+        "saying no once",
+        "clean sheets",
+        "my mom's voice notes",
+        "a hard cry in the car",
+        "the driver who waited",
+        "cooking for one",
+        "deleting the app",
+        "going to bed early"
+      ],
+      "cta": "-",
+      "seconds": 10,
+      "seed": 203,
+      "music": {
+        "mood": "nostalgic",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "the small things did the heavy lifting.\n\n#smallthings #gratitude #yearend #healing"
   }
 ]

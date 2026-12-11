@@ -10,7 +10,7 @@ import {Waves, moodInk} from './Waves';
 // Text formats with no voice and no invented whispers: questions, finish-the-sentence, this-or-that,
 // rankings and "red flag or fair enough". Every one asks the viewer for an answer in the comments.
 export type TextReelProps = {
-  layout: 'question' | 'finish' | 'choice' | 'rank' | 'flag' | 'scale' | 'whisper';
+  layout: 'question' | 'finish' | 'choice' | 'rank' | 'flag' | 'scale' | 'whisper' | 'list';
   bg: 'plain' | 'gradient' | 'ring' | 'drop' | 'spiro';
   kicker?: string;
   title: string;
@@ -62,6 +62,29 @@ export const TextReel: React.FC<TextReelProps> = ({layout, bg, kicker, title, it
   const typed0 = layout === 'finish' ? title.slice(0, Math.floor(interpolate(t, [0.3, 0.3 + title.length * 0.045], [Math.min(14, title.length), title.length], clamp))) : title;
   const typed = Number.isFinite(shownWords) ? title.split(' ').slice(0, shownWords).join(' ') : typed0;
   const cursor = layout === 'finish' && Math.floor(t * 2) % 2 === 0;
+
+  // 'list' (11 Dec, from @airxashish's "Who's gonna tell vibe coders about…", 5,160 sends): one hook line fixed at the
+  // top from frame 0, and a list that grows under it, a new item every half second with the newest in brass. Something
+  // changes on screen every half second, and each item is a small "that's me" worth sending.
+  if (layout === 'list') {
+    const START = 0.5, EVERY = 0.5;
+    const shown = items.filter((_, i) => t >= START + i * EVERY);
+    const itemSize = items.length > 12 ? 44 : items.length > 8 ? 50 : 58;
+    return (
+      <AbsoluteFill style={{background: plain ? moodInk(mood) : grad}}>
+        {audio && <Audio src={staticFile(audio)} />}
+        {plain && <Waves frame={frame} mood={mood} />}
+        {bg === 'ring' && <EscapeRing frame={frame} />}
+        <div style={{position: 'absolute', top: 210, left: 80, right: 80, textAlign: 'center', fontFamily: serif, fontWeight: 500, fontSize: title.length > 34 ? 70 : 82, lineHeight: 1.08, color: PAPER, ...stroke}}>{title}</div>
+        <div style={{position: 'absolute', top: 520, left: 80, right: 80, textAlign: 'center', fontFamily: sans, fontWeight: 700, fontSize: itemSize, lineHeight: 1.22, WebkitTextStroke: '6px #000', paintOrder: 'stroke fill'}}>
+          {shown.map((it, i) => {
+            const newest = i === shown.length - 1;
+            return <div key={i} style={{color: newest ? BRASS : PAPER, opacity: newest ? fade(t, START + i * EVERY) * 0.6 + 0.4 : 0.92, transform: `scale(${newest ? settle(t, START + i * EVERY) : 1})`}}>{it}</div>;
+          })}
+        </div>
+      </AbsoluteFill>
+    );
+  }
 
   return (
     <AbsoluteFill style={{background: plain ? moodInk(mood) : grad}}>
