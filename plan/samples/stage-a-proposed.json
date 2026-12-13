@@ -1,0 +1,744 @@
+[
+  {
+    "code": "ig-wf-01",
+    "account": "stories",
+    "format": "Whisper Files",
+    "content_type": "Story",
+    "composition": "TextReel",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "short",
+      "role": "test"
+    },
+    "props": {
+      "layout": "file",
+      "variant": "short",
+      "source": "dramatised",
+      "bg": "plain",
+      "title": "I've paid half my brother's rent for two years. He thinks his landlord is just kind.",
+      "pages": [
+        "He lost his job and won't take a cent from me, so I called his landlord instead. Every month I send the difference. Last week my brother told me good people still exist."
+      ],
+      "turn": "Every month I send the difference.",
+      "ending": "Mr Pillay forwarded me his thank-you card. It's on my fridge.",
+      "cta": "-",
+      "seed": 301,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "Dramatised story. Some kindness only works if nobody knows where it came from.\n\n#storytime #siblings #kindness"
+  },
+  {
+    "code": "ig-wf-02",
+    "account": "stories",
+    "format": "Whisper Files",
+    "content_type": "Story",
+    "composition": "TextReel",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "paged",
+      "role": "test"
+    },
+    "props": {
+      "layout": "file",
+      "variant": "paged",
+      "source": "dramatised",
+      "bg": "plain",
+      "title": "My best friend didn't come to my dad's funeral. Her sister posted her at a bar that night.",
+      "pages": [
+        "Fourteen years of friendship. The morning of the funeral she texted: \"I'm so sorry. I can't.\" That was it. No call, no flowers, nothing at the house afterwards.",
+        "That night her sister's story showed her in a booth with a drink in front of her. I watched it four times. I didn't call. I didn't text. I unfollowed her before the last guests left.",
+        "People still ask what happened between us. I say \"nothing\", because nothing is what she gave me. It's been eight months, and I still don't know if I want an answer."
+      ],
+      "turn": "That night her sister's story showed her in a booth with a drink in front of her.",
+      "ending": "I still have her jacket. I can't bring myself to post it back.",
+      "cta": "-",
+      "seed": 302,
+      "music": {
+        "mood": "ache",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "Dramatised story. Eight months of silence over one night.\n\n#storytime #friendship #grief"
+  },
+  {
+    "code": "ig-wf-03",
+    "account": "stories",
+    "format": "Whisper Files",
+    "content_type": "Story",
+    "composition": "TextReel",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "dense",
+      "role": "test"
+    },
+    "props": {
+      "layout": "file",
+      "variant": "dense",
+      "source": "dramatised",
+      "bg": "plain",
+      "title": "I found out my dad has been sending money to someone for twenty years.",
+      "pages": [
+        "It started with a bank letter that came to our house by mistake. The same amount, every month, since before I was born, to a woman in another city. I said nothing for a week. Then I drove there. She opened the door and I knew straight away, because she has my dad's eyes. She's my age. She thought I'd come to shout at her. Instead we sat in her kitchen for three hours and compared childhoods, and found out we were at the same school sports day in 2009."
+      ],
+      "turn": "She opened the door and I knew straight away, because she has my dad's eyes.",
+      "ending": "My dad doesn't know we've met. We have lunch every second Saturday.",
+      "cta": "-",
+      "seed": 303,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "Dramatised story. Twenty years of the same bank transfer, and one wrong address.\n\n#storytime #family #secrets"
+  },
+  {
+    "code": "ig-wf-04",
+    "account": "stories",
+    "format": "Whisper Files",
+    "content_type": "Story",
+    "composition": "TextReel",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "short",
+      "role": "test"
+    },
+    "props": {
+      "layout": "file",
+      "variant": "short",
+      "source": "dramatised",
+      "bg": "plain",
+      "title": "My mom tells everyone I passed my driving test first time. I failed four times.",
+      "pages": [
+        "I booked every test for a Tuesday, when she worked late, and said I was at study group. Before the fourth one I cried in the car park. The examiner asked why, so I told him. He said his son failed five times."
+      ],
+      "turn": "He said his son failed five times.",
+      "ending": "I still can't parallel park. She still brags about me.",
+      "cta": "-",
+      "seed": 304,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "Dramatised story. Four Tuesdays, one study group that never existed.\n\n#storytime #moms #drivingtest"
+  },
+  {
+    "code": "ig-wf-05",
+    "account": "stories",
+    "format": "Whisper Files",
+    "content_type": "Story",
+    "composition": "TextReel",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "paged",
+      "role": "test"
+    },
+    "props": {
+      "layout": "file",
+      "variant": "paged",
+      "source": "dramatised",
+      "bg": "plain",
+      "title": "My sister asked me to be her bridesmaid. She doesn't know he asked me out first.",
+      "pages": [
+        "We met him at the same barbecue, two years ago. He asked for my number at the end of the night. I said I was seeing someone, which wasn't true. I just didn't feel anything.",
+        "A month later he was at our parents' house for Sunday lunch, holding my sister's hand. She'd never looked that happy. He caught my eye once, and we both understood we'd never mention it.",
+        "Now she wants me to give a speech about how they met. She's asked me three times if I'm okay with it, because I keep changing the subject."
+      ],
+      "turn": "A month later he was at our parents' house for Sunday lunch, holding my sister's hand.",
+      "ending": "I've written it. It's lovely. None of it is a lie.",
+      "cta": "-",
+      "seed": 305,
+      "music": {
+        "mood": "tender",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "Dramatised story. A wedding speech with one line left out.\n\n#storytime #sisters #weddings"
+  },
+  {
+    "code": "ig-wf-06",
+    "account": "stories",
+    "format": "Whisper Files",
+    "content_type": "Story",
+    "composition": "TextReel",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "dense",
+      "role": "test"
+    },
+    "props": {
+      "layout": "file",
+      "variant": "dense",
+      "source": "dramatised",
+      "bg": "plain",
+      "title": "I've been pretending to go to work for three weeks. My wife packs my lunch.",
+      "pages": [
+        "I was let go on a Thursday. That night she told me she was pregnant, and after that I couldn't find the right moment. So every morning I put on a shirt, kiss her goodbye and drive to the library. I eat her sandwiches on a bench and send applications until five. The librarian has started saving me the same table by the window. Yesterday a company called me back. Second interview, Monday, better pay than before. I practised my answers in the car park for an hour."
+      ],
+      "turn": "Yesterday a company called me back.",
+      "ending": "If I get it, I'll tell her I changed jobs. Just not when.",
+      "cta": "-",
+      "seed": 306,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "Dramatised story. Three weeks of packed lunches eaten on a library bench.\n\n#storytime #marriage #work"
+  },
+  {
+    "code": "ig-wf-07",
+    "account": "stories",
+    "format": "Whisper Files",
+    "content_type": "Story",
+    "composition": "TextReel",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "short",
+      "role": "test"
+    },
+    "props": {
+      "layout": "file",
+      "variant": "short",
+      "source": "dramatised",
+      "bg": "plain",
+      "title": "Someone left kind notes on my desk for a month. I finally caught who it was.",
+      "pages": [
+        "Small ones. 'Nice shoes.' 'You handled that meeting well.' I was sure it was the new guy. Then I came in early on Friday and saw Mrs Daniels, the cleaner, folding one."
+      ],
+      "turn": "Then I came in early on Friday and saw Mrs Daniels, the cleaner, folding one.",
+      "ending": "Today I left one on her trolley. She's been humming all morning.",
+      "cta": "-",
+      "seed": 307,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "Dramatised story. A month of notes from the person nobody thanks.\n\n#storytime #kindness #work"
+  },
+  {
+    "code": "ig-flg-10",
+    "account": "stories",
+    "format": "Red flag or fair",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "flag",
+      "bg": "plain",
+      "title": "They rename you in their phone after every argument.",
+      "cta": "Say why in the comments",
+      "kicker": "Red flag or fair enough?",
+      "seconds": 9,
+      "seed": 1,
+      "voice": true,
+      "say": "They rename you in their phone after every argument. Red flag, or fair?",
+      "music": {
+        "mood": "uneasy",
+        "turn": "after",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "renaming your partner in your phone after every fight\n\n#relationships #redflags #couples #texting",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "ig-flg-11",
+    "account": "stories",
+    "format": "Red flag or fair",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "flag",
+      "bg": "plain",
+      "title": "Their phone wallpaper is still a photo with their ex. 'It's just a nice photo.'",
+      "cta": "Say why in the comments",
+      "kicker": "Red flag or fair enough?",
+      "seconds": 9,
+      "seed": 4,
+      "music": {
+        "mood": "uneasy",
+        "turn": "'it's",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "still having your ex on your phone wallpaper because 'it's a nice photo'\n\n#exes #redflags #dating #relationships",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "ig-flg-12",
+    "account": "stories",
+    "format": "Red flag or fair",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "flag",
+      "bg": "plain",
+      "title": "They still share their location with their ex. 'For safety.'",
+      "cta": "Say why in the comments",
+      "kicker": "Red flag or fair enough?",
+      "seconds": 9,
+      "seed": 8,
+      "music": {
+        "mood": "uneasy",
+        "turn": "'for",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "sharing your location with your ex 'for safety'\n\n#exes #redflags #locationsharing #relationships",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "ig-flg-13",
+    "account": "stories",
+    "format": "Red flag or fair",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "flag",
+      "bg": "plain",
+      "title": "They have a second account you found out about by accident.",
+      "cta": "Say why in the comments",
+      "kicker": "Red flag or fair enough?",
+      "seconds": 9,
+      "seed": 2,
+      "voice": true,
+      "say": "They have a second account you found out about by accident. Red flag, or fair?",
+      "music": {
+        "mood": "uneasy",
+        "turn": "you",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "finding out your partner has a second account by accident\n\n#redflags #finsta #relationships #trust",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "ig-flg-14",
+    "account": "stories",
+    "format": "Red flag or fair",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "flag",
+      "bg": "plain",
+      "title": "They tell their best friend about your fights before they talk to you.",
+      "cta": "Say why in the comments",
+      "kicker": "Red flag or fair enough?",
+      "seconds": 9,
+      "seed": 6,
+      "voice": true,
+      "say": "They tell their best friend about your fights before they talk to you. Red flag, or fair?",
+      "music": {
+        "mood": "uneasy",
+        "turn": "before",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "telling your best friend about every fight before talking to your partner\n\n#relationships #redflags #couples #communication",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "ig-flg-16",
+    "account": "stories",
+    "format": "Red flag or fair",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "flag",
+      "bg": "plain",
+      "title": "They check your phone, but theirs has a passcode you've never been told.",
+      "cta": "Say why in the comments",
+      "kicker": "Red flag or fair enough?",
+      "seconds": 9,
+      "seed": 416,
+      "voice": true,
+      "say": "They rename you in their phone after every argument. Red flag, or fair?",
+      "music": {
+        "mood": "uneasy",
+        "turn": "passcode",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "checking your phone while theirs stays locked\n\n#relationships #redflags #trust",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "ig-flg-17",
+    "account": "stories",
+    "format": "Red flag or fair",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "flag",
+      "bg": "plain",
+      "title": "They only post you on their story after you've had a fight.",
+      "cta": "Say why in the comments",
+      "kicker": "Red flag or fair enough?",
+      "seconds": 9,
+      "seed": 417,
+      "voice": true,
+      "say": "They rename you in their phone after every argument. Red flag, or fair?",
+      "music": {
+        "mood": "uneasy",
+        "turn": "after",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "only posting you after a fight\n\n#relationships #redflags #couples",
+    "experiment": {
+      "name": "wf-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "igb-tht-08",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "left the party early. never felt more like myself",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 8,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "home by ten, fully myself.\n\n#introvert #selfcare #homebody #peace",
+    "experiment": {
+      "name": "wwys-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "igb-tht-09",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "'i'm fine' is basically my ringtone at this point",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 9,
+      "music": {
+        "mood": "awkward",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "fine. totally. ringing again.\n\n#imfine #relatable #overthinking #honesty",
+    "experiment": {
+      "name": "wwys-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "igb-tht-10",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i want a love that feels like a sunday morning, not a rollercoaster",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 10,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "slow coffee, no loops.\n\n#love #softlife #relationships #peace",
+    "experiment": {
+      "name": "wwys-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "igb-tht-11",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "nobody tells you your parents were guessing too",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 11,
+      "music": {
+        "mood": "nostalgic",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "they were figuring it out as well.\n\n#growingup #parents #family #adulting",
+    "experiment": {
+      "name": "wwys-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "igb-tht-12",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "would me from five years ago be proud of today? i think so",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 12,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "i think they would be.\n\n#growth #selflove #proudofme #healing",
+    "experiment": {
+      "name": "wwys-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "igb-tht-13",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "i still say thank you to the driver every time. some habits are worth keeping",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 13,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "small manners, kept on purpose.\n\n#kindness #smallthings #manners #goodpeople",
+    "experiment": {
+      "name": "wwys-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "igb-tht-14",
+    "account": "brand",
+    "format": "Thought",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 7,
+    "props": {
+      "layout": "question",
+      "bg": "plain",
+      "title": "not lazy. tired in a way a nap won't fix",
+      "cta": "-",
+      "seconds": 7,
+      "seed": 14,
+      "music": {
+        "mood": "ache",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "a deeper kind of tired.\n\n#tired #burnout #relatable #rest",
+    "experiment": {
+      "name": "wwys-stage-a",
+      "arm": "control",
+      "role": "control"
+    }
+  },
+  {
+    "code": "igb-sec-08",
+    "account": "brand",
+    "format": "Story film (tender)",
+    "content_type": "Story",
+    "composition": "SecretsFilm",
+    "props": {
+      "tone": "tender",
+      "hook": "One morning, everyone's biggest secret is floating above their head.",
+      "street": [
+        "I still sleep with my old teddy.",
+        "I sing in the car. Badly.",
+        "I kept every birthday card."
+      ],
+      "people": [
+        {
+          "label": "The bus driver.",
+          "cast": "driver",
+          "bg": "bus",
+          "note": "I wave at every kid. Mine moved away.",
+          "mood": "calm"
+        },
+        {
+          "label": "The barista.",
+          "cast": "barista",
+          "bg": "cafe",
+          "note": "I write your name extra neat on purpose.",
+          "mood": "shy"
+        },
+        {
+          "label": "Your teacher.",
+          "cast": "teacher",
+          "bg": "classroom",
+          "note": "I keep the drawing you gave me in 2014.",
+          "mood": "proud"
+        }
+      ],
+      "you": "You don't look up. You know what yours says.",
+      "reveal": {
+        "cast": "grandma",
+        "setup": "Grandma's folding laundry by the window.",
+        "note": "I only learned to read at 60. Your letters were the first I read alone.",
+        "after": "She doesn't know you can read it.",
+        "look": "Then she looks up. At yours."
+      },
+      "ask": "What would yours say?",
+      "place": "city"
+    },
+    "caption": "grandma kept every letter, and finally read them herself. Dramatised story.\n\n#grandma #family #tender #animation",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only",
+    "experiment": {
+      "name": "wwys-stage-a",
+      "arm": "film",
+      "role": "test"
+    }
+  },
+  {
+    "code": "igb-sec-09",
+    "account": "brand",
+    "format": "Story film (funny)",
+    "content_type": "Story",
+    "composition": "SecretsFilm",
+    "props": {
+      "tone": "funny",
+      "hook": "One morning, everyone's biggest secret is floating above their head.",
+      "street": [
+        "I talk to my plants by name.",
+        "I've never finished a crossword.",
+        "I fake-laugh at my own jokes."
+      ],
+      "people": [
+        {
+          "label": "The coach.",
+          "cast": "coach",
+          "bg": "park",
+          "note": "I can't actually swim.",
+          "mood": "nervous"
+        },
+        {
+          "label": "The receptionist.",
+          "cast": "barista",
+          "bg": "office",
+          "note": "The printer works. I just like the break.",
+          "mood": "calm"
+        },
+        {
+          "label": "Your cousin.",
+          "cast": "cousin",
+          "bg": "cafe",
+          "note": "I've been using your Netflix since 2019.",
+          "mood": "shy"
+        }
+      ],
+      "you": "You don't look up. Yours is embarrassing.",
+      "reveal": {
+        "cast": "brother",
+        "setup": "Your brother is making toast.",
+        "note": "I've been reading your diary since we were kids. It's very good.",
+        "after": "He doesn't know you can read it.",
+        "look": "Then he looks up. At yours."
+      },
+      "ask": "What would yours say?",
+      "place": "city"
+    },
+    "caption": "the printer was never broken. Dramatised story.\n\n#funny #siblings #secrets #animation",
+    "parked_reason": "Muneer 30 Nov: no animated posts, text only",
+    "experiment": {
+      "name": "wwys-stage-a",
+      "arm": "film",
+      "role": "test"
+    }
+  }
+]
