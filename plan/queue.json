@@ -6208,6 +6208,58 @@
     "caption": "unsaid, no. 01.\n\nDramatised story.\n\n#mom #honesty #adulting #whispers"
   },
   {
+    "code": "igb-rate-10",
+    "account": "brand",
+    "format": "Rate it 1-10",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "scale",
+      "bg": "plain",
+      "title": "How good are you at forgiving people who never said sorry?",
+      "cta": "-",
+      "kicker": "Honesty check",
+      "seconds": 9,
+      "seed": 11,
+      "music": {
+        "mood": "ache",
+        "turn": "never",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "forgiving someone who never said sorry, the quiet kind of strong\n\n#forgiveness #healing #selfgrowth #lettinggo",
+    "ab": "sprint-prompt",
+    "remix_of": "igb-rate-05"
+  },
+  {
+    "code": "igb-rate-11",
+    "account": "brand",
+    "format": "Rate it 1-10",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "layout": "scale",
+      "bg": "plain",
+      "title": "How good are you at leaving a friendship that stopped feeling like home?",
+      "cta": "-",
+      "kicker": "Honesty check",
+      "seconds": 9,
+      "seed": 12,
+      "music": {
+        "mood": "nostalgic",
+        "turn": "stopped",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "outgrowing a friendship you used to call home\n\n#friendship #outgrowing #lettinggo #growth",
+    "ab": "sprint-prompt",
+    "remix_of": "igb-rate-05"
+  },
+  {
     "code": "igb-search-01",
     "account": "brand",
     "format": "Search",
