@@ -7,9 +7,11 @@ import { execFileSync } from 'node:child_process';
 import { saidT } from '../remotion/src/said-timing.mjs';
 
 const code = process.argv[2];
-const queue = JSON.parse(fs.readFileSync('plan/queue.json', 'utf8'));
+// QUEUE=plan/samples/whisper-files.json renders a sample kept outside the live queue (nothing there is ever posted).
+const QUEUE = process.env.QUEUE || 'plan/queue.json';
+const queue = JSON.parse(fs.readFileSync(QUEUE, 'utf8'));
 const post = queue.find((p) => p.code === code);
-if (!post) throw new Error(`No post ${code} in plan/queue.json`);
+if (!post) throw new Error(`No post ${code} in ${QUEUE}`);
 
 const findChrome = () => {
   const root = '/opt/pw-browsers';
@@ -116,6 +118,11 @@ if (post.composition === 'TextReel' && P.voice) {
   voice = { vo, duration: spoken.duration, textOnly: true };
   lengths.TextReel = () => Math.max(post.seconds ?? P.seconds ?? 8, spoken.duration + 4);
 }
+// Whisper Files: the length follows the words at reading pace (remotion/src/file-timing.mjs), never a typed number.
+if (post.composition === 'TextReel' && P.layout === 'file') {
+  const { fileTiming } = await import('../remotion/src/file-timing.mjs');
+  lengths.TextReel = () => fileTiming(P).end;
+}
 if (post.composition === 'StoryboardReel') {
   const { totalSeconds } = await import('../remotion/src/storyboard-timing.mjs');
   lengths.StoryboardReel = () => totalSeconds(P.scenes);
@@ -158,6 +165,6 @@ try {
 }
 fs.writeFileSync(path.join('work', `${code}.txt`), post.caption);
 // Cover frame: when everything is on screen (just after the call to action appears), unless the plan says otherwise.
-const cover = post.cover_seconds ?? Math.max(1, seconds - 1.5);
+const cover = post.cover_seconds ?? (P.layout === 'file' ? 1 : Math.max(1, seconds - 1.5)); // a Whisper File's cover is its hook, not its ending
 fs.writeFileSync(path.join('work', `${code}.cover`), String(Math.round(cover * 1000)));
 console.log(`rendered work/${code}.mp4`);

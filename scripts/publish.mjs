@@ -4,6 +4,7 @@
 // read back the permalink -> delete the Cloudinary copy -> delete the local files -> append to log/posts.jsonl.
 import fs from 'node:fs';
 import { parseArgs } from 'node:util';
+import { execFileSync } from 'node:child_process';
 import { account, ig, cloudinaryUpload, cloudinaryDelete, sleep } from './lib.mjs';
 
 const { values: a } = parseArgs({ options: {
@@ -20,6 +21,12 @@ const coverFile = fs.statSync(a.file).isDirectory() ? null : a.file.replace(/\.[
 const thumbOffset = coverFile && fs.existsSync(coverFile) ? fs.readFileSync(coverFile, 'utf8').trim() : null;
 
 const isCarousel = fs.statSync(a.file).isDirectory();
+// For the experiment readout (13 Dec): the real length of the video, and the entry's experiment tags, kept in the
+// posting log. Best effort: if either can't be read, the post still goes out and the field stays null.
+let durationS = null;
+if (isVideo) try { durationS = +Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', a.file], { encoding: 'utf8' })).toFixed(2) || null; } catch { /* no ffprobe here */ }
+let entry = null;
+try { entry = ['plan/queue.json', 'plan/parked.json'].filter((f) => fs.existsSync(f)).flatMap((f) => JSON.parse(fs.readFileSync(f, 'utf8'))).find((p) => p.code === a.code) ?? null; } catch { /* unreadable plan */ }
 const assets = [];
 let published;
 try {
@@ -86,5 +93,6 @@ if (published) {
   fs.appendFileSync('log/posts.jsonl', JSON.stringify({
     code: a.code ?? null, account: a.account, format: a.format ?? null, media_id: published.id,
     permalink: published.permalink, posted_at: published.timestamp,
+    duration_s: durationS, experiment: entry?.experiment ?? null, ab: entry?.ab ?? null,
   }) + '\n');
 }

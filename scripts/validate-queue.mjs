@@ -1,13 +1,46 @@
-// Check plan/queue.json before saving it. Exits 1 with the problems listed.  node scripts/validate-queue.mjs
+// Check plan/queue.json before saving it. Exits 1 with the problems listed.  node scripts/validate-queue.mjs [file]
+// (another file, e.g. plan/samples/whisper-files.json, can be checked the same way)
 import fs from 'node:fs';
-const q = JSON.parse(fs.readFileSync('plan/queue.json', 'utf8'));
-const LAYOUTS = ['question', 'finish', 'choice', 'rank', 'flag', 'scale', 'whisper', 'list'];
+import { fileTiming, countWords, VARIANTS, MAX_WPS } from '../remotion/src/file-timing.mjs';
+const q = JSON.parse(fs.readFileSync(process.argv[2] ?? 'plan/queue.json', 'utf8'));
+const LAYOUTS = ['question', 'finish', 'choice', 'rank', 'flag', 'scale', 'whisper', 'list', 'file'];
 // codes already on Instagram (rules added later don't apply to them)
 const POSTED = new Set((fs.existsSync('log/posts.jsonl') ? fs.readFileSync('log/posts.jsonl', 'utf8').split('\n') : []).filter(Boolean).map((l) => { try { return JSON.parse(l).code; } catch { return null; } }));
 const BGS = ['plain', 'gradient', 'ring', 'drop', 'spiro'];
 const BANNED = [/link in bio/i, /download (the|our) app/i, /whisper #\d/i, /#southafrica/i];
 const norm = (s) => String(s ?? '').normalize('NFC').replace(/\s+/g, ' ').trim().slice(0, 80);
 const problems = [];
+
+// Whisper Files (TextReel layout "file", approved 13 Dec): a complete dramatised story with a hook (title),
+// development (pages), a turning point (turn, quoted from the pages) and an ending, readable at its variant's pace.
+function checkWhisperFile(p, where) {
+  const out = [], pr = p.props ?? {}, v = VARIANTS[pr.variant];
+  if (p.account !== 'stories') out.push(`${where}: Whisper Files belong to @whispers_anon (account "stories")`);
+  if (p.format !== 'Whisper Files') out.push(`${where}: format must be "Whisper Files"`);
+  if (!v) { out.push(`${where}: variant must be one of ${Object.keys(VARIANTS)} (narrated is not approved yet)`); return out; }
+  if (pr.source !== 'dramatised') out.push(`${where}: source must be "dramatised" (real whispers can't exist before launch, and need consent after it)`);
+  if (pr.bg !== 'plain') out.push(`${where}: Whisper Files use bg "plain"`);
+  if (pr.voice) out.push(`${where}: no voice on Whisper Files (narration is not approved)`);
+  const pages = Array.isArray(pr.pages) ? pr.pages : [];
+  if (pages.length < v.pages[0] || pages.length > v.pages[1]) out.push(`${where}: ${pr.variant} needs ${v.pages[0] === v.pages[1] ? v.pages[0] : `${v.pages[0]}-${v.pages[1]}`} page(s) of story, got ${pages.length}`);
+  if (pages.some((x) => typeof x !== 'string' || !x.trim())) out.push(`${where}: a page is empty or not text`);
+  if (pr.variant !== 'dense' && pages.some((x) => String(x).length > 330)) out.push(`${where}: a page is over 330 characters (it won't fit the screen at a readable size); split it`);
+  if (typeof pr.ending !== 'string' || !pr.ending.trim() || pr.ending.length > 120) out.push(`${where}: ending missing or over 120 characters (the last line must be an act, not a moral)`);
+  if (typeof pr.turn !== 'string' || !pr.turn.trim()) out.push(`${where}: turn missing: quote the sentence where the story turns`);
+  else if (!pages.join(' ').includes(pr.turn.trim())) out.push(`${where}: turn must be quoted exactly from the pages`);
+  if (pages.length && pr.turn && pages[0].includes(pr.turn.trim()) && pages.length > 1) out.push(`${where}: the turn comes on page 1; it should come after the setup`);
+  const tm = fileTiming(pr), [lo, hi] = v.words;
+  if (tm.storyWords < lo || tm.storyWords > hi) out.push(`${where}: ${pr.variant} stories are ${lo}-${hi} words (pages + ending), this one is ${tm.storyWords}`);
+  if (tm.end > v.max) out.push(`${where}: ${pr.variant} runs ${tm.end.toFixed(1)} s, over its ${v.max} s limit; shorten the story`);
+  if (pr.variant !== 'dense') for (const b of tm.beats) {
+    const wps = b.words / (b.end - b.at);
+    if (wps > MAX_WPS) out.push(`${where}: a ${b.kind} reads at ${wps.toFixed(1)} words/s, over ${MAX_WPS}`);
+  }
+  if (!/^dramatised story\./i.test(String(p.caption ?? '').trim())) out.push(`${where}: a Whisper File caption starts with "Dramatised story."`);
+  if (/\p{Extended_Pictographic}/u.test(JSON.stringify([pr.title, pages, pr.ending]))) out.push(`${where}: no emoji in the video text`);
+  if (pr.title && countWords(pr.title) > 20) out.push(`${where}: the headline is over 20 words; the hook must read at a glance`);
+  return out;
+}
 const codes = new Set(), starts = new Map();
 for (const p of q) {
   const where = p.code ?? '(no code)';
@@ -26,6 +59,7 @@ for (const p of q) {
     if (pr.layout === 'rank' && (!(pr.items?.length >= 3 && pr.items.length <= 5) || pr.items.some((i) => i.length > 55))) problems.push(`${where}: rank needs 3-5 items, each up to 55 characters`);
     // The still gradient lost 80% of viewers in the first seconds (18 Nov 2026 numbers); moving backgrounds held them far better.
     if (pr.bg === 'gradient') problems.push(`${where}: don't use the still gradient background; use plain`);
+    if (pr.layout === 'file') problems.push(...checkWhisperFile(p, where));
     if (['drop', 'spiro'].includes(pr.bg) && !POSTED.has(p.code)) problems.push(`${where}: no ball/ring/spiro animations behind the text (Muneer, 30 Nov); use plain`);
   }
   if (p.composition === 'MemeCarousel') {
@@ -42,8 +76,18 @@ for (const p of q) {
     if (/\p{Extended_Pictographic}/u.test(JSON.stringify(pr))) problems.push(`${where}: no emoji inside the video text (they don't render); use them in the caption only`);
   }
   const FICTION = ['ChatReel', 'NotesReel', 'TwistReel', 'VoiceStory', 'SecretsFilm', 'StoryFilm', 'SaidReel', 'LockReel', 'CensorReel', 'ReceiptReel'];
-  if ((FICTION.includes(p.composition) || p.props?.tag || p.props?.layout === 'whisper') && !/dramatised story/i.test(p.caption ?? '')) problems.push(`${where}: fiction formats must say "Dramatised story." in the caption`);
-  if (!FICTION.includes(p.composition) && !p.props?.tag && p.props?.layout !== 'whisper' && /dramatised/i.test(p.caption ?? '')) problems.push(`${where}: only chat stories are dramatised; prompt posts must not invent stories`);
+  const storyLayout = ['whisper', 'file'].includes(p.props?.layout);
+  if ((FICTION.includes(p.composition) || p.props?.tag || storyLayout) && !/dramatised story/i.test(p.caption ?? '')) problems.push(`${where}: fiction formats must say "Dramatised story." in the caption`);
+  if (!FICTION.includes(p.composition) && !p.props?.tag && !storyLayout && /dramatised/i.test(p.caption ?? '')) problems.push(`${where}: only chat stories are dramatised; prompt posts must not invent stories`);
+  // `experiment` (13 Dec): the structured tag the readout uses. Older entries carry `exp` (a trend-topic string from
+  // 7 Dec) and `ab` (a look or sprint arm); those stay as they are.
+  if (p.experiment !== undefined) {
+    const e = p.experiment ?? {};
+    if (typeof e.name !== 'string' || !/^[a-z0-9-]{3,40}$/.test(e.name)) problems.push(`${where}: experiment.name must be a short slug like "wf-stage-a"`);
+    if (typeof e.arm !== 'string' || !/^[a-z0-9-]{2,30}$/.test(e.arm)) problems.push(`${where}: experiment.arm must be a short slug like "short" or "control"`);
+    if (!['test', 'control'].includes(e.role)) problems.push(`${where}: experiment.role must be "test" or "control"`);
+    if (e.role === 'test' && p.props?.layout === 'file' && e.arm !== p.props?.variant) problems.push(`${where}: experiment.arm must match the Whisper File's variant (${p.props?.variant})`);
+  }
   const pr2 = p.props ?? {};
   if (p.composition === 'SecretsFilm') {
     const e = pr2, CASTS = ['driver', 'neighbour', 'friend', 'teacher', 'boss', 'barista', 'coach', 'nurse', 'cousin', 'classmate', 'stranger'], HOME = ['mom', 'dad', 'grandma', 'grandpa', 'sister', 'brother', 'partner', 'roommate', 'friend', 'colleague', 'boss'], PLACES = ['city', 'holiday', 'work'], TONES = ['tender', 'funny', 'sad', 'creepy', 'twist', 'guilty'], REACTS = ['smile', 'laugh', 'cry', 'shock', 'stare'], BGS = ['bus', 'car', 'park', 'street', 'office', 'cafe', 'classroom', 'beach'], MOODS = ['calm', 'nervous', 'shy', 'sad', 'proud'];

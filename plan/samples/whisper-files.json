@@ -1,0 +1,72 @@
+[
+  {
+    "code": "ig-wf-01",
+    "account": "stories",
+    "format": "Whisper Files",
+    "content_type": "Story",
+    "composition": "TextReel",
+    "experiment": {"name": "wf-stage-a", "arm": "short", "role": "test"},
+    "props": {
+      "layout": "file",
+      "variant": "short",
+      "source": "dramatised",
+      "bg": "plain",
+      "title": "I've paid half my brother's rent for two years. He thinks his landlord is just kind.",
+      "pages": ["He lost his job and won't take a cent from me, so I called his landlord instead. Every month I send the difference. Last week my brother told me good people still exist."],
+      "turn": "Every month I send the difference.",
+      "ending": "Mr Pillay forwarded me his thank-you card. It's on my fridge.",
+      "cta": "-",
+      "seed": 301,
+      "music": {"mood": "tender", "ending": "resolve", "style": "old"}
+    },
+    "caption": "Dramatised story. Some kindness only works if nobody knows where it came from.\n\n#storytime #siblings #kindness"
+  },
+  {
+    "code": "ig-wf-02",
+    "account": "stories",
+    "format": "Whisper Files",
+    "content_type": "Story",
+    "composition": "TextReel",
+    "experiment": {"name": "wf-stage-a", "arm": "paged", "role": "test"},
+    "props": {
+      "layout": "file",
+      "variant": "paged",
+      "source": "dramatised",
+      "bg": "plain",
+      "title": "My best friend didn't come to my dad's funeral. Her sister posted her at a bar that night.",
+      "pages": [
+        "Fourteen years of friendship. The morning of the funeral she texted: \"I'm so sorry. I can't.\" That was it. No call, no flowers, nothing at the house afterwards.",
+        "That night her sister's story showed her in a booth with a drink in front of her. I watched it four times. I didn't call. I didn't text. I unfollowed her before the last guests left.",
+        "People still ask what happened between us. I say \"nothing\", because nothing is what she gave me. It's been eight months, and I still don't know if I want an answer."
+      ],
+      "turn": "That night her sister's story showed her in a booth with a drink in front of her.",
+      "ending": "I still have her jacket. I can't bring myself to post it back.",
+      "cta": "-",
+      "seed": 302,
+      "music": {"mood": "ache", "ending": "hang", "style": "old"}
+    },
+    "caption": "Dramatised story. Eight months of silence over one night.\n\n#storytime #friendship #grief"
+  },
+  {
+    "code": "ig-wf-03",
+    "account": "stories",
+    "format": "Whisper Files",
+    "content_type": "Story",
+    "composition": "TextReel",
+    "experiment": {"name": "wf-stage-a", "arm": "dense", "role": "test"},
+    "props": {
+      "layout": "file",
+      "variant": "dense",
+      "source": "dramatised",
+      "bg": "plain",
+      "title": "I found out my dad has been sending money to someone for twenty years.",
+      "pages": ["It started with a bank letter that came to our house by mistake. The same amount, every month, since before I was born, to a woman in another city. I said nothing for a week. Then I drove there. She opened the door and I knew straight away, because she has my dad's eyes. She's my age. She thought I'd come to shout at her. Instead we sat in her kitchen for three hours and compared childhoods, and found out we were at the same school sports day in 2009."],
+      "turn": "She opened the door and I knew straight away, because she has my dad's eyes.",
+      "ending": "My dad doesn't know we've met. We have lunch every second Saturday.",
+      "cta": "-",
+      "seed": 303,
+      "music": {"mood": "longing", "ending": "hang", "style": "old"}
+    },
+    "caption": "Dramatised story. Twenty years of the same bank transfer, and one wrong address.\n\n#storytime #family #secrets"
+  }
+]
