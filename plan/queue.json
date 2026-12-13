@@ -6208,6 +6208,58 @@
     "caption": "unsaid, no. 01.\n\nDramatised story.\n\n#mom #honesty #adulting #whispers"
   },
   {
+    "code": "igb-rate-12",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "Rate it 1-10",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "bg": "plain",
+      "seconds": 9,
+      "layout": "scale",
+      "kicker": "Honesty check",
+      "title": "How good are you at not texting them first?",
+      "cta": "Rate it 1 to 10",
+      "seed": 2,
+      "music": {
+        "mood": "longing",
+        "turn": "texting",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "not texting them first, even when you really want to. 1 = typing right now, 10 = phone in another room\n\n#nocontact #texting #situationship #selfrespect",
+    "ab": "sprint-prompt",
+    "remix_of": "igb-rate-05"
+  },
+  {
+    "code": "igb-rate-13",
+    "account": "brand",
+    "content_type": "Prompt",
+    "format": "Rate it 1-10",
+    "composition": "TextReel",
+    "seconds": 9,
+    "props": {
+      "bg": "plain",
+      "seconds": 9,
+      "layout": "scale",
+      "kicker": "Honesty check",
+      "title": "How good are you at saying no without explaining why?",
+      "cta": "Rate it 1 to 10",
+      "seed": 2,
+      "music": {
+        "mood": "bold",
+        "turn": "without",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "saying no without a three-paragraph explanation attached. 1 = sorry so sorry, 10 = no. full stop\n\n#boundaries #peoplepleaser #sayingno #selfgrowth",
+    "ab": "sprint-prompt",
+    "remix_of": "igb-rate-05"
+  },
+  {
     "code": "igb-rate-10",
     "account": "brand",
     "format": "Rate it 1-10",
