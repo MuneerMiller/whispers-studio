@@ -4554,6 +4554,358 @@
     "remix_of": "igb-rate-05"
   },
   {
+    "code": "ig-cen-04",
+    "account": "stories",
+    "format": "Redacted",
+    "content_type": "Dramatised story",
+    "composition": "CensorReel",
+    "seconds": 9,
+    "ab": "sprint-censor",
+    "props": {
+      "lines": [
+        "dear santa,",
+        "all i want this year",
+        "is for [him] to [text first].",
+        "just once.",
+        "[i already know he won't]."
+      ],
+      "seconds": 9,
+      "seed": 61,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "dear santa, one small thing on the list.\n\nDramatised story.\n\n#dearsanta #christmas #situationship #secrets"
+  },
+  {
+    "code": "ig-rct-04",
+    "account": "stories",
+    "format": "Receipt",
+    "content_type": "Dramatised story",
+    "composition": "ReceiptReel",
+    "seconds": 8,
+    "ab": "sprint-receipt",
+    "props": {
+      "store": "MY 2026, WRAPPED",
+      "when": "jan - dec 2026",
+      "items": [
+        {
+          "name": "hours on his story",
+          "cost": "38"
+        },
+        {
+          "name": "texts i deleted",
+          "cost": "112"
+        },
+        {
+          "name": "\"i'm fine\"s",
+          "cost": "all of them"
+        },
+        {
+          "name": "people i outgrew",
+          "cost": "3"
+        },
+        {
+          "name": "apologies owed",
+          "cost": "4"
+        },
+        {
+          "name": "top genre",
+          "cost": "overthinking"
+        }
+      ],
+      "total": "a little lighter",
+      "seconds": 8,
+      "seed": 62,
+      "music": {
+        "mood": "nostalgic",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "2026, itemised. a few line items i'd return.\n\nDramatised story.\n\n#2026wrapped #yearinreview #exes #receipt"
+  },
+  {
+    "code": "ig-notes-05",
+    "account": "stories",
+    "format": "Notes",
+    "content_type": "Dramatised story",
+    "composition": "NotesReel",
+    "ab": "sprint-notes",
+    "props": {
+      "title": "unsent, to his new girlfriend",
+      "lines": [
+        "he'll forget your birthday the first year.",
+        "don't take it personally. he forgot mine twice.",
+        "he hums when he's lying. listen for it.",
+        "one day he'll call you \"too much\".",
+        "you're not. i wasn't either."
+      ],
+      "question": "-",
+      "seed": 63,
+      "music": {
+        "mood": "bold",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "a warning, and an apology to myself.\n\nDramatised story.\n\n#exes #unsent #notesapp #healing"
+  },
+  {
+    "code": "ig-lst-04",
+    "account": "stories",
+    "format": "List",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "ab": "sprint-list",
+    "props": {
+      "layout": "list",
+      "bg": "plain",
+      "title": "i feel like i didn't do much this year…",
+      "items": [
+        "stopped texting first",
+        "left the group chat that hated me",
+        "blocked him. meant it this time",
+        "said no without a reason",
+        "cried in the car, then went in",
+        "ate lunch alone and liked it",
+        "stopped checking who viewed",
+        "deleted the photos. kept one",
+        "forgave my mom a little",
+        "slept before 2am (twice)",
+        "survived. that counts"
+      ],
+      "cta": "-",
+      "seconds": 9,
+      "seed": 203,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "quietly, it was a lot.\n\n#2026recap #healing #relatable #yearend"
+  },
+  {
+    "code": "ig-chat-10",
+    "account": "stories",
+    "format": "Text story",
+    "content_type": "Dramatised",
+    "composition": "ChatReel",
+    "ab": "sprint-chat",
+    "props": {
+      "hook": "My secret santa texted me before the office party",
+      "contact": "Work",
+      "messages": [
+        {
+          "from": "them",
+          "text": "ok i got you for secret santa"
+        },
+        {
+          "from": "me",
+          "text": "you're not supposed to tell me that"
+        },
+        {
+          "from": "them",
+          "text": "i know. i need help"
+        },
+        {
+          "from": "them",
+          "text": "what do you get someone you've liked for 2 years"
+        },
+        {
+          "from": "me",
+          "text": "omg WHO"
+        },
+        {
+          "from": "them",
+          "text": "…i said i got you"
+        },
+        {
+          "from": "me",
+          "text": "oh."
+        },
+        {
+          "from": "me",
+          "text": "socks. i like socks."
+        }
+      ],
+      "question": "-",
+      "seed": 64,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "turn_at": 20.01,
+        "style": "old"
+      }
+    },
+    "caption": "secret santa told me who they got, then told me why.\n\nDramatised story.\n\n#secretsanta #officecrush #storytime #textstory"
+  },
+  {
+    "code": "ig-search-06",
+    "account": "stories",
+    "format": "Search",
+    "content_type": "Prompt",
+    "composition": "SearchReel",
+    "ab": "sprint-search",
+    "props": {
+      "hook": "searches before the family christmas",
+      "query": "how to explain ",
+      "suggestions": [
+        "why i'm still single",
+        "why i'm not bringing him",
+        "the tattoo before dinner",
+        "a career change at 26"
+      ],
+      "question": "-",
+      "seed": 65,
+      "music": {
+        "mood": "awkward",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "four days until the questions start.\n\n#christmas #family #holidays #searchhistory"
+  },
+  {
+    "code": "ig-cen-05",
+    "account": "stories",
+    "format": "Redacted",
+    "content_type": "Dramatised story",
+    "composition": "CensorReel",
+    "seconds": 9,
+    "ab": "sprint-censor",
+    "props": {
+      "lines": [
+        "everyone my age is [getting engaged].",
+        "i'm still",
+        "[rereading a text from 2023]",
+        "[to see if he meant it]."
+      ],
+      "seconds": 9,
+      "seed": 66,
+      "music": {
+        "mood": "relatable",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "everyone my age, and then there's me.\n\nDramatised story.\n\n#everyonemyage #exes #overthinking #relatable"
+  },
+  {
+    "code": "ig-rct-05",
+    "account": "stories",
+    "format": "Receipt",
+    "content_type": "Dramatised story",
+    "composition": "ReceiptReel",
+    "seconds": 8,
+    "ab": "sprint-receipt",
+    "props": {
+      "store": "WHERE DID MY MONEY GO",
+      "when": "december 2026",
+      "items": [
+        {
+          "name": "gifts for \"friends\"",
+          "cost": "140"
+        },
+        {
+          "name": "the outfit for him",
+          "cost": "85"
+        },
+        {
+          "name": "taxis home at 2am",
+          "cost": "60"
+        },
+        {
+          "name": "a gym i never used",
+          "cost": "30"
+        },
+        {
+          "name": "his birthday dinner",
+          "cost": "72"
+        },
+        {
+          "name": "therapy",
+          "cost": "worth it"
+        }
+      ],
+      "total": "broke, but free",
+      "seconds": 8,
+      "seed": 67,
+      "music": {
+        "mood": "awkward",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "december bank statement, translated.\n\nDramatised story.\n\n#wheredidmymoneygo #december #broke #receipt"
+  },
+  {
+    "code": "ig-notes-06",
+    "account": "stories",
+    "format": "Notes",
+    "content_type": "Dramatised story",
+    "composition": "NotesReel",
+    "ab": "sprint-notes",
+    "props": {
+      "title": "things that are both true",
+      "lines": [
+        "i miss him.",
+        "i'm so glad it's over.",
+        "i'd say hi if i saw him.",
+        "i'd cross the street first.",
+        "these can coexist."
+      ],
+      "question": "-",
+      "seed": 68,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "both true, at the same time.\n\nDramatised story.\n\n#thesecancoexist #exes #healing #notesapp"
+  },
+  {
+    "code": "ig-lst-05",
+    "account": "stories",
+    "format": "List",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "ab": "sprint-list",
+    "props": {
+      "layout": "list",
+      "bg": "plain",
+      "title": "who's gonna tell my family about…",
+      "items": [
+        "the breakup in october",
+        "the job i \"love\"",
+        "the savings account (empty)",
+        "why i'm not drinking",
+        "the tattoo under my sleeve",
+        "the group chat about them",
+        "the \"roommate\" i live with",
+        "the course i dropped",
+        "my therapist's name",
+        "where i was last christmas",
+        "the car scratch (it was me)"
+      ],
+      "cta": "-",
+      "seconds": 9,
+      "seed": 204,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "christmas dinner is going to be a long one.\n\n#christmas #familydinner #secrets #relatable"
+  },
+  {
     "code": "ig-cen-01",
     "account": "stories",
     "format": "Redacted",
@@ -5247,6 +5599,328 @@
       }
     },
     "caption": "asking for a friend. the friend is me.\n\n#friendship #adulting #relatable #introvert"
+  },
+  {
+    "code": "igb-cen-04",
+    "account": "brand",
+    "format": "Redacted",
+    "content_type": "Dramatised story",
+    "composition": "CensorReel",
+    "seconds": 9,
+    "ab": "sprint-censor",
+    "props": {
+      "lines": [
+        "dear santa,",
+        "my dad asked for [nothing] again.",
+        "please bring him [a day off]",
+        "[and a call from me]."
+      ],
+      "seconds": 9,
+      "seed": 71,
+      "music": {
+        "mood": "tender",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "a list for my dad, sent to the north pole.\n\nDramatised story.\n\n#dearsanta #dad #family #christmas"
+  },
+  {
+    "code": "igb-rct-04",
+    "account": "brand",
+    "format": "Receipt",
+    "content_type": "Dramatised story",
+    "composition": "ReceiptReel",
+    "seconds": 8,
+    "ab": "sprint-receipt",
+    "props": {
+      "store": "MY 2026, WRAPPED",
+      "when": "receipt no. 2026",
+      "items": [
+        {
+          "name": "new friends",
+          "cost": "2"
+        },
+        {
+          "name": "old friends kept",
+          "cost": "5"
+        },
+        {
+          "name": "hard conversations",
+          "cost": "7"
+        },
+        {
+          "name": "times i asked for help",
+          "cost": "3"
+        },
+        {
+          "name": "nights i slept fine",
+          "cost": "more"
+        },
+        {
+          "name": "top genre",
+          "cost": "healing"
+        }
+      ],
+      "total": "proud, quietly",
+      "seconds": 8,
+      "seed": 72,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "my year, wrapped in small numbers.\n\nDramatised story.\n\n#2026wrapped #growth #yearinreview #receipt"
+  },
+  {
+    "code": "igb-notes-05",
+    "account": "brand",
+    "format": "Notes",
+    "content_type": "Dramatised story",
+    "composition": "NotesReel",
+    "ab": "sprint-notes",
+    "props": {
+      "title": "note to me, january 2026",
+      "lines": [
+        "you'll lose the job. it's fine.",
+        "you'll find out who stays. it's fewer.",
+        "you'll learn to cook one good meal.",
+        "you'll call grandma more.",
+        "you did do a lot this year."
+      ],
+      "question": "-",
+      "seed": 73,
+      "music": {
+        "mood": "nostalgic",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "a note to january me, from december me.\n\nDramatised story.\n\n#youngerme #2026 #growth #notesapp"
+  },
+  {
+    "code": "igb-lst-04",
+    "account": "brand",
+    "format": "List",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "ab": "sprint-list",
+    "props": {
+      "layout": "list",
+      "bg": "plain",
+      "title": "i feel like i haven't done much this year…",
+      "items": [
+        "learned my neighbour's name",
+        "called grandma every sunday",
+        "said sorry first, twice",
+        "kept one plant alive",
+        "rested without guilt (once)",
+        "made a friend after 25",
+        "stopped apologising for crying",
+        "read 4 books. finished 2",
+        "walked when i wanted to quit",
+        "let someone help me",
+        "went home more"
+      ],
+      "cta": "-",
+      "seconds": 9,
+      "seed": 205,
+      "music": {
+        "mood": "hopeful",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "quiet years count too.\n\n#yearend #smallwins #growth #relatable"
+  },
+  {
+    "code": "igb-search-04",
+    "account": "brand",
+    "format": "Search",
+    "content_type": "Prompt",
+    "composition": "SearchReel",
+    "ab": "sprint-search",
+    "props": {
+      "hook": "what i searched at 1am this december",
+      "query": "how to tell my mom ",
+      "suggestions": [
+        "i'm proud of her",
+        "i'm coming home",
+        "i'm sorry about last year",
+        "she was right"
+      ],
+      "question": "-",
+      "seed": 74,
+      "music": {
+        "mood": "tender",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "she was right, about most of it.\n\n#mom #family #december #searchhistory"
+  },
+  {
+    "code": "igb-cen-05",
+    "account": "brand",
+    "format": "Redacted",
+    "content_type": "Dramatised story",
+    "composition": "CensorReel",
+    "seconds": 9,
+    "ab": "sprint-censor",
+    "props": {
+      "lines": [
+        "everyone my age is [buying houses].",
+        "i bought [a plant]",
+        "and kept it [alive all year].",
+        "[that counts too]."
+      ],
+      "seconds": 9,
+      "seed": 75,
+      "music": {
+        "mood": "relatable",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "everyone's timeline looks different, and mine has a plant in it.\n\nDramatised story.\n\n#everyonemyage #adulting #smallwins #plants"
+  },
+  {
+    "code": "igb-rct-05",
+    "account": "brand",
+    "format": "Receipt",
+    "content_type": "Dramatised story",
+    "composition": "ReceiptReel",
+    "seconds": 8,
+    "ab": "sprint-receipt",
+    "props": {
+      "store": "WHERE MY MONEY WENT",
+      "when": "december 2026",
+      "items": [
+        {
+          "name": "train ticket home",
+          "cost": "42"
+        },
+        {
+          "name": "gran's biscuits",
+          "cost": "6"
+        },
+        {
+          "name": "coffee for a stranger",
+          "cost": "4"
+        },
+        {
+          "name": "card for my teacher",
+          "cost": "3"
+        },
+        {
+          "name": "dinner with old friends",
+          "cost": "55"
+        },
+        {
+          "name": "the call i finally made",
+          "cost": "free"
+        }
+      ],
+      "total": "worth every cent",
+      "seconds": 8,
+      "seed": 76,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "december spending, none of it regretted.\n\nDramatised story.\n\n#wheredidmymoneygo #december #kindness #receipt"
+  },
+  {
+    "code": "igb-notes-06",
+    "account": "brand",
+    "format": "Notes",
+    "content_type": "Dramatised story",
+    "composition": "NotesReel",
+    "ab": "sprint-notes",
+    "props": {
+      "title": "these can coexist",
+      "lines": [
+        "i miss who i was at 19.",
+        "i like who i am now.",
+        "i'm tired.",
+        "i'm proud.",
+        "both true. all of it."
+      ],
+      "question": "-",
+      "seed": 77,
+      "music": {
+        "mood": "nostalgic",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "tired and proud, both at once.\n\nDramatised story.\n\n#thesecancoexist #growth #nostalgia #notesapp"
+  },
+  {
+    "code": "igb-lst-05",
+    "account": "brand",
+    "format": "List",
+    "content_type": "Prompt",
+    "composition": "TextReel",
+    "seconds": 9,
+    "ab": "sprint-list",
+    "props": {
+      "layout": "list",
+      "bg": "plain",
+      "title": "things i'd tell my younger self:",
+      "items": [
+        "they were never cooler than you",
+        "your laugh isn't too loud",
+        "call grandpa back",
+        "that friend is worth keeping",
+        "the exam matters less than you",
+        "don't wait to be asked to dance",
+        "sleep is not a weakness",
+        "mum is doing her best",
+        "say yes to the trip",
+        "the right people stay",
+        "you'll be okay. more than okay"
+      ],
+      "cta": "-",
+      "seconds": 9,
+      "seed": 206,
+      "music": {
+        "mood": "tender",
+        "ending": "resolve",
+        "style": "old"
+      }
+    },
+    "caption": "for anyone who needed it at fourteen.\n\n#youngerself #growth #advice #relatable"
+  },
+  {
+    "code": "igb-search-05",
+    "account": "brand",
+    "format": "Search",
+    "content_type": "Prompt",
+    "composition": "SearchReel",
+    "ab": "sprint-search",
+    "props": {
+      "hook": "searches i made before the holidays",
+      "query": "gifts for someone ",
+      "suggestions": [
+        "who lost their mum",
+        "who's lonely this year",
+        "who never asks for anything",
+        "i miss already"
+      ],
+      "question": "-",
+      "seed": 78,
+      "music": {
+        "mood": "longing",
+        "ending": "hang",
+        "style": "old"
+      }
+    },
+    "caption": "the hardest gifts to pick are the ones that matter.\n\n#christmas #gifts #kindness #holidays"
   },
   {
     "code": "igb-cen-01",
