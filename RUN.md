@@ -2,6 +2,12 @@
 
 Each run starts on a fresh machine and follows this file from top to bottom. CLAUDE.md's rules apply throughout. Never print, log or commit a key value.
 
+## ⛔ POSTING PAUSED (Muneer, 15 Dec 2026, 23:43: "Let's pause all posting. Let's figure out where we want the content to go first")
+Until Muneer says to resume (and this block is removed):
+- **Don't post anything** on either account: skip step 3 (post) and 3c (remix) entirely, and don't call render.mjs, publish.mjs or phone-job.mjs.
+- **Don't write or refill posts** (skip step 4) and don't touch `plan/queue.json`.
+- **Do keep:** step 1 (setup and checks), step 2 (the 07:40 metrics refresh) and step 3b (reply to comments, including the SADAG line and the URGENT flag for anyone at risk). Report "posting paused" in each run's summary.
+
 ## 1. Setup and checks
 1. `python3 -m pip install --break-system-packages -q -r audio/requirements.txt`, then `cd remotion && npm ci && cd ..`.
 2. `node scripts/check.mjs`. If anything says FAIL, stop and report which check failed (variable names only).
