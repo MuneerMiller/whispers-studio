@@ -157,7 +157,36 @@ try { execFileSync('python3', ['-c', 'import numpy, scipy, soundfile'], { stdio:
 catch { execFileSync('python3', ['-m', 'pip', 'install', '--break-system-packages', '-q', '-r', 'audio/requirements.txt'], { stdio: 'inherit' }); }
 // A score written for this quote (props.music: mood, turn, ending), timed to the words fading in. Voiced posts keep mixgen.
 // 6 Dec test: props.music.style "old" plays the 28-30 Nov bed (mixgen), the best numbers so far
-if (P.music && !voice && P.music.style !== 'old' && process.env.MUSIC !== 'old') {
+// Series episodes (15 Dec, Muneer: "what is that mundane music? remove that and add better music"): a score written
+// around this video's twist: it builds through the setup, goes silent just before the twist and hits on it.
+const STORY = ['ThreadReel', 'SceneReel'];
+if (STORY.includes(post.composition)) {
+  let twistAt = null;
+  const tw = String(post.twist ?? '').trim();
+  if (post.composition === 'ThreadReel') {
+    const { threadTiming } = await import('../remotion/src/thread-timing.mjs');
+    const { tl } = threadTiming(P); const i = (P.items ?? []).findIndex((it) => tw && String(it.text ?? it.draft ?? '').includes(tw));
+    if (i >= 0) twistAt = tl[i].at ?? tl[i].typeStart;
+  } else {
+    const { sceneTiming } = await import('../remotion/src/scene-timing.mjs');
+    const { tl } = sceneTiming(P); const txt = (b) => [b.caption, b.phone?.text, b.split?.a, b.split?.b, b.sides?.a?.caption, b.sides?.b?.caption].filter(Boolean).join(' ');
+    const i = (P.beats ?? []).findIndex((b) => tw && txt(b).includes(tw));
+    if (i >= 0) twistAt = tl[i].at + (P.beats[i].phone ? 0.3 : 0);
+  }
+  const DEFAULT_MOOD = { 'Wrong Chat': 'comedy', 'The Group Chat': 'comedy', Unsent: 'tender', 'Your Move': 'suspense', 'Two Sides': 'suspense', Aftermath: 'suspense', 'The Building': 'tender', 'Small Mercies': 'tender' };
+  const spec = path.join('work', `${code}.music.json`);
+  fs.writeFileSync(spec, JSON.stringify({ seconds, twist_at: twistAt, mood: P.music?.mood ?? DEFAULT_MOOD[post.series] ?? 'suspense', seed: P.seed ?? 1 }));
+  execFileSync('node', ['audio/story_score.js', spec, audioPath], { stdio: 'inherit' });
+  fs.rmSync(spec, { force: true });
+  // a voiced episode: the music dips under the voice
+  if (voice?.vo) {
+    const tmp = audioPath.replace(/\.wav$/, '.mix.wav');
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', audioPath, '-i', voice.vo, '-filter_complex',
+      '[1:a]aresample=48000,asplit=2[vo][key];[0:a][key]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[bed];[bed][vo]amix=inputs=2:normalize=0:weights=0.8 1.25,loudnorm=I=-15:TP=-1.5[out]',
+      '-map', '[out]', '-ar', '48000', '-ac', '2', tmp]);
+    fs.renameSync(tmp, audioPath);
+  }
+} else if (P.music && !voice && P.music.style !== 'old' && process.env.MUSIC !== 'old') {
   // Default since 1 Dec: the held, slowed "wash" sound (audio/wash_score.js), in two versions on trial for a week:
   // props.music.style "wash" or "wash-piano". "solo" keeps the 30 Nov solo piano/guitar (audio/quote_score.js).
   const style = process.env.MUSIC || P.music.style || 'wash';
@@ -167,7 +196,15 @@ if (P.music && !voice && P.music.style !== 'old' && process.env.MUSIC !== 'old')
   const scorer = style === 'solo' ? 'audio/quote_score.js' : 'audio/wash_score.js';
   execFileSync('node', [scorer, spec, audioPath], { stdio: 'inherit' });
   fs.rmSync(spec, { force: true });
-} else execFileSync('python3', ['audio/mixgen.py', voice ? voice.vo : 'none', audioPath, String(seconds), String(post.props?.seed ?? 1)], { stdio: 'inherit' });
+} else if (!voice) {
+  // 15 Dec (Muneer: "what is that mundane music? remove that"): the looping electric-piano bed (mixgen "old") is retired.
+  // Every other post gets a story score in the mood of its music tag, landing its hit where the post turns.
+  const MOOD = { uneasy: 'suspense', bold: 'suspense', awkward: 'comedy', relatable: 'comedy', tender: 'tender', ache: 'tender', lonely: 'tender', nostalgic: 'tender', hopeful: 'tender', longing: 'tender' };
+  const spec = path.join('work', `${code}.music.json`);
+  fs.writeFileSync(spec, JSON.stringify({ seconds, twist_at: P.music?.turn_at ?? Math.max(2, seconds * 0.7), mood: MOOD[P.music?.mood] ?? 'tender', seed: P.seed ?? 1 }));
+  execFileSync('node', ['audio/story_score.js', spec, audioPath], { stdio: 'inherit' });
+  fs.rmSync(spec, { force: true });
+} else execFileSync('python3', ['audio/mixgen.py', voice.vo, audioPath, String(seconds), String(post.props?.seed ?? 1)], { stdio: 'inherit' });
 // Scene reels: a whoosh on a change of place, a pop for a phone, a boom on a shock, ticks for a countdown.
 if (post.composition === 'SceneReel') {
   const { sceneTiming } = await import('../remotion/src/scene-timing.mjs');

@@ -85,6 +85,7 @@ for (const p of q) {
     const pr = p.props ?? {};
     if (!SERIES[p.composition].includes(p.series)) problems.push(`${where}: series must be one of ${SERIES[p.composition]}`);
     if (p.format !== p.series) problems.push(`${where}: format must equal the series name (the readout groups by format)`);
+    if (!['suspense', 'comedy', 'tender', 'eerie'].includes(pr.music?.mood)) problems.push(`${where}: props.music.mood must be suspense, comedy, tender or eerie (the story score; the old looping bed is gone)`);
     if (typeof p.send_to !== 'string' || p.send_to.trim().length < 8 || p.send_to.length > 90) problems.push(`${where}: send_to must name who a viewer would send this to and why (8-90 characters); if nobody comes to mind, don't post it`);
     if (p.composition === 'ThreadReel') {
       const items = pr.items ?? [];

@@ -51,7 +51,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "comedy"
    },
    "seed": 31,
    "sub": "landlord",
@@ -122,7 +122,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "comedy"
    },
    "seed": 15,
    "cast": {
@@ -334,7 +334,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "suspense"
    },
    "seed": 43
   },
@@ -406,7 +406,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "comedy"
    },
    "seed": 32,
    "time": "18:40"
@@ -578,7 +578,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "suspense"
    },
    "seed": 12
   },
@@ -651,7 +651,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "comedy"
    },
    "seed": 16,
    "cast": {
@@ -847,7 +847,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "suspense"
    },
    "seed": 44
   },
@@ -919,7 +919,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "suspense"
    },
    "seed": 33,
    "time": "21:03"
@@ -1047,7 +1047,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "suspense"
    },
    "seed": 44,
    "voice": true
@@ -1150,7 +1150,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "comedy"
    },
    "seed": 17,
    "cast": {
@@ -1225,7 +1225,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "suspense"
    },
    "seed": 34,
    "time": "22:17"
@@ -1421,7 +1421,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "suspense"
    },
    "seed": 45
   },
@@ -1556,7 +1556,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "suspense"
    },
    "seed": 45
   },
@@ -1633,7 +1633,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "comedy"
    },
    "seed": 18,
    "cast": {
@@ -1708,7 +1708,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "comedy"
    },
    "seed": 35,
    "time": "20:55"
@@ -1866,7 +1866,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "suspense"
    },
    "seed": 13
   },
@@ -1968,7 +1968,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "comedy"
    },
    "seed": 19,
    "cast": {
@@ -2102,7 +2102,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "suspense"
    },
    "seed": 46,
    "voice": true
@@ -2264,7 +2264,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "suspense"
    },
    "seed": 46
   },
@@ -2365,7 +2365,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "suspense"
    },
    "seed": 36,
    "time": "16:22"
@@ -2438,7 +2438,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 37,
    "time": "00:41"
@@ -2501,7 +2501,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 41,
    "time": "21:40"
@@ -2677,7 +2677,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 38
   },
@@ -2830,7 +2830,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 23
   },
@@ -2894,7 +2894,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 42,
    "time": "19:12"
@@ -3106,7 +3106,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 39
   },
@@ -3170,7 +3170,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 43,
    "time": "13:05"
@@ -3315,7 +3315,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "eerie"
    },
    "seed": 24
   },
@@ -3484,7 +3484,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 40
   },
@@ -3551,7 +3551,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 44,
    "time": "23:51"
@@ -3710,7 +3710,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 25
   },
@@ -3849,7 +3849,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 41
   },
@@ -3972,7 +3972,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 45,
    "time": "18:20"
@@ -4128,7 +4128,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 26
   },
@@ -4274,7 +4274,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 42
   },
@@ -4397,7 +4397,7 @@
     }
    ],
    "music": {
-    "style": "old"
+    "mood": "tender"
    },
    "seed": 46,
    "time": "07:15"

@@ -37,7 +37,7 @@ export const sceneTiming = (props) => {
     // no swish on a change of scene (Muneer, 15 Dec): the cut itself is enough
     if (b.set) lastSet = b.set;
     if (b.phone) cues.push({ t: at + 0.3, kind: 'pop' });
-    if (b.shake || b.flash) cues.push({ t: at + 0.02, kind: 'boom' });
+    // shocks get their hit from the story score (audio/story_score.js), not a sound effect on top
     if (b.split) cues.push({ t: at + 0.6, kind: 'ding' });
   });
   // the countdown ticks once a second from the beat where it starts
