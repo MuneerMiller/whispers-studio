@@ -2,6 +2,8 @@
 // (another file, e.g. plan/samples/whisper-files.json, can be checked the same way)
 import fs from 'node:fs';
 import { fileTiming, countWords, VARIANTS, MAX_WPS } from '../remotion/src/file-timing.mjs';
+import { threadTiming } from '../remotion/src/thread-timing.mjs';
+import { sceneTiming } from '../remotion/src/scene-timing.mjs';
 const q = JSON.parse(fs.readFileSync(process.argv[2] ?? 'plan/queue.json', 'utf8'));
 const LAYOUTS = ['question', 'finish', 'choice', 'rank', 'flag', 'scale', 'whisper', 'list', 'file'];
 // codes already on Instagram (rules added later don't apply to them)
@@ -75,7 +77,70 @@ for (const p of q) {
     if (!/dramatised story/i.test(p.caption ?? '')) problems.push(`${where}: chat stories must say "Dramatised story" in the caption`);
     if (/\p{Extended_Pictographic}/u.test(JSON.stringify(pr))) problems.push(`${where}: no emoji inside the video text (they don't render); use them in the caption only`);
   }
-  const FICTION = ['ChatReel', 'NotesReel', 'TwistReel', 'VoiceStory', 'SecretsFilm', 'StoryFilm', 'SaidReel', 'LockReel', 'CensorReel', 'ReceiptReel'];
+  // Series test (Muneer, 15 Dec: "do everything"): ThreadReel (Wrong Chat, The Group Chat, Unsent) and SceneReel
+  // (Your Move, Two Sides, Aftermath, The Building, Small Mercies). Every episode is a complete story that a stranger
+  // could follow, opens mid-situation and names who a viewer would send it to (the study's strongest pattern).
+  const SERIES = { ThreadReel: ['Wrong Chat', 'The Group Chat', 'Unsent'], SceneReel: ['Your Move', 'Two Sides', 'Aftermath', 'The Building', 'Small Mercies'] };
+  if (SERIES[p.composition]) {
+    const pr = p.props ?? {};
+    if (!SERIES[p.composition].includes(p.series)) problems.push(`${where}: series must be one of ${SERIES[p.composition]}`);
+    if (p.format !== p.series) problems.push(`${where}: format must equal the series name (the readout groups by format)`);
+    if (typeof p.send_to !== 'string' || p.send_to.trim().length < 8 || p.send_to.length > 90) problems.push(`${where}: send_to must name who a viewer would send this to and why (8-90 characters); if nobody comes to mind, don't post it`);
+    if (p.composition === 'ThreadReel') {
+      const items = pr.items ?? [];
+      if (!['dm', 'group', 'unsent'].includes(pr.mode)) problems.push(`${where}: mode must be dm, group or unsent`);
+      if (!pr.contact || pr.contact.length > 26) problems.push(`${where}: contact missing or over 26 characters`);
+      if (items.length < 4 || items.length > 16) problems.push(`${where}: 4-16 items`);
+      items.forEach((it, i) => {
+        if (it.system != null && (typeof it.system !== 'string' || it.system.length > 30)) problems.push(`${where} item ${i + 1}: system line up to 30 characters`);
+        else if (it.draft != null && (typeof it.draft !== 'string' || !it.draft.trim() || it.draft.length > 70)) problems.push(`${where} item ${i + 1}: draft up to 70 characters`);
+        else if (it.system == null && it.draft == null && (!it.text || it.text.length > 120 || !it.from)) problems.push(`${where} item ${i + 1}: a message needs from and text (up to 120 characters)`);
+        if (pr.mode === 'group' && it.from && it.from !== 'me' && !(pr.cast ?? {})[it.from]) problems.push(`${where} item ${i + 1}: "${it.from}" is not in the cast`);
+      });
+      if (pr.mode === 'unsent' && !items.some((it) => it.draft != null)) problems.push(`${where}: unsent needs at least one draft`);
+      if (pr.mode === 'group' && Object.keys(pr.cast ?? {}).length < 3) problems.push(`${where}: a group chat needs a cast of 3+ with colours`);
+    }
+    if (p.composition === 'SceneReel') {
+      const B = pr.beats ?? [], SETS = ['cafe', 'bedroom', 'driveway', 'dinner', 'hall', 'train', 'office', 'flat', 'building', 'street'];
+      if (B.length < 3 || B.length > 10) problems.push(`${where}: 3-10 beats`);
+      if (!B[0]?.caption && !B[0]?.sides) problems.push(`${where}: the first beat needs a caption (the hook on frame 0)`);
+      if (!B[0]?.set && !B[0]?.sides) problems.push(`${where}: the first beat needs a set`);
+      B.forEach((b, i) => {
+        const at = `${where} beat ${i + 1}`;
+        if (b.caption && b.caption.length > 110) problems.push(`${at}: caption over 110 characters`);
+        if (b.set && !SETS.includes(b.set)) problems.push(`${at}: set must be one of ${SETS}`);
+        for (const id of b.people ?? []) if (!(pr.cast ?? {})[id]) problems.push(`${at}: "${id}" is not in the cast`);
+        if ((b.people ?? []).length > 3) problems.push(`${at}: at most 3 people in a shot`);
+        const THINGS = ['cake', 'cake-floor', 'envelope', 'ringbox', 'snow', 'shovel', 'bread', 'letters'];
+        if ((b.things ?? []).some((x) => !THINGS.includes(x))) problems.push(`${at}: things must be from ${THINGS}`);
+        if (b.split && (!b.split.a || !b.split.b || b.split.a.length > 44 || b.split.b.length > 44)) problems.push(`${at}: split needs a and b, each up to 44 characters`);
+        if (b.phone?.kind === 'notify' && (!b.phone.text || b.phone.text.length > 80)) problems.push(`${at}: notification text up to 80 characters`);
+        if (b.sides) for (const k of ['a', 'b']) { const pn = b.sides[k] ?? {}; if (!SETS.includes(pn.set)) problems.push(`${at}: side ${k} needs a set`); if (pn.caption && pn.caption.length > 90) problems.push(`${at}: side ${k} caption over 90 characters`); }
+      });
+      if (p.series === 'Your Move' && !B.at(-1)?.split) problems.push(`${where}: Your Move ends on a two-way choice (split)`);
+      if (sceneTiming(pr).end > 60) problems.push(`${where}: runs over 60 seconds`);
+      if (pr.voice && p.series !== 'Your Move') problems.push(`${where}: a voice is only tested on Your Move (the voiced vs text-only arm)`);
+    }
+  }
+  // Mega twists (Muneer, 15 Dec: "huuuuuuge twists and unexpected events"): every series episode quotes its twist,
+  // and the twist must land in the second half, after the setup, so the viewer has to stay for it.
+  if (SERIES[p.composition]) {
+    const pr = p.props ?? {}, tw = String(p.twist ?? '').trim();
+    if (tw.length < 8) problems.push(`${where}: twist missing: quote the line where the story turns into something nobody saw coming`);
+    else if (p.composition === 'ThreadReel') {
+      const { tl, end } = threadTiming(pr);
+      const i = (pr.items ?? []).findIndex((it) => String(it.text ?? it.draft ?? it.system ?? '').includes(tw));
+      if (i < 0) problems.push(`${where}: twist must be quoted exactly from one message`);
+      else if ((tl[i].at ?? tl[i].typeStart ?? 0) < end * 0.5) problems.push(`${where}: the twist lands too early (before the halfway point); build up to it`);
+    } else {
+      const { tl, end } = sceneTiming(pr);
+      const txt = (b) => [b.caption, b.phone?.text, b.split?.a, b.split?.b, b.sides?.a?.caption, b.sides?.b?.caption].filter(Boolean).join(' ');
+      const i = (pr.beats ?? []).findIndex((b) => txt(b).includes(tw));
+      if (i < 0) problems.push(`${where}: twist must be quoted exactly from a caption, a notification or a panel`);
+      else if (tl[i].at < end * 0.35) problems.push(`${where}: the twist lands too early (in the first third); build up to it`);
+    }
+  }
+  const FICTION = ['ThreadReel', 'SceneReel', 'ChatReel', 'NotesReel', 'TwistReel', 'VoiceStory', 'SecretsFilm', 'StoryFilm', 'SaidReel', 'LockReel', 'CensorReel', 'ReceiptReel'];
   const storyLayout = ['whisper', 'file'].includes(p.props?.layout);
   if ((FICTION.includes(p.composition) || p.props?.tag || storyLayout) && !/dramatised story/i.test(p.caption ?? '')) problems.push(`${where}: fiction formats must say "Dramatised story." in the caption`);
   if (!FICTION.includes(p.composition) && !p.props?.tag && !storyLayout && /dramatised/i.test(p.caption ?? '')) problems.push(`${where}: only chat stories are dramatised; prompt posts must not invent stories`);

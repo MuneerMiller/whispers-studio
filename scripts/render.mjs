@@ -123,6 +123,30 @@ if (post.composition === 'TextReel' && P.layout === 'file') {
   const { fileTiming } = await import('../remotion/src/file-timing.mjs');
   lengths.TextReel = () => fileTiming(P).end;
 }
+if (post.composition === 'SceneReel') {
+  const { sceneSeconds, sceneTiming, beatLength } = await import('../remotion/src/scene-timing.mjs');
+  // Voiced scene reels (props.voice: true, the voice arm of the Your Move test): each beat's caption is spoken
+  // during its own beat (free local Kokoro voice). A beat lasts long enough to read AND to hear it.
+  if (P.voice) {
+    try { execFileSync('python3', ['-c', 'import kokoro_onnx'], { stdio: 'ignore' }); }
+    catch { execFileSync('python3', ['-m', 'pip', 'install', '--break-system-packages', '-q', '-r', 'audio/requirements.txt'], { stdio: 'inherit' }); }
+    const said = (b) => [b.caption, ...(b.sides ? ['a', 'b'].filter((k) => b.sides.active === k || b.sides.active === 'both').map((k) => b.sides[k]?.caption) : [])].filter(Boolean).join(' ');
+    const spec = path.join('work', `${code}.story.txt`), vo = path.join('work', `${code}.vo.wav`), meta = path.join('work', `${code}.words.json`);
+    fs.writeFileSync(spec, JSON.stringify({ texts: P.beats.map(said), starts: null, voice: P.voiceName }));
+    execFileSync('python3', ['audio/tts_beats.py', spec, vo, meta], { stdio: 'inherit' });
+    const { durs } = JSON.parse(fs.readFileSync(meta, 'utf8'));
+    P.beats.forEach((b, i) => { if (durs[i]) b.dur = Math.max(beatLength(b), durs[i] + 0.7); });
+    const st = sceneTiming(P);
+    fs.writeFileSync(spec, JSON.stringify({ texts: P.beats.map(said), starts: st.tl.map((e) => e.at), total: st.end, voice: P.voiceName }));
+    execFileSync('python3', ['audio/tts_beats.py', spec, vo, meta], { stdio: 'inherit' });
+    voice = { vo, duration: st.end, textOnly: true };
+  }
+  lengths.SceneReel = () => sceneSeconds(P);
+}
+if (post.composition === 'ThreadReel') {
+  const { threadSeconds } = await import('../remotion/src/thread-timing.mjs');
+  lengths.ThreadReel = () => threadSeconds(P);
+}
 if (post.composition === 'StoryboardReel') {
   const { totalSeconds } = await import('../remotion/src/storyboard-timing.mjs');
   lengths.StoryboardReel = () => totalSeconds(P.scenes);
@@ -144,6 +168,22 @@ if (P.music && !voice && P.music.style !== 'old' && process.env.MUSIC !== 'old')
   execFileSync('node', [scorer, spec, audioPath], { stdio: 'inherit' });
   fs.rmSync(spec, { force: true });
 } else execFileSync('python3', ['audio/mixgen.py', voice ? voice.vo : 'none', audioPath, String(seconds), String(post.props?.seed ?? 1)], { stdio: 'inherit' });
+// Scene reels: a whoosh on a change of place, a pop for a phone, a boom on a shock, ticks for a countdown.
+if (post.composition === 'SceneReel') {
+  const { sceneTiming } = await import('../remotion/src/scene-timing.mjs');
+  const cuesFile = path.join('work', `${code}.cues.json`);
+  fs.writeFileSync(cuesFile, JSON.stringify(sceneTiming(P).cues));
+  execFileSync('python3', ['audio/sfx.py', audioPath, cuesFile, audioPath], { stdio: 'inherit' });
+  fs.rmSync(cuesFile);
+}
+// Chat threads: a soft pop for every message and key taps while a draft is typed or deleted.
+if (post.composition === 'ThreadReel') {
+  const { threadTiming } = await import('../remotion/src/thread-timing.mjs');
+  const cuesFile = path.join('work', `${code}.cues.json`);
+  fs.writeFileSync(cuesFile, JSON.stringify(threadTiming(P).cues));
+  execFileSync('python3', ['audio/sfx.py', audioPath, cuesFile, audioPath], { stdio: 'inherit' });
+  fs.rmSync(cuesFile);
+}
 // Storyboards get sound effects on every cut and hit, timed from the same timeline the picture uses.
 if (post.composition === 'StoryboardReel') {
   const { soundCues } = await import('../remotion/src/storyboard-timing.mjs');
@@ -165,6 +205,6 @@ try {
 }
 fs.writeFileSync(path.join('work', `${code}.txt`), post.caption);
 // Cover frame: when everything is on screen (just after the call to action appears), unless the plan says otherwise.
-const cover = post.cover_seconds ?? (P.layout === 'file' ? 1 : Math.max(1, seconds - 1.5)); // a Whisper File's cover is its hook, not its ending
+const cover = post.cover_seconds ?? (P.layout === 'file' || ['ThreadReel', 'SceneReel'].includes(post.composition) ? 1 : Math.max(1, seconds - 1.5)); // a Whisper File's cover is its hook, not its ending
 fs.writeFileSync(path.join('work', `${code}.cover`), String(Math.round(cover * 1000)));
 console.log(`rendered work/${code}.mp4`);

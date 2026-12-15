@@ -1,0 +1,782 @@
+[
+ {
+  "code": "ig-wc-s1",
+  "account": "stories",
+  "format": "Wrong Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "series": "Wrong Chat",
+  "props": {
+   "mode": "dm",
+   "contact": "Mr Petersen",
+   "sub": "landlord",
+   "time": "09:12",
+   "seed": 4,
+   "music": {
+    "style": "old"
+   },
+   "items": [
+    {
+     "from": "them",
+     "text": "Morning. Quick one about the flat."
+    },
+    {
+     "from": "them",
+     "text": "The neighbours say there was noise from yours at 2am."
+    },
+    {
+     "from": "me",
+     "text": "that's weird, i wasn't home last night"
+    },
+    {
+     "from": "them",
+     "text": "Ok. Just checking."
+    },
+    {
+     "from": "me",
+     "text": "babe the landlord knows 😭 we need to be quieter",
+     "pause": 0.6
+    },
+    {
+     "from": "me",
+     "text": "WAIT"
+    },
+    {
+     "from": "me",
+     "text": "wrong chat. please ignore that"
+    },
+    {
+     "from": "them",
+     "text": "Noted. You weren't home.",
+     "typing": 2.4
+    },
+    {
+     "from": "them",
+     "text": "Also, the number you call babe is my wife's.",
+     "typing": 1.6
+    }
+   ]
+  },
+  "caption": "Dramatised story. Some messages go to the wrong chat. Some go to exactly the wrong one.\n\n#textstory #wrongchat #landlord #storytime"
+ },
+ {
+  "code": "igb-un-s1",
+  "account": "brand",
+  "format": "Unsent",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "series": "Unsent",
+  "props": {
+   "mode": "unsent",
+   "contact": "Dad",
+   "time": "21:40",
+   "seed": 7,
+   "music": {
+    "style": "old"
+   },
+   "items": [
+    {
+     "system": "15 March 2024"
+    },
+    {
+     "from": "them",
+     "text": "Happy birthday son. Proud of you."
+    },
+    {
+     "system": "Today 21:40",
+     "pause": 0.4
+    },
+    {
+     "draft": "I got the job"
+    },
+    {
+     "draft": "can we talk"
+    },
+    {
+     "draft": "I'm sorry about what I said at mum's funeral",
+     "hold": 2.2
+    },
+    {
+     "draft": "happy birthday",
+     "send": true
+    },
+    {
+     "from": "them",
+     "text": "I could see you typing for 20 minutes.",
+     "typing": 2.2
+    },
+    {
+     "from": "them",
+     "text": "Send the other one.",
+     "typing": 1.2
+    }
+   ]
+  },
+  "caption": "Dramatised story. Twenty minutes of typing, two words sent, and a dad who saw all of it.\n\n#unsent #dad #textstory #shortstory"
+ },
+ {
+  "code": "ig-ym-s1",
+  "account": "stories",
+  "format": "Your Move",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "series": "Your Move",
+  "props": {
+   "seed": 5,
+   "music": {
+    "style": "old"
+   },
+   "cast": {
+    "you": {
+     "skin": "#c68863",
+     "hair": "#2a1a12",
+     "hairStyle": "short",
+     "top": "#1f2a44"
+    },
+    "groom": {
+     "skin": "#e0b48a",
+     "hair": "#4a3020",
+     "hairStyle": "short",
+     "top": "#2b2b2b"
+    },
+    "bride": {
+     "skin": "#8d5a3b",
+     "hair": "#1a1110",
+     "hairStyle": "long",
+     "top": "#fffaf3"
+    },
+    "sister": {
+     "skin": "#9a6544",
+     "hair": "#2b1a12",
+     "hairStyle": "bun",
+     "top": "#e8b4b8"
+    }
+   },
+   "beats": [
+    {
+     "caption": "You're the best man. The groom just handed you his phone to hold.",
+     "set": "hall",
+     "people": [
+      "groom",
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "phone": true,
+       "emotion": "happy"
+      },
+      "groom": {
+       "emotion": "happy",
+       "look": "right"
+      }
+     },
+     "cam": {
+      "x": 0,
+      "y": 0,
+      "zoom": 1.05
+     }
+    },
+    {
+     "caption": "It lights up.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "phone": true,
+       "emotion": "shocked",
+       "look": "down"
+      }
+     },
+     "phone": {
+      "kind": "notify",
+      "from": "Nadia",
+      "text": "last night was a mistake. please don't tell her"
+     },
+     "cam": {
+      "x": 0,
+      "y": 60,
+      "zoom": 1.5
+     }
+    },
+    {
+     "caption": "Nadia is the bride's sister.",
+     "people": [
+      "bride",
+      "sister"
+     ],
+     "acts": {
+      "bride": {
+       "emotion": "happy",
+       "look": "right"
+      },
+      "sister": {
+       "emotion": "guilty",
+       "look": "down"
+      }
+     },
+     "cam": {
+      "x": 0,
+      "y": 0,
+      "zoom": 1.1
+     }
+    },
+    {
+     "caption": "Then another one.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "phone": true,
+       "emotion": "shocked",
+       "sweat": true
+      }
+     },
+     "phone": {
+      "kind": "notify",
+      "from": "Nadia",
+      "text": "I'll tell her myself after the honeymoon"
+     },
+     "cam": {
+      "x": 0,
+      "y": 60,
+      "zoom": 1.5
+     }
+    },
+    {
+     "caption": "The bride is your cousin. The MC just called your name.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "emotion": "sad",
+       "sweat": true,
+       "phone": false
+      }
+     },
+     "timer": {
+      "from": 30
+     },
+     "shake": true,
+     "cam": {
+      "x": 0,
+      "y": 40,
+      "zoom": 1.3
+     },
+     "camTo": {
+      "x": 0,
+      "y": 60,
+      "zoom": 1.7
+     }
+    },
+    {
+     "caption": "Everyone is looking at you.",
+     "people": [
+      "groom",
+      "you",
+      "bride"
+     ],
+     "acts": {
+      "groom": {
+       "emotion": "happy",
+       "look": "right"
+      },
+      "bride": {
+       "emotion": "happy",
+       "look": "left"
+      }
+     },
+     "cam": {
+      "x": 0,
+      "y": 0,
+      "zoom": 1
+     }
+    },
+    {
+     "split": {
+      "a": "Read the speech you wrote.",
+      "b": "Read her messages out loud."
+     }
+    }
+   ]
+  },
+  "caption": "Dramatised story. One microphone, thirty seconds, and two messages nobody else in the room has seen.\n\n#yourmove #wedding #dilemma #storytime"
+ },
+ {
+  "code": "igb-bld-s1",
+  "account": "brand",
+  "format": "The Building",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "series": "The Building",
+  "props": {
+   "seed": 9,
+   "music": {
+    "style": "old"
+   },
+   "cast": {
+    "old": {
+     "skin": "#d9a77f",
+     "hair": "#cfcfcf",
+     "hairStyle": "short",
+     "top": "#6b4f3a",
+     "grey": true,
+     "beard": true
+    },
+    "nurse": {
+     "skin": "#7a4a2e",
+     "hair": "#1a1110",
+     "hairStyle": "bun",
+     "top": "#5fa8a0"
+    }
+   },
+   "beats": [
+    {
+     "caption": "Flat 3B sets the table for two every night. He lives alone.",
+     "set": "building",
+     "lit": [
+      "3B"
+     ],
+     "dur": 4.2,
+     "window": "3B",
+     "windowZoom": [
+      1,
+      2.4
+     ]
+    },
+    {
+     "caption": "Two plates. Two forks. Nine o'clock, every night.",
+     "set": "flat",
+     "people": [
+      "old"
+     ],
+     "clock": "21:00",
+     "acts": {
+      "old": {
+       "look": "down"
+      }
+     }
+    },
+    {
+     "caption": "The neighbours think he's waiting for his late wife.",
+     "set": "building",
+     "lit": [
+      "3B",
+      "4A"
+     ],
+     "window": "4A",
+     "windowZoom": [
+      2.0,
+      2.6
+     ]
+    },
+    {
+     "caption": "At 21:05, someone knocks.",
+     "set": "flat",
+     "people": [
+      "old"
+     ],
+     "clock": "21:05",
+     "acts": {
+      "old": {
+       "look": "right",
+       "emotion": "happy"
+      }
+     },
+     "flash": true,
+     "dur": 2.4
+    },
+    {
+     "caption": "She's from 2C. Night shift nurse. She hasn't paid for dinner in a year.",
+     "people": [
+      "old",
+      "nurse"
+     ],
+     "acts": {
+      "old": {
+       "emotion": "happy",
+       "look": "right"
+      },
+      "nurse": {
+       "emotion": "happy",
+       "look": "left"
+      }
+     }
+    },
+    {
+     "caption": "She eats, says thank you, and leaves for work.",
+     "people": [
+      "old"
+     ],
+     "acts": {
+      "old": {
+       "emotion": "happy",
+       "look": "down"
+      }
+     }
+    },
+    {
+     "caption": "Neither of them has told anyone.",
+     "set": "building",
+     "lit": [
+      "3B",
+      "2C"
+     ],
+     "window": "2C",
+     "windowZoom": [
+      2.2,
+      1.0
+     ]
+    }
+   ]
+  },
+  "caption": "Dramatised story. Flat 3B. Every night at nine, two plates.\n\n#shortstory #neighbours #kindness #animation"
+ },
+ {
+  "code": "ig-ts-s1",
+  "account": "stories",
+  "format": "Two Sides",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "series": "Two Sides",
+  "props": {
+   "seed": 12,
+   "music": {
+    "style": "old"
+   },
+   "cast": {
+    "her": {
+     "skin": "#e6b996",
+     "hair": "#6b3b1f",
+     "hairStyle": "long",
+     "top": "#7c5cbf"
+    },
+    "friend": {
+     "skin": "#8d5a3b",
+     "hair": "#1a1110",
+     "hairStyle": "bun",
+     "top": "#e3a03a"
+    }
+   },
+   "beats": [
+    {
+     "caption": "Same loan. Two versions.",
+     "sides": {
+      "active": "a",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "her"
+       ],
+       "acts": {
+        "her": {
+         "emotion": "angry"
+        }
+       },
+       "caption": "I lent my best friend her rent money."
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "friend"
+       ]
+      }
+     }
+    },
+    {
+     "sides": {
+      "active": "a",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "her"
+       ],
+       "acts": {
+        "her": {
+         "emotion": "angry",
+         "phone": true
+        }
+       },
+       "caption": "She never paid me back. Then she posted her new car."
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "friend"
+       ]
+      }
+     }
+    },
+    {
+     "sides": {
+      "active": "b",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "her"
+       ]
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "friend"
+       ],
+       "acts": {
+        "friend": {
+         "emotion": "neutral"
+        }
+       },
+       "caption": "She lent me money. I paid back every cent."
+      }
+     }
+    },
+    {
+     "sides": {
+      "active": "b",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "her"
+       ]
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "friend"
+       ],
+       "acts": {
+        "friend": {
+         "emotion": "guilty"
+        }
+       },
+       "caption": "In cash. To her boyfriend. He said she sent him to collect it."
+      }
+     }
+    },
+    {
+     "caption": "Neither of them has heard from him since.",
+     "sides": {
+      "active": "both",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "her"
+       ],
+       "acts": {
+        "her": {
+         "emotion": "shocked"
+        }
+       }
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "friend"
+       ],
+       "acts": {
+        "friend": {
+         "emotion": "shocked"
+        }
+       }
+      }
+     },
+     "dur": 4
+    }
+   ]
+  },
+  "caption": "Dramatised story. Two best friends, one loan, and the person who was collecting it.\n\n#twosides #friendship #storytime #plottwist"
+ },
+ {
+  "code": "ig-ym-s1v",
+  "account": "stories",
+  "format": "Your Move",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "series": "Your Move",
+  "props": {
+   "seed": 5,
+   "music": {
+    "style": "old"
+   },
+   "cast": {
+    "you": {
+     "skin": "#c68863",
+     "hair": "#2a1a12",
+     "hairStyle": "short",
+     "top": "#1f2a44"
+    },
+    "groom": {
+     "skin": "#e0b48a",
+     "hair": "#4a3020",
+     "hairStyle": "short",
+     "top": "#2b2b2b"
+    },
+    "bride": {
+     "skin": "#8d5a3b",
+     "hair": "#1a1110",
+     "hairStyle": "long",
+     "top": "#fffaf3"
+    },
+    "sister": {
+     "skin": "#9a6544",
+     "hair": "#2b1a12",
+     "hairStyle": "bun",
+     "top": "#e8b4b8"
+    }
+   },
+   "beats": [
+    {
+     "caption": "You're the best man. The groom just handed you his phone to hold.",
+     "set": "hall",
+     "people": [
+      "groom",
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "phone": true,
+       "emotion": "happy"
+      },
+      "groom": {
+       "emotion": "happy",
+       "look": "right"
+      }
+     },
+     "cam": {
+      "x": 0,
+      "y": 0,
+      "zoom": 1.05
+     }
+    },
+    {
+     "caption": "It lights up.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "phone": true,
+       "emotion": "shocked",
+       "look": "down"
+      }
+     },
+     "phone": {
+      "kind": "notify",
+      "from": "Nadia",
+      "text": "last night was a mistake. please don't tell her"
+     },
+     "cam": {
+      "x": 0,
+      "y": 60,
+      "zoom": 1.5
+     }
+    },
+    {
+     "caption": "Nadia is the bride's sister.",
+     "people": [
+      "bride",
+      "sister"
+     ],
+     "acts": {
+      "bride": {
+       "emotion": "happy",
+       "look": "right"
+      },
+      "sister": {
+       "emotion": "guilty",
+       "look": "down"
+      }
+     },
+     "cam": {
+      "x": 0,
+      "y": 0,
+      "zoom": 1.1
+     }
+    },
+    {
+     "caption": "Then another one.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "phone": true,
+       "emotion": "shocked",
+       "sweat": true
+      }
+     },
+     "phone": {
+      "kind": "notify",
+      "from": "Nadia",
+      "text": "I'll tell her myself after the honeymoon"
+     },
+     "cam": {
+      "x": 0,
+      "y": 60,
+      "zoom": 1.5
+     }
+    },
+    {
+     "caption": "The bride is your cousin. The MC just called your name.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "emotion": "sad",
+       "sweat": true,
+       "phone": false
+      }
+     },
+     "timer": {
+      "from": 30
+     },
+     "shake": true,
+     "cam": {
+      "x": 0,
+      "y": 40,
+      "zoom": 1.3
+     },
+     "camTo": {
+      "x": 0,
+      "y": 60,
+      "zoom": 1.7
+     }
+    },
+    {
+     "caption": "Everyone is looking at you.",
+     "people": [
+      "groom",
+      "you",
+      "bride"
+     ],
+     "acts": {
+      "groom": {
+       "emotion": "happy",
+       "look": "right"
+      },
+      "bride": {
+       "emotion": "happy",
+       "look": "left"
+      }
+     },
+     "cam": {
+      "x": 0,
+      "y": 0,
+      "zoom": 1
+     }
+    },
+    {
+     "split": {
+      "a": "Read the speech you wrote.",
+      "b": "Read her messages out loud."
+     }
+    }
+   ],
+   "voice": true
+  },
+  "caption": "Dramatised story. Thirty seconds, one microphone, and two messages nobody else in the room has seen.\n\n#yourmove #wedding #dilemma #storytime"
+ }
+]

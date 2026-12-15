@@ -4,6 +4,8 @@ import {WhisperReel, reelDuration} from './WhisperReel';
 import {StoryReel, storyDuration} from './StoryReel';
 import {MemeCarousel, memeCarouselMeta} from './MemeCarousel';
 import {ChatReel, chatReelMeta} from './ChatReel';
+import {ThreadReel, threadReelMeta} from './ThreadReel';
+import {SceneReel, sceneReelMeta} from './SceneReel';
 import {TierList, tierListMeta, NotesReel, notesReelMeta, SearchReel, searchReelMeta, TwistReel, twistReelMeta, VoiceStory, voiceStoryMeta, BingoCard} from './MoreReels';
 import {StoryboardReel, storyboardMeta} from './StoryboardReel';
 import {SaidReel, saidReelMeta} from './SaidReel';
@@ -33,6 +35,10 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{hook: 'Things everyone does but nobody admits', slides: ['Rehearsing an argument in the shower and winning'], question: 'Which one is you?'}} />
     <Composition id="ChatReel" component={ChatReel} calculateMetadata={chatReelMeta} durationInFrames={600} fps={30} width={1080} height={1920}
       defaultProps={{hook: 'She thought the screenshot was private', contact: 'Sam', messages: [{from: 'them' as const, text: 'hey'}], question: 'What would you do?'}} />
+    <Composition id="ThreadReel" component={ThreadReel} calculateMetadata={threadReelMeta} durationInFrames={600} fps={30} width={1080} height={1920}
+      defaultProps={{mode: 'dm' as const, contact: 'Sam', items: [{from: 'them', text: 'hey'}, {from: 'me', text: 'hi'}]}} />
+    <Composition id="SceneReel" component={SceneReel} calculateMetadata={sceneReelMeta} durationInFrames={600} fps={30} width={1080} height={1920}
+      defaultProps={{beats: [{caption: 'test', set: 'flat' as const}], cast: {}}} />
     <Composition id="TierList" component={TierList} calculateMetadata={tierListMeta} durationInFrames={300} fps={30} width={1080} height={1920}
       defaultProps={{title: 'Breakup excuses', items: [{text: "It's not you", tier: 'D' as const}], question: 'Wrong tier?'}} />
     <Composition id="NotesReel" component={NotesReel} calculateMetadata={notesReelMeta} durationInFrames={300} fps={30} width={1080} height={1920}

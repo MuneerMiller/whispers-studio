@@ -10,7 +10,7 @@ import {Chat, Whispers} from './Film';
 // plus what each character feels and does during it. Captions run on top, like the Film format.
 export type Emotion = 'neutral' | 'happy' | 'smirk' | 'shocked' | 'angry' | 'sad' | 'guilty' | 'cry';
 export type Look = {skin: string; hair: string; hairStyle: 'long' | 'short' | 'bun' | 'bald'; top: string; beard?: boolean; grey?: boolean};
-type Act = {emotion?: Emotion; look?: 'left' | 'right' | 'front' | 'down'; lift?: boolean; sweat?: boolean; lean?: number; phone?: boolean};
+export type Act = {emotion?: Emotion; look?: 'left' | 'right' | 'front' | 'down'; lift?: boolean; sweat?: boolean; lean?: number; phone?: boolean};
 type Word = {w: string; s: number; e: number};
 export type ToonShot = {at: number; cam: {x: number; y: number; zoom: number}; camTo?: {x: number; y: number; zoom: number}; acts?: Record<string, Act>; insert?: 'screenshot'; shake?: boolean};
 export type ToonProps = {words: Word[]; duration: number; shots: ToonShot[]; cast: Record<string, Look & {x: number}>; audio?: string; hook?: string; end?: string; tag?: boolean};
@@ -114,7 +114,7 @@ const DinnerSet: React.FC<{t: number; cast: ToonProps['cast']; acts: Record<stri
   </svg>
 );
 
-const Screenshot: React.FC<{t: number}> = ({t}) => {
+export const Screenshot: React.FC<{t: number}> = ({t}) => {
   const k = interpolate(t, [0, 0.35], [0, 1], {...clamp, easing: Easing.out(Easing.back(1.4))});
   return (
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', background: `rgba(0,0,0,${0.55 * k})`}}>
@@ -181,7 +181,7 @@ export const Toon: React.FC<ToonProps> = ({words, duration, shots, cast, audio, 
 
 // ---------- Story mode: several sets, phone inserts, quieter sound design ----------
 type Msg = {from: string; text: string; me?: boolean; at: number};
-type SetName = 'cafe' | 'bedroom' | 'driveway' | 'dinner';
+export type SetName = 'cafe' | 'bedroom' | 'driveway' | 'dinner';
 export type StoryShot = {
   at: number; set?: SetName; people?: string[]; cam?: {x: number; y: number; zoom: number}; camTo?: {x: number; y: number; zoom: number};
   acts?: Record<string, Act>; shake?: boolean;
@@ -192,7 +192,7 @@ export type StoryProps = {words: Word[]; duration: number; shots: StoryShot[]; c
 const SLOTS: Record<SetName, number[]> = {cafe: [820, 1340], bedroom: [1080], driveway: [], dinner: [700, 960, 1200, 1460]};
 const SCALE: Record<SetName, number> = {cafe: 1.35, bedroom: 1.5, driveway: 1, dinner: 1.12};
 
-const SetBack: React.FC<{set: SetName; t: number}> = ({set, t}) => {
+export const SetBack: React.FC<{set: SetName; t: number}> = ({set, t}) => {
   if (set === 'cafe') return (<g>
     <rect width={2160} height={1920} fill="#e9d8c4" />
     {[0, 1, 2].map((i) => <g key={i}><rect x={420 + i * 460} y={180} width={380} height={520} rx={16} fill="#bfe3f5" /><rect x={420 + i * 460} y={180} width={380} height={520} rx={16} fill="none" stroke="#7a5a44" strokeWidth={16} /><circle cx={540 + i * 460} cy={300} r={40} fill="#fff" opacity={0.6} /></g>)}
@@ -235,7 +235,7 @@ const SetBack: React.FC<{set: SetName; t: number}> = ({set, t}) => {
     <ellipse cx={1080} cy={700} rx={900} ry={700} fill="url(#lamp2)" />
   </g>);
 };
-const SetFront: React.FC<{set: SetName; plateLift: number}> = ({set, plateLift}) => {
+export const SetFront: React.FC<{set: SetName; plateLift: number}> = ({set, plateLift}) => {
   if (set === 'cafe') return (<g>
     <ellipse cx={1080} cy={1380} rx={760} ry={150} fill="#c9a07a" /><rect x={320} y={1380} width={1520} height={600} fill="#a77d5a" /><ellipse cx={1080} cy={1360} rx={740} ry={130} fill="#d9b48c" />
     {[860, 1300].map((x) => <g key={x}><rect x={x - 50} y={1270} width={100} height={90} rx={16} fill="#f4efe8" /><ellipse cx={x} cy={1272} rx={50} ry={14} fill="#6b3f22" /></g>)}
@@ -251,7 +251,7 @@ const SetFront: React.FC<{set: SetName; plateLift: number}> = ({set, plateLift})
   return null;
 };
 
-const NotifyBanner: React.FC<{from: string; text: string; t: number}> = ({from, text, t}) => {
+export const NotifyBanner: React.FC<{from: string; text: string; t: number}> = ({from, text, t}) => {
   const k = interpolate(t - 0.3, [0, 0.3], [0, 1], {...clamp, easing: Easing.out(Easing.back(1.5))});
   return (
     <div style={{position: 'absolute', top: 160, left: 40, right: 40, transform: `translateY(${(1 - k) * -220}px)`, opacity: k}}>

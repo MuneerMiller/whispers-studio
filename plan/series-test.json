@@ -1,0 +1,4449 @@
+[
+ {
+  "code": "ig-wc-01",
+  "account": "stories",
+  "format": "Wrong Chat",
+  "series": "Wrong Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "dm",
+   "contact": "Mr Petersen",
+   "items": [
+    {
+     "from": "them",
+     "text": "The neighbours say there was noise from your flat at 2am."
+    },
+    {
+     "from": "them",
+     "text": "Third time this month."
+    },
+    {
+     "from": "me",
+     "text": "that's weird, i wasn't even home last night"
+    },
+    {
+     "from": "them",
+     "text": "Ok. Just checking."
+    },
+    {
+     "from": "me",
+     "text": "babe the landlord knows 😭 we need to be quieter",
+     "pause": 0.6
+    },
+    {
+     "from": "me",
+     "text": "WAIT"
+    },
+    {
+     "from": "me",
+     "text": "wrong chat. please ignore that"
+    },
+    {
+     "from": "them",
+     "text": "Noted. You weren't home.",
+     "typing": 2.4
+    },
+    {
+     "from": "them",
+     "text": "Also, the number you call babe is my wife's.",
+     "typing": 1.8
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 31,
+   "sub": "landlord",
+   "time": "09:12"
+  },
+  "caption": "Dramatised story. Some messages go to the wrong chat. Some go to exactly the wrong one.\n\n#textstory #wrongchat #landlord #plottwist",
+  "send_to": "the friend who always texts the wrong person",
+  "twist": "Also, the number you call babe is my wife's.",
+  "ab": "series-wrong-chat",
+  "experiment": {
+   "name": "series-test",
+   "arm": "wrong-chat",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-gc-01",
+  "account": "stories",
+  "format": "The Group Chat",
+  "series": "The Group Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "group",
+   "contact": "five idiots",
+   "items": [
+    {
+     "from": "Maya",
+     "text": "WHO ATE MY BIRTHDAY CAKE"
+    },
+    {
+     "from": "Maya",
+     "text": "it had my NAME on it"
+    },
+    {
+     "from": "Theo",
+     "text": "wasn't me"
+    },
+    {
+     "from": "Priya",
+     "text": "not me, i'm on a diet"
+    },
+    {
+     "from": "Jonah",
+     "text": "i saw Theo with a fork at 3am"
+    },
+    {
+     "from": "Theo",
+     "text": "that was a DIFFERENT cake"
+    },
+    {
+     "from": "me",
+     "text": "there were two cakes??"
+    },
+    {
+     "from": "Maya",
+     "text": "there was no cake.",
+     "typing": 2.4
+    },
+    {
+     "from": "Maya",
+     "text": "i wanted to see who would lie."
+    },
+    {
+     "from": "Maya",
+     "text": "Theo. Jonah. you're uninvited from my birthday."
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 15,
+   "cast": {
+    "Maya": "#ff6b8b",
+    "Theo": "#4fc3f7",
+    "Priya": "#ffb74d",
+    "Jonah": "#81c784"
+   },
+   "time": "20:14"
+  },
+  "caption": "Dramatised story. She lost no cake and two guests in one conversation.\n\n#groupchat #friends #textstory #plottwist",
+  "send_to": "the friend who would 100% lie about the cake",
+  "twist": "there was no cake.",
+  "ab": "series-the-group-chat",
+  "experiment": {
+   "name": "series-test",
+   "arm": "the-group-chat",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-flg-10",
+  "account": "stories",
+  "format": "Red flag or fair",
+  "content_type": "Prompt",
+  "composition": "TextReel",
+  "seconds": 9,
+  "props": {
+   "layout": "flag",
+   "bg": "plain",
+   "title": "They rename you in their phone after every argument.",
+   "cta": "Say why in the comments",
+   "kicker": "Red flag or fair enough?",
+   "seconds": 9,
+   "seed": 1,
+   "voice": true,
+   "say": "They rename you in their phone after every argument. Red flag, or fair?",
+   "music": {
+    "mood": "uneasy",
+    "turn": "after",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "renaming your partner in your phone after every fight\n\n#relationships #redflags #couples #texting",
+  "ab": "series-baseline",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-ym-01",
+  "account": "stories",
+  "format": "Your Move",
+  "series": "Your Move",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "you": {
+     "skin": "#c68863",
+     "hair": "#2a1a12",
+     "hairStyle": "short",
+     "top": "#1f2a44"
+    },
+    "groom": {
+     "skin": "#e0ac83",
+     "hair": "#4a3020",
+     "hairStyle": "short",
+     "top": "#2b2b2b"
+    },
+    "bride": {
+     "skin": "#8d5a3b",
+     "hair": "#1a1110",
+     "hairStyle": "long",
+     "top": "#fffaf3"
+    },
+    "sister": {
+     "skin": "#a86f4c",
+     "hair": "#2b1a12",
+     "hairStyle": "bun",
+     "top": "#e8b4b8"
+    }
+   },
+   "beats": [
+    {
+     "caption": "You're the best man. The groom just handed you his phone to hold.",
+     "set": "hall",
+     "people": [
+      "groom",
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "phone": true,
+       "emotion": "happy"
+      },
+      "groom": {
+       "emotion": "happy",
+       "look": "right"
+      }
+     },
+     "cam": {
+      "x": 0,
+      "y": 0,
+      "zoom": 1.05
+     }
+    },
+    {
+     "caption": "It lights up.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "phone": true,
+       "emotion": "shocked",
+       "look": "down"
+      }
+     },
+     "phone": {
+      "kind": "notify",
+      "from": "Nadia",
+      "text": "last night was a mistake. please don't tell her"
+     },
+     "cam": {
+      "x": 0,
+      "y": 60,
+      "zoom": 1.5
+     }
+    },
+    {
+     "caption": "Nadia is the bride's sister.",
+     "people": [
+      "bride",
+      "sister"
+     ],
+     "acts": {
+      "bride": {
+       "emotion": "happy",
+       "look": "right"
+      },
+      "sister": {
+       "emotion": "guilty",
+       "look": "down"
+      }
+     }
+    },
+    {
+     "caption": "The MC calls your name. 30 seconds.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "emotion": "sad",
+       "sweat": true,
+       "phone": true
+      }
+     },
+     "timer": {
+      "from": 30
+     },
+     "shake": true,
+     "cam": {
+      "x": 0,
+      "y": 40,
+      "zoom": 1.3
+     },
+     "camTo": {
+      "x": 0,
+      "y": 60,
+      "zoom": 1.7
+     }
+    },
+    {
+     "caption": "Then one more message. From the bride.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "emotion": "shocked",
+       "phone": true
+      }
+     },
+     "phone": {
+      "kind": "notify",
+      "from": "Leah (bride)",
+      "text": "I know about them. Let me speak first. I have a speech too."
+     },
+     "flash": true,
+     "cam": {
+      "x": 0,
+      "y": 60,
+      "zoom": 1.5
+     }
+    },
+    {
+     "split": {
+      "a": "Read the speech you wrote.",
+      "b": "Hand the bride the mic."
+     }
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 43
+  },
+  "caption": "Dramatised story. One microphone, thirty seconds, and a bride who already knew.\n\n#yourmove #wedding #dilemma #storytime",
+  "send_to": "the friend you'd want as your best man",
+  "twist": "I know about them. Let me speak first. I have a speech too.",
+  "ab": "series-your-move",
+  "experiment": {
+   "name": "series-test",
+   "arm": "your-move",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-wc-02",
+  "account": "stories",
+  "format": "Wrong Chat",
+  "series": "Wrong Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "dm",
+   "contact": "Mum",
+   "items": [
+    {
+     "from": "them",
+     "text": "Why is there a pregnancy test in the bathroom bin?"
+    },
+    {
+     "from": "them",
+     "text": "Your sister's been away all week."
+    },
+    {
+     "from": "me",
+     "text": "MUM it's not mine i promise"
+    },
+    {
+     "from": "them",
+     "text": "Then whose is it?"
+    },
+    {
+     "from": "me",
+     "text": "she found it 😭 what do i even say",
+     "pause": 0.5
+    },
+    {
+     "from": "me",
+     "text": "wait no"
+    },
+    {
+     "from": "me",
+     "text": "that was meant for Zoe"
+    },
+    {
+     "from": "them",
+     "text": "Tell Zoe it's mine.",
+     "typing": 2.6
+    },
+    {
+     "from": "them",
+     "text": "I was going to tell you both at dinner.",
+     "typing": 1.4
+    },
+    {
+     "from": "them",
+     "text": "You're going to be a big sister.",
+     "typing": 1.2
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 32,
+   "time": "18:40"
+  },
+  "caption": "Dramatised story. She was so sure the bin was about to ruin her life. It was about to change it.\n\n#textstory #mum #wrongchat #plottwist",
+  "send_to": "your sibling, or the friend who knows your mum",
+  "twist": "Tell Zoe it's mine.",
+  "ab": "series-wrong-chat",
+  "experiment": {
+   "name": "series-test",
+   "arm": "wrong-chat",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-af-01",
+  "account": "stories",
+  "format": "Aftermath",
+  "series": "Aftermath",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "him": {
+     "skin": "#e0ac83",
+     "hair": "#3a2a1c",
+     "hairStyle": "short",
+     "top": "#2f4f7f"
+    },
+    "dad": {
+     "skin": "#c68863",
+     "hair": "#8b8580",
+     "hairStyle": "short",
+     "top": "#5a4a3a",
+     "grey": true
+    },
+    "amy": {
+     "skin": "#c68863",
+     "hair": "#2b1a12",
+     "hairStyle": "long",
+     "top": "#d96f6f"
+    },
+    "beth": {
+     "skin": "#c68863",
+     "hair": "#2b1a12",
+     "hairStyle": "bun",
+     "top": "#7fbf9f"
+    }
+   },
+   "beats": [
+    {
+     "caption": "The engagement cake is face down on the floor. Nobody is looking at it.",
+     "set": "dinner",
+     "people": [
+      "dad",
+      "him",
+      "amy"
+     ],
+     "acts": {
+      "dad": {
+       "emotion": "angry"
+      },
+      "him": {
+       "emotion": "shocked",
+       "sweat": true
+      },
+      "amy": {
+       "emotion": "cry"
+      }
+     },
+     "shake": true,
+     "things": [
+      "cake-floor"
+     ]
+    },
+    {
+     "caption": "Three hours earlier, he asked her dad for permission.",
+     "people": [
+      "him",
+      "dad"
+     ],
+     "acts": {
+      "him": {
+       "emotion": "happy",
+       "sweat": false
+      },
+      "dad": {
+       "emotion": "happy"
+      },
+      "amy": {}
+     },
+     "flash": true,
+     "things": []
+    },
+    {
+     "caption": "Dad said yes. He'd ordered the cake a week ago.",
+     "people": [
+      "him"
+     ],
+     "acts": {
+      "him": {
+       "emotion": "happy"
+      }
+     }
+    },
+    {
+     "caption": "Tonight, in front of the whole family, he lifted the lid.",
+     "people": [
+      "dad",
+      "him",
+      "amy"
+     ],
+     "acts": {
+      "amy": {
+       "emotion": "happy"
+      },
+      "him": {
+       "emotion": "happy",
+       "lift": true
+      }
+     },
+     "things": [
+      "cake"
+     ]
+    },
+    {
+     "caption": "'Will you marry me, Beth?'",
+     "people": [
+      "him",
+      "amy",
+      "beth"
+     ],
+     "acts": {
+      "him": {
+       "emotion": "smirk"
+      },
+      "amy": {
+       "emotion": "shocked"
+      },
+      "beth": {
+       "emotion": "guilty"
+      }
+     },
+     "shake": true,
+     "things": [
+      "cake"
+     ]
+    },
+    {
+     "caption": "His girlfriend is Amy. Beth is her sister. Beth already said yes. Last month.",
+     "people": [
+      "amy",
+      "beth"
+     ],
+     "acts": {
+      "amy": {
+       "emotion": "cry"
+      },
+      "beth": {
+       "emotion": "guilty",
+       "look": "down"
+      }
+     },
+     "flash": true,
+     "things": [
+      "cake-floor"
+     ]
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 12
+  },
+  "caption": "Dramatised story. The cake had the right words and the wrong sister's name. Or the right one.\n\n#aftermath #engagement #family #plottwist",
+  "send_to": "the sister you'd fight over a cake with",
+  "twist": "Beth already said yes. Last month.",
+  "ab": "series-aftermath",
+  "experiment": {
+   "name": "series-test",
+   "arm": "aftermath",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-gc-02",
+  "account": "stories",
+  "format": "The Group Chat",
+  "series": "The Group Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "group",
+   "contact": "five idiots",
+   "items": [
+    {
+     "from": "Theo",
+     "text": "secret santa draw is done 🎄"
+    },
+    {
+     "from": "Theo",
+     "text": "check your DMs, max spend is 20"
+    },
+    {
+     "from": "Priya",
+     "text": "omg i got a good one"
+    },
+    {
+     "from": "Jonah",
+     "text": "same, easy"
+    },
+    {
+     "from": "Maya",
+     "text": "i know EXACTLY what to get mine"
+    },
+    {
+     "from": "me",
+     "text": "i got Theo"
+    },
+    {
+     "from": "Priya",
+     "text": "wait… i got Theo too"
+    },
+    {
+     "from": "Jonah",
+     "text": "theo"
+    },
+    {
+     "from": "Maya",
+     "text": "…theo"
+    },
+    {
+     "from": "Theo",
+     "text": "best secret santa ever",
+     "typing": 1.8
+    },
+    {
+     "from": "Theo",
+     "text": "i'd like five different hoodies please"
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 16,
+   "cast": {
+    "Maya": "#ff6b8b",
+    "Theo": "#4fc3f7",
+    "Priya": "#ffb74d",
+    "Jonah": "#81c784"
+   },
+   "time": "19:30"
+  },
+  "caption": "Dramatised story. Five friends, one secret santa, and one person who ran the draw.\n\n#groupchat #secretsanta #friends #christmas",
+  "send_to": "whoever organises your secret santa every year",
+  "twist": "i got Theo too",
+  "ab": "series-the-group-chat",
+  "experiment": {
+   "name": "series-test",
+   "arm": "the-group-chat",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-flg-11",
+  "account": "stories",
+  "format": "Red flag or fair",
+  "content_type": "Prompt",
+  "composition": "TextReel",
+  "seconds": 9,
+  "props": {
+   "layout": "flag",
+   "bg": "plain",
+   "title": "Their phone wallpaper is still a photo with their ex. 'It's just a nice photo.'",
+   "cta": "Say why in the comments",
+   "kicker": "Red flag or fair enough?",
+   "seconds": 9,
+   "seed": 4,
+   "music": {
+    "mood": "uneasy",
+    "turn": "'it's",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "still having your ex on your phone wallpaper because 'it's a nice photo'\n\n#exes #redflags #dating #relationships",
+  "ab": "series-baseline",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-ts-01",
+  "account": "stories",
+  "format": "Two Sides",
+  "series": "Two Sides",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "her": {
+     "skin": "#f1c9a5",
+     "hair": "#6b3b1f",
+     "hairStyle": "long",
+     "top": "#7c5cbf"
+    },
+    "friend": {
+     "skin": "#8d5a3b",
+     "hair": "#1a1110",
+     "hairStyle": "bun",
+     "top": "#e3a03a"
+    }
+   },
+   "beats": [
+    {
+     "sides": {
+      "active": "a",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "her"
+       ],
+       "acts": {
+        "her": {
+         "emotion": "angry"
+        }
+       },
+       "caption": "I lent my best friend her rent money."
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "friend"
+       ]
+      }
+     },
+     "caption": "Same loan. Two versions."
+    },
+    {
+     "sides": {
+      "active": "a",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "her"
+       ],
+       "acts": {
+        "her": {
+         "emotion": "angry",
+         "phone": true
+        }
+       },
+       "caption": "She never paid me back. Then she posted her new car."
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "friend"
+       ]
+      }
+     }
+    },
+    {
+     "sides": {
+      "active": "b",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "her"
+       ]
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "friend"
+       ],
+       "caption": "She lent me money. I paid back every cent."
+      }
+     }
+    },
+    {
+     "sides": {
+      "active": "b",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "her"
+       ]
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "friend"
+       ],
+       "acts": {
+        "friend": {
+         "emotion": "guilty"
+        }
+       },
+       "caption": "In cash. To her boyfriend. He said she sent him to collect it."
+      }
+     }
+    },
+    {
+     "sides": {
+      "active": "both",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "her"
+       ],
+       "acts": {
+        "her": {
+         "emotion": "shocked"
+        }
+       }
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "friend"
+       ],
+       "acts": {
+        "friend": {
+         "emotion": "shocked"
+        }
+       }
+      }
+     },
+     "caption": "He did the same to five of her friends. Neither of them has heard from him since."
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 44
+  },
+  "caption": "Dramatised story. Two best friends, one loan, and the person who was collecting it.\n\n#twosides #friendship #storytime #plottwist",
+  "send_to": "your best friend, before you lend them anything",
+  "twist": "He did the same to five of her friends.",
+  "ab": "series-two-sides",
+  "experiment": {
+   "name": "series-test",
+   "arm": "two-sides",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-wc-03",
+  "account": "stories",
+  "format": "Wrong Chat",
+  "series": "Wrong Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "dm",
+   "contact": "Graham (boss)",
+   "items": [
+    {
+     "from": "them",
+     "text": "Can you come in early tomorrow?"
+    },
+    {
+     "from": "them",
+     "text": "We need to talk about the money missing from the safe."
+    },
+    {
+     "from": "me",
+     "text": "of course, 8am?"
+    },
+    {
+     "from": "them",
+     "text": "8 is fine."
+    },
+    {
+     "from": "me",
+     "text": "he knows. put it back tonight",
+     "pause": 0.6
+    },
+    {
+     "from": "me",
+     "text": "WRONG CHAT"
+    },
+    {
+     "from": "me",
+     "text": "that was about something else completely"
+    },
+    {
+     "from": "them",
+     "text": "I didn't know it was you.",
+     "typing": 2.5
+    },
+    {
+     "from": "them",
+     "text": "I sent everyone the same message tonight.",
+     "typing": 1.4
+    },
+    {
+     "from": "them",
+     "text": "You're the only one who answered like that.",
+     "typing": 1.4
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 33,
+   "time": "21:03"
+  },
+  "caption": "Dramatised story. One text to the whole team. One reply that gave it all away.\n\n#textstory #boss #wrongchat #workdrama",
+  "send_to": "the coworker who overshares in the group chat",
+  "twist": "I sent everyone the same message tonight.",
+  "ab": "series-wrong-chat",
+  "experiment": {
+   "name": "series-test",
+   "arm": "wrong-chat",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-ym-02",
+  "account": "stories",
+  "format": "Your Move",
+  "series": "Your Move",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "you": {
+     "skin": "#c68863",
+     "hair": "#2a1a12",
+     "hairStyle": "short",
+     "top": "#1f2a44"
+    },
+    "man": {
+     "skin": "#f1c9a5",
+     "hair": "#8b8580",
+     "hairStyle": "short",
+     "top": "#5b4a3a",
+     "grey": true,
+     "beard": true
+    }
+   },
+   "beats": [
+    {
+     "caption": "A man drops his wallet on the train and gets off without noticing.",
+     "set": "train",
+     "people": [
+      "man",
+      "you"
+     ],
+     "acts": {
+      "man": {
+       "look": "left"
+      },
+      "you": {
+       "look": "left",
+       "emotion": "shocked"
+      }
+     }
+    },
+    {
+     "caption": "You open it to find his name.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "look": "down"
+      }
+     },
+     "cam": {
+      "x": 0,
+      "y": 50,
+      "zoom": 1.5
+     }
+    },
+    {
+     "caption": "There's a photo inside. It's you. As a baby.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "emotion": "shocked"
+      }
+     },
+     "shake": true,
+     "cam": {
+      "x": 0,
+      "y": 40,
+      "zoom": 1.7
+     }
+    },
+    {
+     "caption": "On the back, in your mum's handwriting: 'He must never find out about you.'",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "emotion": "sad",
+       "look": "down"
+      }
+     },
+     "flash": true
+    },
+    {
+     "caption": "The doors are closing. He's still on the platform.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "emotion": "shocked",
+       "look": "left",
+       "sweat": true
+      }
+     },
+     "timer": {
+      "from": 10
+     }
+    },
+    {
+     "split": {
+      "a": "Jump off and follow him.",
+      "b": "Stay on. Ask your mum."
+     }
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 44,
+   "voice": true
+  },
+  "caption": "Dramatised story. A stranger's wallet, a baby photo, and ten seconds before the doors close.\n\n#yourmove #dilemma #family #storytime",
+  "send_to": "the friend who asks 'what would you do' about everything",
+  "twist": "'He must never find out about you.'",
+  "ab": "series-your-move",
+  "experiment": {
+   "name": "series-test",
+   "arm": "your-move",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-flg-12",
+  "account": "stories",
+  "format": "Red flag or fair",
+  "content_type": "Prompt",
+  "composition": "TextReel",
+  "seconds": 9,
+  "props": {
+   "layout": "flag",
+   "bg": "plain",
+   "title": "They still share their location with their ex. 'For safety.'",
+   "cta": "Say why in the comments",
+   "kicker": "Red flag or fair enough?",
+   "seconds": 9,
+   "seed": 8,
+   "music": {
+    "mood": "uneasy",
+    "turn": "'for",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "sharing your location with your ex 'for safety'\n\n#exes #redflags #locationsharing #relationships",
+  "ab": "series-baseline",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-gc-03",
+  "account": "stories",
+  "format": "The Group Chat",
+  "series": "The Group Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "group",
+   "contact": "five idiots",
+   "items": [
+    {
+     "from": "Jonah",
+     "text": "why is my front door open"
+    },
+    {
+     "from": "Jonah",
+     "text": "someone has been in my flat"
+    },
+    {
+     "from": "Priya",
+     "text": "check if anything's missing"
+    },
+    {
+     "from": "Jonah",
+     "text": "there's a note on the fridge. 'sorry about the plant'"
+    },
+    {
+     "from": "Maya",
+     "text": "ok that was me. i watered it while you were away. it died anyway"
+    },
+    {
+     "from": "Jonah",
+     "text": "i don't have a plant",
+     "typing": 2.2
+    },
+    {
+     "from": "Theo",
+     "text": "???"
+    },
+    {
+     "from": "Jonah",
+     "text": "guys.",
+     "typing": 1.4
+    },
+    {
+     "from": "Jonah",
+     "text": "i moved out on monday. this isn't my flat anymore."
+    },
+    {
+     "from": "Maya",
+     "text": "then whose plant did i kill"
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 17,
+   "cast": {
+    "Maya": "#ff6b8b",
+    "Theo": "#4fc3f7",
+    "Priya": "#ffb74d",
+    "Jonah": "#81c784"
+   },
+   "time": "23:02"
+  },
+  "caption": "Dramatised story. She watered her friend's plant while he was away. He'd moved out three days before.\n\n#groupchat #friends #textstory #funny",
+  "send_to": "the friend with a spare key to your place",
+  "twist": "i moved out on monday. this isn't my flat anymore.",
+  "ab": "series-the-group-chat",
+  "experiment": {
+   "name": "series-test",
+   "arm": "the-group-chat",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-wc-04",
+  "account": "stories",
+  "format": "Wrong Chat",
+  "series": "Wrong Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "dm",
+   "contact": "Daniel",
+   "items": [
+    {
+     "from": "them",
+     "text": "You still have my grey hoodie."
+    },
+    {
+     "from": "them",
+     "text": "I want it back before Friday."
+    },
+    {
+     "from": "me",
+     "text": "it's in a bag by the door, come get it"
+    },
+    {
+     "from": "me",
+     "text": "he's texting me AGAIN lol. how did he even get my new number",
+     "pause": 0.6
+    },
+    {
+     "from": "me",
+     "text": "oh no"
+    },
+    {
+     "from": "me",
+     "text": "that was meant for Kim"
+    },
+    {
+     "from": "them",
+     "text": "Kim gave it to me.",
+     "typing": 2.6
+    },
+    {
+     "from": "them",
+     "text": "We've been together three months.",
+     "typing": 1.4
+    },
+    {
+     "from": "them",
+     "text": "She was going to tell you on Friday. That's why I need the hoodie.",
+     "typing": 1.6
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 34,
+   "time": "22:17"
+  },
+  "caption": "Dramatised story. She thought she was sending it to her best friend. She was, in a way.\n\n#textstory #ex #bestfriend #plottwist",
+  "send_to": "your best friend, as a warning (or a joke)",
+  "twist": "We've been together three months.",
+  "ab": "series-wrong-chat",
+  "experiment": {
+   "name": "series-test",
+   "arm": "wrong-chat",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-flg-13",
+  "account": "stories",
+  "format": "Red flag or fair",
+  "content_type": "Prompt",
+  "composition": "TextReel",
+  "seconds": 9,
+  "props": {
+   "layout": "flag",
+   "bg": "plain",
+   "title": "They have a second account you found out about by accident.",
+   "cta": "Say why in the comments",
+   "kicker": "Red flag or fair enough?",
+   "seconds": 9,
+   "seed": 2,
+   "voice": true,
+   "say": "They have a second account you found out about by accident. Red flag, or fair?",
+   "music": {
+    "mood": "uneasy",
+    "turn": "you",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "finding out your partner has a second account by accident\n\n#redflags #finsta #relationships #trust",
+  "ab": "series-baseline",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-ts-02",
+  "account": "stories",
+  "format": "Two Sides",
+  "series": "Two Sides",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "bride": {
+     "skin": "#c68863",
+     "hair": "#2b1a12",
+     "hairStyle": "bun",
+     "top": "#fffaf3"
+    },
+    "sis": {
+     "skin": "#c68863",
+     "hair": "#2b1a12",
+     "hairStyle": "long",
+     "top": "#e8b4b8"
+    }
+   },
+   "beats": [
+    {
+     "sides": {
+      "active": "a",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "bride"
+       ],
+       "acts": {
+        "bride": {
+         "emotion": "cry"
+        }
+       },
+       "caption": "My sister cut up my wedding dress the night before my wedding."
+      },
+      "b": {
+       "set": "dinner",
+       "people": [
+        "sis"
+       ]
+      }
+     },
+     "caption": "One wedding dress. Two versions."
+    },
+    {
+     "sides": {
+      "active": "a",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "bride"
+       ],
+       "acts": {
+        "bride": {
+         "emotion": "angry"
+        }
+       },
+       "caption": "She's always been jealous of me. I haven't spoken to her since."
+      },
+      "b": {
+       "set": "dinner",
+       "people": [
+        "sis"
+       ]
+      }
+     }
+    },
+    {
+     "sides": {
+      "active": "b",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "bride"
+       ]
+      },
+      "b": {
+       "set": "dinner",
+       "people": [
+        "sis"
+       ],
+       "acts": {
+        "sis": {
+         "emotion": "sad"
+        }
+       },
+       "caption": "I cut it open because I felt something sewn into the lining."
+      }
+     }
+    },
+    {
+     "sides": {
+      "active": "b",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "bride"
+       ]
+      },
+      "b": {
+       "set": "dinner",
+       "people": [
+        "sis"
+       ],
+       "acts": {
+        "sis": {
+         "emotion": "shocked"
+        }
+       },
+       "caption": "A letter. From the groom's wife. His other wife."
+      }
+     }
+    },
+    {
+     "sides": {
+      "active": "both",
+      "a": {
+       "set": "bedroom",
+       "people": [
+        "bride"
+       ],
+       "acts": {
+        "bride": {
+         "emotion": "shocked"
+        }
+       }
+      },
+      "b": {
+       "set": "dinner",
+       "people": [
+        "sis"
+       ],
+       "acts": {
+        "sis": {
+         "emotion": "sad"
+        }
+       }
+      }
+     },
+     "caption": "The wedding went ahead without the dress. The bride still doesn't know why."
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 45
+  },
+  "caption": "Dramatised story. A ruined wedding dress, and what her sister found sewn inside it.\n\n#twosides #wedding #sisters #plottwist",
+  "send_to": "your sister, the one who'd do anything for you",
+  "twist": "A letter. From the groom's wife. His other wife.",
+  "ab": "series-two-sides",
+  "experiment": {
+   "name": "series-test",
+   "arm": "two-sides",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-ym-03",
+  "account": "stories",
+  "format": "Your Move",
+  "series": "Your Move",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "you": {
+     "skin": "#c68863",
+     "hair": "#2a1a12",
+     "hairStyle": "short",
+     "top": "#1f2a44"
+    },
+    "boss": {
+     "skin": "#f1c9a5",
+     "hair": "#3a2a1c",
+     "hairStyle": "bald",
+     "top": "#3b4252"
+    },
+    "friend": {
+     "skin": "#8d5a3b",
+     "hair": "#1a1110",
+     "hairStyle": "bun",
+     "top": "#7c5cbf"
+    }
+   },
+   "beats": [
+    {
+     "caption": "Your boss offers you a promotion. Double your salary.",
+     "set": "office",
+     "people": [
+      "boss",
+      "you"
+     ],
+     "acts": {
+      "boss": {
+       "emotion": "smirk",
+       "look": "right"
+      },
+      "you": {
+       "emotion": "happy",
+       "look": "left"
+      }
+     }
+    },
+    {
+     "caption": "One condition: you fire your best friend first.",
+     "people": [
+      "boss",
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "emotion": "shocked"
+      }
+     },
+     "shake": true
+    },
+    {
+     "caption": "She sits two desks away. She just bought a house.",
+     "people": [
+      "friend"
+     ],
+     "acts": {
+      "friend": {
+       "emotion": "happy"
+      }
+     }
+    },
+    {
+     "caption": "Your phone buzzes.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "phone": true,
+       "look": "down"
+      }
+     },
+     "phone": {
+      "kind": "notify",
+      "from": "Rae",
+      "text": "did he offer you my job too? he offered me yours yesterday. i said yes"
+     },
+     "cam": {
+      "x": 0,
+      "y": 60,
+      "zoom": 1.5
+     }
+    },
+    {
+     "caption": "He's waiting for your answer.",
+     "people": [
+      "boss",
+      "you"
+     ],
+     "acts": {
+      "boss": {
+       "emotion": "smirk"
+      },
+      "you": {
+       "emotion": "angry",
+       "phone": false
+      }
+     },
+     "timer": {
+      "from": 15
+     }
+    },
+    {
+     "split": {
+      "a": "Take the promotion.",
+      "b": "Tell him you both quit."
+     }
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 45
+  },
+  "caption": "Dramatised story. The promotion came with one condition. His best friend had already met it.\n\n#yourmove #work #friendship #dilemma",
+  "send_to": "your work best friend",
+  "twist": "he offered me yours yesterday. i said yes",
+  "ab": "series-your-move",
+  "experiment": {
+   "name": "series-test",
+   "arm": "your-move",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-gc-04",
+  "account": "stories",
+  "format": "The Group Chat",
+  "series": "The Group Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "group",
+   "contact": "five idiots",
+   "items": [
+    {
+     "from": "Priya",
+     "text": "final numbers for my wedding please"
+    },
+    {
+     "from": "Priya",
+     "text": "who's bringing a plus one"
+    },
+    {
+     "from": "Theo",
+     "text": "me"
+    },
+    {
+     "from": "Jonah",
+     "text": "me"
+    },
+    {
+     "from": "Maya",
+     "text": "me"
+    },
+    {
+     "from": "me",
+     "text": "me too"
+    },
+    {
+     "from": "Priya",
+     "text": "amazing!! names for the seating plan"
+    },
+    {
+     "from": "Theo",
+     "text": "Alex"
+    },
+    {
+     "from": "Jonah",
+     "text": "Alex"
+    },
+    {
+     "from": "Maya",
+     "text": "Alex"
+    },
+    {
+     "from": "me",
+     "text": "…Alex"
+    },
+    {
+     "from": "Priya",
+     "text": "Alex is my fiancé.",
+     "typing": 2.6
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 18,
+   "cast": {
+    "Maya": "#ff6b8b",
+    "Theo": "#4fc3f7",
+    "Priya": "#ffb74d",
+    "Jonah": "#81c784"
+   },
+   "time": "21:48"
+  },
+  "caption": "Dramatised story. Four plus ones, one name, and a seating plan that just got very complicated.\n\n#groupchat #wedding #friends #plottwist",
+  "send_to": "the friend who is getting married next",
+  "twist": "Alex is my fiancé.",
+  "ab": "series-the-group-chat",
+  "experiment": {
+   "name": "series-test",
+   "arm": "the-group-chat",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-wc-05",
+  "account": "stories",
+  "format": "Wrong Chat",
+  "series": "Wrong Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "dm",
+   "contact": "Gran",
+   "items": [
+    {
+     "from": "them",
+     "text": "Darling, I found your dating profile."
+    },
+    {
+     "from": "them",
+     "text": "Six foot? You're five foot seven."
+    },
+    {
+     "from": "me",
+     "text": "GRAN how are you even on that app"
+    },
+    {
+     "from": "them",
+     "text": "Same reason as you."
+    },
+    {
+     "from": "me",
+     "text": "my 81 year old gran is on the apps 💀 i'm moving countries",
+     "pause": 0.6
+    },
+    {
+     "from": "me",
+     "text": "…that was for the group chat"
+    },
+    {
+     "from": "them",
+     "text": "I'm aware I'm 81.",
+     "typing": 2.2
+    },
+    {
+     "from": "them",
+     "text": "I have a date on Friday.",
+     "typing": 1.2
+    },
+    {
+     "from": "them",
+     "text": "With your boss. He's lovely. He asked about you.",
+     "typing": 1.6
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 35,
+   "time": "20:55"
+  },
+  "caption": "Dramatised story. Her gran found her dating profile. That was the least surprising part of the conversation.\n\n#textstory #grandma #datingapps #plottwist",
+  "send_to": "the friend who is always on the dating apps",
+  "twist": "With your boss. He's lovely. He asked about you.",
+  "ab": "series-wrong-chat",
+  "experiment": {
+   "name": "series-test",
+   "arm": "wrong-chat",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-flg-14",
+  "account": "stories",
+  "format": "Red flag or fair",
+  "content_type": "Prompt",
+  "composition": "TextReel",
+  "seconds": 9,
+  "props": {
+   "layout": "flag",
+   "bg": "plain",
+   "title": "They tell their best friend about your fights before they talk to you.",
+   "cta": "Say why in the comments",
+   "kicker": "Red flag or fair enough?",
+   "seconds": 9,
+   "seed": 6,
+   "voice": true,
+   "say": "They tell their best friend about your fights before they talk to you. Red flag, or fair?",
+   "music": {
+    "mood": "uneasy",
+    "turn": "before",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "telling your best friend about every fight before talking to your partner\n\n#relationships #redflags #couples #communication",
+  "ab": "series-baseline",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-af-02",
+  "account": "stories",
+  "format": "Aftermath",
+  "series": "Aftermath",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "mgr": {
+     "skin": "#e0ac83",
+     "hair": "#3a2a1c",
+     "hairStyle": "short",
+     "top": "#3b4252"
+    },
+    "intern": {
+     "skin": "#a86f4c",
+     "hair": "#1a1110",
+     "hairStyle": "short",
+     "top": "#c9a45c"
+    },
+    "ana": {
+     "skin": "#f1c9a5",
+     "hair": "#6b3b1f",
+     "hairStyle": "long",
+     "top": "#7c5cbf"
+    }
+   },
+   "beats": [
+    {
+     "caption": "The whole office is silent. The manager is packing his desk into a box.",
+     "set": "office",
+     "people": [
+      "mgr",
+      "ana"
+     ],
+     "acts": {
+      "mgr": {
+       "emotion": "sad",
+       "look": "down"
+      },
+      "ana": {
+       "emotion": "shocked"
+      }
+     }
+    },
+    {
+     "caption": "At 9am, IT sent everyone a spreadsheet by mistake. Every salary in the company.",
+     "people": [
+      "ana"
+     ],
+     "acts": {
+      "ana": {
+       "emotion": "shocked",
+       "phone": true
+      }
+     },
+     "flash": true
+    },
+    {
+     "caption": "The intern earns double what the manager earns.",
+     "people": [
+      "intern",
+      "mgr"
+     ],
+     "acts": {
+      "intern": {
+       "emotion": "guilty"
+      },
+      "mgr": {
+       "emotion": "angry"
+      }
+     },
+     "shake": true
+    },
+    {
+     "caption": "The manager stormed into HR. Then a second email arrived.",
+     "people": [
+      "mgr"
+     ],
+     "acts": {
+      "mgr": {
+       "emotion": "angry"
+      }
+     }
+    },
+    {
+     "caption": "'From Monday, the company has a new owner.' The intern bought it last week.",
+     "people": [
+      "intern",
+      "mgr",
+      "ana"
+     ],
+     "acts": {
+      "intern": {
+       "emotion": "smirk"
+      },
+      "mgr": {
+       "emotion": "shocked"
+      },
+      "ana": {
+       "emotion": "shocked"
+      }
+     },
+     "flash": true
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 13
+  },
+  "caption": "Dramatised story. One spreadsheet sent by mistake, and the intern who was never really an intern.\n\n#aftermath #work #office #plottwist",
+  "send_to": "your coworker, the morning salaries get leaked",
+  "twist": "The intern bought it last week.",
+  "ab": "series-aftermath",
+  "experiment": {
+   "name": "series-test",
+   "arm": "aftermath",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-flg-16",
+  "account": "stories",
+  "format": "Red flag or fair",
+  "content_type": "Prompt",
+  "composition": "TextReel",
+  "seconds": 9,
+  "props": {
+   "layout": "flag",
+   "bg": "plain",
+   "title": "They check your phone, but theirs has a passcode you've never been told.",
+   "cta": "Say why in the comments",
+   "kicker": "Red flag or fair enough?",
+   "seconds": 9,
+   "seed": 416,
+   "voice": true,
+   "say": "They rename you in their phone after every argument. Red flag, or fair?",
+   "music": {
+    "mood": "uneasy",
+    "turn": "passcode",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "checking your phone while theirs stays locked\n\n#relationships #redflags #trust",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "ab": "series-baseline",
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-gc-05",
+  "account": "stories",
+  "format": "The Group Chat",
+  "series": "The Group Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "group",
+   "contact": "five idiots",
+   "items": [
+    {
+     "from": "Maya",
+     "text": "GUYS"
+    },
+    {
+     "from": "Maya",
+     "text": "the work lottery syndicate WON"
+    },
+    {
+     "from": "Theo",
+     "text": "HOW MUCH"
+    },
+    {
+     "from": "Maya",
+     "text": "two million each. i'm shaking"
+    },
+    {
+     "from": "Jonah",
+     "text": "i just quit. walked out mid meeting"
+    },
+    {
+     "from": "Theo",
+     "text": "told my manager exactly what i think of him"
+    },
+    {
+     "from": "Priya",
+     "text": "i'm booking flights"
+    },
+    {
+     "from": "Maya",
+     "text": "guys",
+     "typing": 2.4
+    },
+    {
+     "from": "Maya",
+     "text": "i read last week's numbers"
+    },
+    {
+     "from": "Maya",
+     "text": "we won eleven"
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 19,
+   "cast": {
+    "Maya": "#ff6b8b",
+    "Theo": "#4fc3f7",
+    "Priya": "#ffb74d",
+    "Jonah": "#81c784"
+   },
+   "time": "17:05"
+  },
+  "caption": "Dramatised story. Two million each, for about four minutes.\n\n#groupchat #lottery #work #plottwist",
+  "send_to": "the coworker in your lottery syndicate",
+  "twist": "i read last week's numbers",
+  "ab": "series-the-group-chat",
+  "experiment": {
+   "name": "series-test",
+   "arm": "the-group-chat",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-ym-04",
+  "account": "stories",
+  "format": "Your Move",
+  "series": "Your Move",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "you": {
+     "skin": "#c68863",
+     "hair": "#2a1a12",
+     "hairStyle": "short",
+     "top": "#1f2a44"
+    },
+    "partner": {
+     "skin": "#e0ac83",
+     "hair": "#6b3b1f",
+     "hairStyle": "long",
+     "top": "#4f8a7a"
+    }
+   },
+   "beats": [
+    {
+     "caption": "The neighbour's dog keeps digging in your garden. Tonight it digs up a ring box.",
+     "set": "street",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "emotion": "shocked",
+       "look": "down"
+      }
+     },
+     "things": [
+      "ringbox"
+     ]
+    },
+    {
+     "caption": "It's your partner's engagement ring. The one she said she lost a year ago.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "emotion": "shocked"
+      }
+     },
+     "cam": {
+      "x": 0,
+      "y": 50,
+      "zoom": 1.5
+     },
+     "things": [
+      "ringbox"
+     ]
+    },
+    {
+     "caption": "There's an engraving inside. It isn't your name.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "emotion": "sad"
+      }
+     },
+     "shake": true,
+     "cam": {
+      "x": 0,
+      "y": 40,
+      "zoom": 1.8
+     }
+    },
+    {
+     "caption": "It's the neighbour's name.",
+     "people": [
+      "you"
+     ],
+     "acts": {
+      "you": {
+       "emotion": "angry"
+      }
+     },
+     "flash": true
+    },
+    {
+     "caption": "She's calling you in for dinner.",
+     "set": "flat",
+     "people": [
+      "partner"
+     ],
+     "clock": "19:30",
+     "acts": {
+      "partner": {
+       "emotion": "happy",
+       "look": "right"
+      }
+     },
+     "timer": {
+      "from": 10
+     }
+    },
+    {
+     "split": {
+      "a": "Put the ring on her plate.",
+      "b": "Bury it again. Say nothing."
+     }
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 46,
+   "voice": true
+  },
+  "caption": "Dramatised story. A dog, a ring box, and a name engraved where yours should be.\n\n#yourmove #relationships #dilemma #storytime",
+  "send_to": "the friend who always has the best advice",
+  "twist": "It's the neighbour's name.",
+  "ab": "series-your-move",
+  "experiment": {
+   "name": "series-test",
+   "arm": "your-move",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-ts-03",
+  "account": "stories",
+  "format": "Two Sides",
+  "series": "Two Sides",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "him": {
+     "skin": "#a86f4c",
+     "hair": "#1a1110",
+     "hairStyle": "short",
+     "top": "#3b4252"
+    },
+    "cow": {
+     "skin": "#f1c9a5",
+     "hair": "#c9a45c",
+     "hairStyle": "short",
+     "top": "#6a8caf"
+    }
+   },
+   "beats": [
+    {
+     "sides": {
+      "active": "a",
+      "a": {
+       "set": "office",
+       "people": [
+        "him"
+       ],
+       "acts": {
+        "him": {
+         "emotion": "angry"
+        }
+       },
+       "caption": "My coworker pitched my idea as his own."
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "cow"
+       ]
+      }
+     },
+     "caption": "One idea. Two versions."
+    },
+    {
+     "sides": {
+      "active": "a",
+      "a": {
+       "set": "office",
+       "people": [
+        "him"
+       ],
+       "acts": {
+        "him": {
+         "emotion": "angry"
+        }
+       },
+       "caption": "He got the bonus. I got nothing."
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "cow"
+       ]
+      }
+     }
+    },
+    {
+     "sides": {
+      "active": "b",
+      "a": {
+       "set": "office",
+       "people": [
+        "him"
+       ]
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "cow"
+       ],
+       "acts": {
+        "cow": {
+         "emotion": "guilty"
+        }
+       },
+       "caption": "I pitched it as mine because the boss bins every idea with his name on it."
+      }
+     }
+    },
+    {
+     "sides": {
+      "active": "b",
+      "a": {
+       "set": "office",
+       "people": [
+        "him"
+       ]
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "cow"
+       ],
+       "acts": {
+        "cow": {
+         "emotion": "sad"
+        }
+       },
+       "caption": "I just found out why. The boss is his dad. He wants him to quit."
+      }
+     }
+    },
+    {
+     "sides": {
+      "active": "both",
+      "a": {
+       "set": "office",
+       "people": [
+        "him"
+       ],
+       "acts": {
+        "him": {
+         "emotion": "shocked"
+        }
+       }
+      },
+      "b": {
+       "set": "cafe",
+       "people": [
+        "cow"
+       ],
+       "acts": {
+        "cow": {
+         "emotion": "neutral"
+        }
+       }
+      }
+     },
+     "caption": "The bonus is sitting in an envelope on his desk. Unopened."
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 46
+  },
+  "caption": "Dramatised story. A stolen idea at work, and the reason it had to be stolen.\n\n#twosides #work #family #plottwist",
+  "send_to": "the coworker who always gets credit for your ideas",
+  "twist": "The boss is his dad. He wants him to quit.",
+  "ab": "series-two-sides",
+  "experiment": {
+   "name": "series-test",
+   "arm": "two-sides",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-flg-17",
+  "account": "stories",
+  "format": "Red flag or fair",
+  "content_type": "Prompt",
+  "composition": "TextReel",
+  "seconds": 9,
+  "props": {
+   "layout": "flag",
+   "bg": "plain",
+   "title": "They only post you on their story after you've had a fight.",
+   "cta": "Say why in the comments",
+   "kicker": "Red flag or fair enough?",
+   "seconds": 9,
+   "seed": 417,
+   "voice": true,
+   "say": "They rename you in their phone after every argument. Red flag, or fair?",
+   "music": {
+    "mood": "uneasy",
+    "turn": "after",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "only posting you after a fight\n\n#relationships #redflags #couples",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "ab": "series-baseline",
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-wc-06",
+  "account": "stories",
+  "format": "Wrong Chat",
+  "series": "Wrong Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "dm",
+   "contact": "Unknown number",
+   "items": [
+    {
+     "from": "them",
+     "text": "Hi, it's the woman who bought your car on Saturday."
+    },
+    {
+     "from": "them",
+     "text": "I found something inside the spare tyre."
+    },
+    {
+     "from": "me",
+     "text": "probably just old junk, you can bin it"
+    },
+    {
+     "from": "them",
+     "text": "It's a shoebox. With an envelope addressed to you."
+    },
+    {
+     "from": "me",
+     "text": "she found the box. dad said nobody would ever look there",
+     "pause": 0.6
+    },
+    {
+     "from": "me",
+     "text": "sorry wrong person"
+    },
+    {
+     "from": "them",
+     "text": "I read the envelope. I'm sorry.",
+     "typing": 2.6
+    },
+    {
+     "from": "them",
+     "text": "It's from your grandmother. It says the house was left to you, not your dad.",
+     "typing": 1.8
+    },
+    {
+     "from": "them",
+     "text": "I'm bringing it over tonight.",
+     "typing": 1.2
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 36,
+   "time": "16:22"
+  },
+  "caption": "Dramatised story. She bought a second-hand car and found out who really owned a house.\n\n#textstory #inheritance #family #plottwist",
+  "send_to": "the cousin who knows how complicated your family is",
+  "twist": "It says the house was left to you, not your dad.",
+  "ab": "series-wrong-chat",
+  "experiment": {
+   "name": "series-test",
+   "arm": "wrong-chat",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "ig-wc-07",
+  "account": "stories",
+  "format": "Wrong Chat",
+  "series": "Wrong Chat",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "dm",
+   "contact": "Ava",
+   "items": [
+    {
+     "from": "them",
+     "text": "Why did you leave the party without saying bye?"
+    },
+    {
+     "from": "them",
+     "text": "Everyone was asking where you went."
+    },
+    {
+     "from": "me",
+     "text": "headache, went home early"
+    },
+    {
+     "from": "them",
+     "text": "Feel better ❤️"
+    },
+    {
+     "from": "me",
+     "text": "i left because i saw her ex walk in. i've been in love with her since school",
+     "pause": 0.6
+    },
+    {
+     "from": "me",
+     "text": "oh no"
+    },
+    {
+     "from": "me",
+     "text": "Ava that was for my brother"
+    },
+    {
+     "from": "them",
+     "text": "Your brother is literally standing next to me.",
+     "typing": 2.6
+    },
+    {
+     "from": "them",
+     "text": "He showed me his phone an hour ago.",
+     "typing": 1.4
+    },
+    {
+     "from": "them",
+     "text": "You've been sending these to me for a year. He just changed your contact name.",
+     "typing": 1.8
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 37,
+   "time": "00:41"
+  },
+  "caption": "Dramatised story. He finally said it out loud. His brother had been making sure she heard it for a year.\n\n#textstory #crush #wrongchat #plottwist",
+  "send_to": "your sibling, who would absolutely do this",
+  "twist": "He just changed your contact name.",
+  "ab": "series-wrong-chat",
+  "experiment": {
+   "name": "series-test",
+   "arm": "wrong-chat",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-un-01",
+  "account": "brand",
+  "format": "Unsent",
+  "series": "Unsent",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "unsent",
+   "contact": "Dad",
+   "items": [
+    {
+     "system": "15 March 2024"
+    },
+    {
+     "from": "them",
+     "text": "Happy birthday son. Proud of you."
+    },
+    {
+     "system": "Today 21:40"
+    },
+    {
+     "draft": "I got the job"
+    },
+    {
+     "draft": "can we talk"
+    },
+    {
+     "draft": "I'm sorry about what I said at mum's funeral",
+     "hold": 2.2
+    },
+    {
+     "draft": "happy birthday",
+     "send": true
+    },
+    {
+     "from": "them",
+     "text": "I could see you typing for 20 minutes.",
+     "typing": 2.2
+    },
+    {
+     "from": "them",
+     "text": "Send the other one.",
+     "typing": 1.2
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 41,
+   "time": "21:40"
+  },
+  "caption": "Dramatised story. Twenty minutes of typing, two words sent, and a dad who saw all of it.\n\n#unsent #dad #textstory #shortstory",
+  "send_to": "the parent you still haven't called back",
+  "twist": "I could see you typing for 20 minutes.",
+  "ab": "series-unsent",
+  "experiment": {
+   "name": "series-test",
+   "arm": "unsent",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-sec-04",
+  "account": "brand",
+  "format": "Story film (creepy)",
+  "content_type": "Story",
+  "composition": "SecretsFilm",
+  "props": {
+   "tone": "creepy",
+   "hook": "One morning, everyone's biggest secret is floating above their head.",
+   "street": [
+    "There's an extra stair at night.",
+    "I hear knocking inside the wall.",
+    "I haven't slept since Tuesday."
+   ],
+   "people": [
+    {
+     "label": "Your neighbour.",
+     "cast": "neighbour",
+     "bg": "car",
+     "note": "I have a key to your house.",
+     "mood": "calm"
+    },
+    {
+     "label": "The barista.",
+     "cast": "barista",
+     "bg": "cafe",
+     "note": "I know where you live.",
+     "mood": "calm"
+    },
+    {
+     "label": "The old man at the bus stop.",
+     "cast": "stranger",
+     "bg": "street",
+     "note": "I watch you walk home every night.",
+     "mood": "calm"
+    }
+   ],
+   "you": "You don't look up. You don't want to read yours.",
+   "reveal": {
+    "cast": "mom",
+    "setup": "Mom's still up, watching the hallway.",
+    "note": "You never had a sister. Who do you keep talking to?",
+    "after": "She doesn't know you can read it.",
+    "look": "Then she reads yours. And smiles."
+   },
+   "ask": "What would yours say?",
+   "place": "city"
+  },
+  "caption": "the day everyone's secret floated above their head, mom's made the whole house go quiet. Dramatised story.\n\n#creepy #horror #scary #animation #secrets",
+  "parked_reason": "Muneer 30 Nov: no animated posts, text only",
+  "ab": "series-floating-secrets",
+  "series": "Floating Secrets",
+  "experiment": {
+   "name": "series-test",
+   "arm": "floating-secrets",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-sm-01",
+  "account": "brand",
+  "format": "Small Mercies",
+  "series": "Small Mercies",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "baker": {
+     "skin": "#e0ac83",
+     "hair": "#6b3b1f",
+     "hairStyle": "bun",
+     "top": "#f4efe8"
+    },
+    "man": {
+     "skin": "#a86f4c",
+     "hair": "#8b8580",
+     "hairStyle": "short",
+     "top": "#5b4a3a",
+     "grey": true,
+     "beard": true
+    }
+   },
+   "beats": [
+    {
+     "caption": "Every evening at closing, the bakery gives one loaf to the same man.",
+     "set": "cafe",
+     "people": [
+      "baker",
+      "man"
+     ],
+     "acts": {
+      "baker": {
+       "emotion": "happy",
+       "look": "right"
+      },
+      "man": {
+       "look": "down"
+      }
+     },
+     "things": [
+      "bread"
+     ]
+    },
+    {
+     "caption": "Six years. He never says much. He always says thank you.",
+     "people": [
+      "man"
+     ],
+     "acts": {
+      "man": {
+       "emotion": "happy"
+      }
+     }
+    },
+    {
+     "caption": "Tonight, he pays. With an envelope.",
+     "people": [
+      "baker",
+      "man"
+     ],
+     "acts": {
+      "baker": {
+       "emotion": "neutral"
+      },
+      "man": {
+       "emotion": "smirk"
+      }
+     },
+     "things": [
+      "envelope"
+     ]
+    },
+    {
+     "caption": "Inside: the bakery's rent. For the next ten years.",
+     "people": [
+      "baker"
+     ],
+     "acts": {
+      "baker": {
+       "emotion": "shocked"
+      }
+     },
+     "shake": true
+    },
+    {
+     "caption": "He won the lottery on Tuesday. The bakery was the first place he went.",
+     "people": [
+      "man"
+     ],
+     "acts": {
+      "man": {
+       "emotion": "happy"
+      }
+     },
+     "flash": true,
+     "dur": 4.6
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 38
+  },
+  "caption": "Dramatised story. Six years of free bread, paid back in one envelope.\n\n#smallmercies #kindness #shortstory #wholesome",
+  "send_to": "the person who would give away the last loaf",
+  "twist": "Inside: the bakery's rent. For the next ten years.",
+  "ab": "series-small-mercies",
+  "experiment": {
+   "name": "series-test",
+   "arm": "small-mercies",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-rate-04",
+  "account": "brand",
+  "content_type": "Prompt",
+  "format": "Rate it 1-10",
+  "composition": "TextReel",
+  "seconds": 9,
+  "props": {
+   "bg": "plain",
+   "seconds": 9,
+   "layout": "scale",
+   "kicker": "How bad is it?",
+   "title": "Cancelling plans by text 10 minutes before you were meant to meet.",
+   "cta": "Rate it 1 to 10",
+   "seed": 2,
+   "music": {
+    "mood": "awkward",
+    "turn": "10",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "cancelling plans 10 minutes before you meet, by text\n\n#cancelledplans #friendship #etiquette #relatable",
+  "ab": "series-baseline",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-bld-01",
+  "account": "brand",
+  "format": "The Building",
+  "series": "The Building",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "old": {
+     "skin": "#e0ac83",
+     "hair": "#cfcfcf",
+     "hairStyle": "short",
+     "top": "#6b4f3a",
+     "grey": true,
+     "beard": true
+    },
+    "nurse": {
+     "skin": "#6b4430",
+     "hair": "#1a1110",
+     "hairStyle": "bun",
+     "top": "#5fa8a0"
+    }
+   },
+   "beats": [
+    {
+     "caption": "Flat 3B sets the table for two every night. He lives alone.",
+     "set": "building",
+     "lit": [
+      "3B"
+     ],
+     "window": "3B",
+     "windowZoom": [
+      1,
+      2.4
+     ],
+     "dur": 4.2
+    },
+    {
+     "caption": "Two plates. Two forks. Nine o'clock, every night.",
+     "set": "flat",
+     "people": [
+      "old"
+     ],
+     "clock": "21:00",
+     "acts": {
+      "old": {
+       "look": "down"
+      }
+     }
+    },
+    {
+     "caption": "At 21:05, someone knocks.",
+     "clock": "21:05",
+     "acts": {
+      "old": {
+       "look": "right",
+       "emotion": "happy"
+      }
+     },
+     "flash": true
+    },
+    {
+     "caption": "She's from 2C. Night shift nurse. She hasn't paid for dinner in a year.",
+     "people": [
+      "old",
+      "nurse"
+     ],
+     "acts": {
+      "old": {
+       "emotion": "happy",
+       "look": "right"
+      },
+      "nurse": {
+       "emotion": "happy",
+       "look": "left"
+      }
+     }
+    },
+    {
+     "caption": "She thinks he's just a kind neighbour.",
+     "people": [
+      "nurse"
+     ],
+     "acts": {
+      "nurse": {
+       "emotion": "happy"
+      }
+     }
+    },
+    {
+     "caption": "He's the father she was told had died. He moved in to be close. He's never found the words.",
+     "set": "building",
+     "lit": [
+      "3B",
+      "2C"
+     ],
+     "window": "2C",
+     "windowZoom": [
+      2.2,
+      1
+     ],
+     "dur": 5.5
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 23
+  },
+  "caption": "Dramatised story. Flat 3B. Every night at nine, two plates.\n\n#thebuilding #neighbours #shortstory #animation",
+  "send_to": "your dad, or anyone who shows love with food",
+  "twist": "He's the father she was told had died.",
+  "ab": "series-the-building",
+  "experiment": {
+   "name": "series-test",
+   "arm": "the-building",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-un-02",
+  "account": "brand",
+  "format": "Unsent",
+  "series": "Unsent",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "unsent",
+   "contact": "Sam ❤️",
+   "items": [
+    {
+     "from": "them",
+     "text": "Home late tonight, sorry x"
+    },
+    {
+     "system": "Today 19:12"
+    },
+    {
+     "draft": "i think we should talk"
+    },
+    {
+     "draft": "are you happy with us"
+    },
+    {
+     "draft": "i found the ring box in your coat",
+     "hold": 2
+    },
+    {
+     "draft": "what do you want for dinner",
+     "send": true
+    },
+    {
+     "from": "them",
+     "text": "Don't panic.",
+     "typing": 2
+    },
+    {
+     "from": "them",
+     "text": "I found yours in your gym bag last week.",
+     "typing": 1.6
+    },
+    {
+     "from": "them",
+     "text": "So. Who's asking first?",
+     "typing": 1.4
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 42,
+   "time": "19:12"
+  },
+  "caption": "Dramatised story. She found a ring in his coat. He'd already found one in her gym bag.\n\n#unsent #proposal #couples #plottwist",
+  "send_to": "your partner, very casually",
+  "twist": "I found yours in your gym bag last week.",
+  "ab": "series-unsent",
+  "experiment": {
+   "name": "series-test",
+   "arm": "unsent",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-wyr-04",
+  "account": "brand",
+  "content_type": "Prompt",
+  "format": "Would you rather",
+  "composition": "TextReel",
+  "seconds": 10,
+  "props": {
+   "bg": "plain",
+   "seconds": 10,
+   "layout": "choice",
+   "title": "Pick one. Forever.",
+   "cta": "Which one, and why?",
+   "seed": 3,
+   "items": [
+    "Always know what people really think of you",
+    "Never find out"
+   ],
+   "music": {
+    "mood": "uneasy",
+    "turn": "forever.",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "knowing everything might be the heavier option.\n\n#wouldyourather #honesty #deepthoughts #relatable",
+  "ab": "series-baseline",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-sec-05",
+  "account": "brand",
+  "format": "Story film (twist)",
+  "content_type": "Story",
+  "composition": "SecretsFilm",
+  "props": {
+   "tone": "twist",
+   "hook": "One morning, everyone's biggest secret is floating above their head.",
+   "street": [
+    "I read the last page first.",
+    "I wear my ex's hoodie to sleep.",
+    "I've never told anyone my real name."
+   ],
+   "people": [
+    {
+     "label": "The lifeguard.",
+     "cast": "coach",
+     "bg": "beach",
+     "note": "I can't swim.",
+     "mood": "nervous"
+    },
+    {
+     "label": "The waiter.",
+     "cast": "barista",
+     "bg": "beach",
+     "note": "I'm saving up to leave this island.",
+     "mood": "sad"
+    },
+    {
+     "label": "Your best friend.",
+     "cast": "friend",
+     "bg": "beach",
+     "note": "I'm the one who told everyone.",
+     "mood": "nervous"
+    }
+   ],
+   "you": "You don't look up. You don't want to read yours.",
+   "reveal": {
+    "cast": "partner",
+    "setup": "Last night of the holiday.",
+    "note": "I read yours this morning. I already know.",
+    "after": "They knew before you sat down.",
+    "look": "Then they look up. At yours.",
+    "react": "cry"
+   },
+   "ask": "What would yours say?",
+   "place": "holiday"
+  },
+  "caption": "last night of the holiday, and everyone's secret is floating above their head. theirs was about yours. Dramatised story.\n\n#plottwist #holiday #relationships #animation #secrets",
+  "parked_reason": "Muneer 30 Nov: no animated posts, text only",
+  "ab": "series-floating-secrets",
+  "series": "Floating Secrets",
+  "experiment": {
+   "name": "series-test",
+   "arm": "floating-secrets",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-sm-02",
+  "account": "brand",
+  "format": "Small Mercies",
+  "series": "Small Mercies",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "her": {
+     "skin": "#e0ac83",
+     "hair": "#6b3b1f",
+     "hairStyle": "long",
+     "top": "#4f6d9a"
+    },
+    "ex": {
+     "skin": "#c68863",
+     "hair": "#3a2a1c",
+     "hairStyle": "short",
+     "top": "#3b4252"
+    }
+   },
+   "beats": [
+    {
+     "caption": "Every winter, someone clears the snow from her driveway before she wakes up.",
+     "set": "driveway",
+     "people": [
+      "her"
+     ],
+     "acts": {
+      "her": {
+       "emotion": "happy"
+      }
+     },
+     "things": [
+      "snow"
+     ]
+    },
+    {
+     "caption": "Eleven winters. No note. No name.",
+     "people": [
+      "her"
+     ],
+     "acts": {
+      "her": {
+       "look": "left"
+      }
+     }
+    },
+    {
+     "caption": "This year she stayed up and waited by the window.",
+     "set": "bedroom",
+     "people": [
+      "her"
+     ],
+     "acts": {
+      "her": {
+       "look": "right"
+      }
+     }
+    },
+    {
+     "caption": "At 4am, a car stopped. A man got out with a shovel.",
+     "set": "driveway",
+     "people": [
+      "ex"
+     ],
+     "acts": {
+      "ex": {
+       "look": "down"
+      }
+     },
+     "things": [
+      "snow",
+      "shovel"
+     ]
+    },
+    {
+     "caption": "Her ex-husband. Divorced eleven years ago. He's never missed a winter.",
+     "people": [
+      "her",
+      "ex"
+     ],
+     "acts": {
+      "her": {
+       "emotion": "cry"
+      },
+      "ex": {
+       "emotion": "guilty",
+       "look": "down"
+      }
+     },
+     "flash": true,
+     "dur": 4.8,
+     "things": [
+      "snow",
+      "shovel"
+     ]
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 39
+  },
+  "caption": "Dramatised story. Eleven winters of a cleared driveway, and the last person she expected.\n\n#smallmercies #love #shortstory #wholesome",
+  "send_to": "the ex you're still friends with, or the parent who'd do this",
+  "twist": "Her ex-husband. Divorced eleven years ago.",
+  "ab": "series-small-mercies",
+  "experiment": {
+   "name": "series-test",
+   "arm": "small-mercies",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-un-03",
+  "account": "brand",
+  "format": "Unsent",
+  "series": "Unsent",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "unsent",
+   "contact": "Mum",
+   "items": [
+    {
+     "from": "them",
+     "text": "How's work going love?"
+    },
+    {
+     "system": "Today 13:05"
+    },
+    {
+     "draft": "I lost my job three weeks ago"
+    },
+    {
+     "draft": "I've been sitting in my car every day so you don't worry",
+     "hold": 1.8
+    },
+    {
+     "draft": "I can't pay rent this month"
+    },
+    {
+     "draft": "all good here! busy week",
+     "send": true
+    },
+    {
+     "from": "them",
+     "text": "I know.",
+     "typing": 2.4
+    },
+    {
+     "from": "them",
+     "text": "Look in your rear view mirror.",
+     "typing": 1.4
+    },
+    {
+     "from": "them",
+     "text": "I've parked behind you every day this week. I brought lunch.",
+     "typing": 1.6
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 43,
+   "time": "13:05"
+  },
+  "caption": "Dramatised story. Three weeks of pretending to go to work. One mum who noticed on day one.\n\n#unsent #mum #shortstory #plottwist",
+  "send_to": "your mum, who always knows anyway",
+  "twist": "I've parked behind you every day this week.",
+  "ab": "series-unsent",
+  "experiment": {
+   "name": "series-test",
+   "arm": "unsent",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-rate-09",
+  "account": "brand",
+  "format": "Rate it 1-10",
+  "content_type": "Prompt",
+  "composition": "TextReel",
+  "seconds": 9,
+  "props": {
+   "layout": "scale",
+   "bg": "plain",
+   "title": "How good are you at asking for help?",
+   "cta": "-",
+   "kicker": "Honesty check",
+   "seconds": 9,
+   "seed": 9,
+   "music": {
+    "mood": "lonely",
+    "turn": "asking",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "asking for help, the thing most of us leave too late\n\n#askingforhelp #selfgrowth #honesty #healing",
+  "ab": "series-baseline",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-bld-02",
+  "account": "brand",
+  "format": "The Building",
+  "series": "The Building",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "girl": {
+     "skin": "#c68863",
+     "hair": "#2b1a12",
+     "hairStyle": "long",
+     "top": "#4f6d9a"
+    }
+   },
+   "beats": [
+    {
+     "caption": "Every night at 3am, someone in 5D draws on the window.",
+     "set": "building",
+     "lit": [
+      "5D"
+     ],
+     "window": "5D",
+     "windowZoom": [
+      1,
+      2.3
+     ],
+     "dur": 4
+    },
+    {
+     "caption": "In 4A, she started drawing back. A sun. A cat. 'Can't sleep either?'",
+     "set": "flat",
+     "people": [
+      "girl"
+     ],
+     "clock": "03:00",
+     "acts": {
+      "girl": {
+       "emotion": "happy",
+       "look": "right"
+      }
+     }
+    },
+    {
+     "caption": "They've talked through the glass for a year. Never met.",
+     "set": "building",
+     "lit": [
+      "5D",
+      "4A"
+     ],
+     "window": "4A",
+     "windowZoom": [
+      1.8,
+      2.2
+     ]
+    },
+    {
+     "caption": "Last night, 5D wrote: 'Meet me downstairs.' She went down. Nobody came.",
+     "set": "street",
+     "people": [
+      "girl"
+     ],
+     "acts": {
+      "girl": {
+       "emotion": "sad"
+      }
+     }
+    },
+    {
+     "caption": "This morning she asked the caretaker who lives in 5D.",
+     "people": [
+      "girl"
+     ],
+     "acts": {
+      "girl": {
+       "emotion": "neutral",
+       "look": "right"
+      }
+     }
+    },
+    {
+     "caption": "'Nobody,' he said. '5D has been empty for two years.'",
+     "set": "building",
+     "lit": [
+      "5D"
+     ],
+     "window": "5D",
+     "windowZoom": [
+      2.4,
+      1.2
+     ],
+     "shake": true,
+     "dur": 5
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 24
+  },
+  "caption": "Dramatised story. Flat 5D draws on the window at 3am. Flat 5D has been empty for two years.\n\n#thebuilding #creepy #shortstory #animation",
+  "send_to": "the friend who can't sleep either",
+  "twist": "'5D has been empty for two years.'",
+  "ab": "series-the-building",
+  "experiment": {
+   "name": "series-test",
+   "arm": "the-building",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-sec-06",
+  "account": "brand",
+  "format": "Story film (guilty)",
+  "content_type": "Story",
+  "composition": "SecretsFilm",
+  "props": {
+   "tone": "guilty",
+   "hook": "One morning, everyone's biggest secret is floating above their head.",
+   "street": [
+    "I took the last biscuit. Every time.",
+    "I never returned that library book.",
+    "I faked being sick for a week."
+   ],
+   "people": [
+    {
+     "label": "Your teacher.",
+     "cast": "teacher",
+     "bg": "classroom",
+     "note": "I saw who cheated. I let it go.",
+     "mood": "calm"
+    },
+    {
+     "label": "Your cousin.",
+     "cast": "cousin",
+     "bg": "street",
+     "note": "I broke grandma's vase. Not you.",
+     "mood": "nervous"
+    },
+    {
+     "label": "The coach.",
+     "cast": "coach",
+     "bg": "park",
+     "note": "I benched you to make my son look good.",
+     "mood": "sad"
+    }
+   ],
+   "you": "You don't look up. You don't want to read yours.",
+   "reveal": {
+    "cast": "brother",
+    "setup": "Your brother's still up.",
+    "note": "I took the blame in 2014 so you wouldn't. I'd do it again.",
+    "after": "He never told you.",
+    "look": "Then he looks up. At yours.",
+    "react": "smile"
+   },
+   "ask": "What would yours say?",
+   "place": "city"
+  },
+  "caption": "your brother took the blame for you years ago and never said a word. Dramatised story.\n\n#siblings #brothers #guilt #animation #secrets",
+  "parked_reason": "Muneer 30 Nov: no animated posts, text only",
+  "ab": "series-floating-secrets",
+  "series": "Floating Secrets",
+  "experiment": {
+   "name": "series-test",
+   "arm": "floating-secrets",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-sm-03",
+  "account": "brand",
+  "format": "Small Mercies",
+  "series": "Small Mercies",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "teach": {
+     "skin": "#f1c9a5",
+     "hair": "#c9a45c",
+     "hairStyle": "bun",
+     "top": "#7fbf9f",
+     "grey": true
+    },
+    "kid": {
+     "skin": "#8d5a3b",
+     "hair": "#1a1110",
+     "hairStyle": "short",
+     "top": "#d96f6f"
+    }
+   },
+   "beats": [
+    {
+     "caption": "For a whole school year, a teacher quietly paid for one boy's lunch.",
+     "set": "cafe",
+     "people": [
+      "teach",
+      "kid"
+     ],
+     "acts": {
+      "teach": {
+       "emotion": "happy"
+      },
+      "kid": {
+       "look": "down"
+      }
+     }
+    },
+    {
+     "caption": "She never told him. He never knew.",
+     "people": [
+      "kid"
+     ],
+     "acts": {
+      "kid": {
+       "emotion": "happy"
+      }
+     }
+    },
+    {
+     "caption": "Twenty years later, the bank calls her about her mortgage.",
+     "set": "flat",
+     "people": [
+      "teach"
+     ],
+     "clock": "10:15",
+     "acts": {
+      "teach": {
+       "phone": true,
+       "emotion": "shocked"
+      }
+     }
+    },
+    {
+     "caption": "It's been paid off. In full.",
+     "people": [
+      "teach"
+     ],
+     "acts": {
+      "teach": {
+       "emotion": "shocked",
+       "phone": true
+      }
+     },
+     "shake": true
+    },
+    {
+     "caption": "The payment reference just says: 'lunch money'.",
+     "people": [
+      "teach"
+     ],
+     "acts": {
+      "teach": {
+       "emotion": "cry",
+       "phone": true
+      }
+     },
+     "flash": true,
+     "dur": 4.5
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 40
+  },
+  "caption": "Dramatised story. She paid for a boy's lunch for one school year. He paid her back with interest.\n\n#smallmercies #teacher #kindness #shortstory",
+  "send_to": "a teacher who changed your life",
+  "twist": "The payment reference just says: 'lunch money'.",
+  "ab": "series-small-mercies",
+  "experiment": {
+   "name": "series-test",
+   "arm": "small-mercies",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-un-04",
+  "account": "brand",
+  "format": "Unsent",
+  "series": "Unsent",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "unsent",
+   "contact": "Leo (2009)",
+   "items": [
+    {
+     "system": "Summer 2009"
+    },
+    {
+     "from": "them",
+     "text": "Same lake next summer. Promise."
+    },
+    {
+     "system": "Today 23:51"
+    },
+    {
+     "draft": "is this still Leo's number"
+    },
+    {
+     "draft": "it's me. from the lake"
+    },
+    {
+     "draft": "I never stopped thinking about that summer",
+     "hold": 2
+    },
+    {
+     "draft": "hi leo",
+     "send": true
+    },
+    {
+     "from": "them",
+     "text": "This is Leo's daughter.",
+     "typing": 2.6
+    },
+    {
+     "from": "them",
+     "text": "He kept this number paying for fifteen years in case you ever texted.",
+     "typing": 1.8
+    },
+    {
+     "from": "them",
+     "text": "He's at the lake. I'm driving you there.",
+     "typing": 1.4
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 44,
+   "time": "23:51"
+  },
+  "caption": "Dramatised story. She waited fifteen years to send two words. He'd been paying for the number the whole time.\n\n#unsent #firstlove #shortstory #plottwist",
+  "send_to": "the friend who still talks about their first love",
+  "twist": "He kept this number paying for fifteen years in case you ever texted.",
+  "ab": "series-unsent",
+  "experiment": {
+   "name": "series-test",
+   "arm": "unsent",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-wyr-05",
+  "account": "brand",
+  "content_type": "Prompt",
+  "format": "Would you rather",
+  "composition": "TextReel",
+  "seconds": 10,
+  "props": {
+   "bg": "plain",
+   "seconds": 10,
+   "layout": "choice",
+   "title": "Your best friend has to pick one:",
+   "cta": "Which one, and why?",
+   "seed": 0,
+   "items": [
+    "Tell you the brutal truth, always",
+    "Protect your feelings, always"
+   ],
+   "voice": true,
+   "say": "Your best friend has to pick one: Tell you the brutal truth, always, or Protect your feelings, always?",
+   "music": {
+    "mood": "longing",
+    "turn": "one:",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "the truth, gently, is the dream.\n\n#wouldyourather #bestfriend #honesty #friendship",
+  "ab": "series-baseline",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-bld-03",
+  "account": "brand",
+  "format": "The Building",
+  "series": "The Building",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "care": {
+     "skin": "#a86f4c",
+     "hair": "#8b8580",
+     "hairStyle": "short",
+     "top": "#3d6b3a",
+     "grey": true
+    },
+    "kid": {
+     "skin": "#f1c9a5",
+     "hair": "#c9a45c",
+     "hairStyle": "short",
+     "top": "#d96f6f"
+    },
+    "lady": {
+     "skin": "#8d5a3b",
+     "hair": "#1a1110",
+     "hairStyle": "long",
+     "top": "#7c5cbf"
+    }
+   },
+   "beats": [
+    {
+     "caption": "The caretaker in 1A knows everyone's secret.",
+     "set": "building",
+     "lit": [
+      "1A"
+     ],
+     "window": "1A",
+     "windowZoom": [
+      1,
+      2.3
+     ],
+     "dur": 3.6
+    },
+    {
+     "caption": "He knows who in 2B can't pay rent. He fixed their heating for free.",
+     "set": "flat",
+     "people": [
+      "care"
+     ],
+     "acts": {
+      "care": {
+       "emotion": "happy",
+       "look": "down"
+      }
+     }
+    },
+    {
+     "caption": "He knows 6A's son sleeps in the stairwell after fights. He leaves the light on.",
+     "people": [
+      "care",
+      "kid"
+     ],
+     "acts": {
+      "kid": {
+       "emotion": "sad"
+      }
+     }
+    },
+    {
+     "caption": "Nobody knows his secret.",
+     "people": [
+      "care"
+     ],
+     "acts": {
+      "care": {
+       "emotion": "smirk"
+      }
+     },
+     "dur": 2.4
+    },
+    {
+     "caption": "He owns the whole building. And every year, he quietly lowers the rent.",
+     "set": "building",
+     "lit": [
+      "1A",
+      "2B",
+      "6A",
+      "3B",
+      "4C",
+      "5B"
+     ],
+     "cam": {
+      "x": 0,
+      "y": 0,
+      "zoom": 1.6
+     },
+     "camTo": {
+      "x": 0,
+      "y": 0,
+      "zoom": 1
+     },
+     "flash": true,
+     "dur": 5
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 25
+  },
+  "caption": "Dramatised story. The caretaker in 1A knows every secret in the building. Nobody knows his.\n\n#thebuilding #kindness #shortstory #animation",
+  "send_to": "the neighbour who always looks out for everyone",
+  "twist": "He owns the whole building.",
+  "ab": "series-the-building",
+  "experiment": {
+   "name": "series-test",
+   "arm": "the-building",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-rate-10",
+  "account": "brand",
+  "format": "Rate it 1-10",
+  "content_type": "Prompt",
+  "composition": "TextReel",
+  "seconds": 9,
+  "props": {
+   "layout": "scale",
+   "bg": "plain",
+   "title": "How good are you at forgiving people who never said sorry?",
+   "cta": "-",
+   "kicker": "Honesty check",
+   "seconds": 9,
+   "seed": 11,
+   "music": {
+    "mood": "ache",
+    "turn": "never",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "forgiving someone who never said sorry, the quiet kind of strong\n\n#forgiveness #healing #selfgrowth #lettinggo",
+  "ab": "series-baseline",
+  "remix_of": "igb-rate-05",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-sm-04",
+  "account": "brand",
+  "format": "Small Mercies",
+  "series": "Small Mercies",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "gran": {
+     "skin": "#a86f4c",
+     "hair": "#8b8580",
+     "hairStyle": "bun",
+     "top": "#c96f8f",
+     "grey": true
+    },
+    "kid": {
+     "skin": "#a86f4c",
+     "hair": "#1a1110",
+     "hairStyle": "short",
+     "top": "#4f8a4a"
+    }
+   },
+   "beats": [
+    {
+     "caption": "Grandma learned to read at 60. She never told anyone why.",
+     "set": "bedroom",
+     "people": [
+      "gran"
+     ],
+     "acts": {
+      "gran": {
+       "look": "down"
+      }
+     }
+    },
+    {
+     "caption": "Every night for two years, she practised with her grandson's school books.",
+     "people": [
+      "gran",
+      "kid"
+     ],
+     "acts": {
+      "gran": {
+       "emotion": "happy"
+      },
+      "kid": {
+       "emotion": "happy"
+      }
+     }
+    },
+    {
+     "caption": "The first thing she read on her own was a box of letters from the attic.",
+     "people": [
+      "gran"
+     ],
+     "acts": {
+      "gran": {
+       "look": "down"
+      }
+     },
+     "things": [
+      "letters"
+     ]
+    },
+    {
+     "caption": "Love letters from grandpa. Fifty years of them. He'd written one every week.",
+     "people": [
+      "gran"
+     ],
+     "acts": {
+      "gran": {
+       "emotion": "cry"
+      }
+     },
+     "flash": true
+    },
+    {
+     "caption": "He knew she couldn't read them. He wrote them anyway, in case she ever could.",
+     "people": [
+      "gran"
+     ],
+     "acts": {
+      "gran": {
+       "emotion": "happy"
+      }
+     },
+     "dur": 4.8
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 41
+  },
+  "caption": "Dramatised story. She learned to read at 60 to open one box in the attic.\n\n#smallmercies #grandparents #love #shortstory",
+  "send_to": "your grandma, or whoever writes you the best messages",
+  "twist": "He knew she couldn't read them. He wrote them anyway",
+  "ab": "series-small-mercies",
+  "experiment": {
+   "name": "series-test",
+   "arm": "small-mercies",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-sec-07",
+  "account": "brand",
+  "format": "Story film (funny)",
+  "content_type": "Story",
+  "composition": "SecretsFilm",
+  "props": {
+   "tone": "funny",
+   "hook": "One morning, everyone's biggest secret is floating above their head.",
+   "street": [
+    "I've never finished a film awake.",
+    "I talk to the dog in an accent.",
+    "I googled how to boil an egg. Today."
+   ],
+   "people": [
+    {
+     "label": "The waiter.",
+     "cast": "barista",
+     "bg": "beach",
+     "note": "I spell your name wrong on purpose.",
+     "mood": "shy"
+    },
+    {
+     "label": "The surf teacher.",
+     "cast": "coach",
+     "bg": "beach",
+     "note": "I've never actually surfed.",
+     "mood": "nervous"
+    },
+    {
+     "label": "The bus driver.",
+     "cast": "driver",
+     "bg": "bus",
+     "note": "I take the long way. I like the view.",
+     "mood": "proud"
+    }
+   ],
+   "you": "You don't look up. You don't want to read yours.",
+   "reveal": {
+    "cast": "grandma",
+    "setup": "Gran's on her phone again.",
+    "note": "I'm the anonymous account that likes all your posts.",
+    "after": "She doesn't know you can read it.",
+    "look": "Then she looks up. At yours."
+   },
+   "ask": "What would yours say?",
+   "place": "holiday"
+  },
+  "caption": "family holiday, and gran's secret is floating right above her sunhat. turns out you're her favourite. Dramatised story.\n\n#funny #grandma #holiday #wholesome #animation",
+  "parked_reason": "Muneer 30 Nov: no animated posts, text only",
+  "ab": "series-floating-secrets",
+  "series": "Floating Secrets",
+  "experiment": {
+   "name": "series-test",
+   "arm": "floating-secrets",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-un-05",
+  "account": "brand",
+  "format": "Unsent",
+  "series": "Unsent",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "unsent",
+   "contact": "Jess (work)",
+   "items": [
+    {
+     "from": "them",
+     "text": "Big presentation tomorrow, wish me luck!"
+    },
+    {
+     "system": "Today 18:20"
+    },
+    {
+     "draft": "you know that report was mine"
+    },
+    {
+     "draft": "I'm going to HR tomorrow"
+    },
+    {
+     "draft": "I thought we were friends",
+     "hold": 1.6
+    },
+    {
+     "draft": "great presentation today!",
+     "send": true
+    },
+    {
+     "from": "them",
+     "text": "Thanks.",
+     "typing": 1.8
+    },
+    {
+     "from": "them",
+     "text": "I told HR this morning that it was your work.",
+     "typing": 1.6
+    },
+    {
+     "from": "them",
+     "text": "They're making you team lead. I asked to keep that quiet until Monday.",
+     "typing": 1.8
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 45,
+   "time": "18:20"
+  },
+  "caption": "Dramatised story. He was ready to go to HR. She'd already been.\n\n#unsent #work #coworkers #plottwist",
+  "send_to": "the coworker who always gives you credit",
+  "twist": "I told HR this morning that it was your work.",
+  "ab": "series-unsent",
+  "experiment": {
+   "name": "series-test",
+   "arm": "unsent",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-wyr-06",
+  "account": "brand",
+  "content_type": "Prompt",
+  "format": "Would you rather",
+  "composition": "TextReel",
+  "seconds": 10,
+  "props": {
+   "bg": "plain",
+   "seconds": 10,
+   "layout": "choice",
+   "title": "Would you rather have…",
+   "cta": "Which one, and why?",
+   "seed": 1,
+   "items": [
+    "One friend who would do anything for you",
+    "Ten friends who are always fun"
+   ],
+   "voice": true,
+   "say": "Would you rather have… One friend who would do anything for you, or Ten friends who are always fun?",
+   "music": {
+    "mood": "tender",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "quality over quantity, every time.\n\n#wouldyourather #friendship #bestfriend #realtalk",
+  "ab": "series-baseline",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-bld-04",
+  "account": "brand",
+  "format": "The Building",
+  "series": "The Building",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "man": {
+     "skin": "#c68863",
+     "hair": "#3a2a1c",
+     "hairStyle": "short",
+     "top": "#c9a45c"
+    },
+    "old": {
+     "skin": "#e0ac83",
+     "hair": "#cfcfcf",
+     "hairStyle": "short",
+     "top": "#6b4f3a",
+     "grey": true,
+     "beard": true
+    }
+   },
+   "beats": [
+    {
+     "caption": "6C throws a party every Friday. Nobody has ever been invited.",
+     "set": "building",
+     "lit": [
+      "6C"
+     ],
+     "window": "6C",
+     "windowZoom": [
+      1,
+      2.3
+     ],
+     "dur": 3.8
+    },
+    {
+     "caption": "Tonight, 3B finally goes up to complain about the noise.",
+     "set": "street",
+     "people": [
+      "old"
+     ],
+     "acts": {
+      "old": {
+       "emotion": "angry"
+      }
+     }
+    },
+    {
+     "caption": "The door opens. Music. Food. Thirty chairs. Every one of them empty.",
+     "set": "flat",
+     "people": [
+      "man"
+     ],
+     "acts": {
+      "man": {
+       "emotion": "happy",
+       "look": "left"
+      }
+     }
+    },
+    {
+     "caption": "Each chair has a name card. Every name in the building.",
+     "people": [
+      "old"
+     ],
+     "acts": {
+      "old": {
+       "emotion": "shocked"
+      }
+     },
+     "shake": true
+    },
+    {
+     "caption": "He's posted an invitation to every flat, every week, for three years.",
+     "people": [
+      "man"
+     ],
+     "acts": {
+      "man": {
+       "emotion": "sad",
+       "look": "down"
+      }
+     }
+    },
+    {
+     "caption": "3B goes quiet. He's been taking them out of everyone's post. He was afraid of a building full of friends.",
+     "set": "building",
+     "lit": [
+      "6C",
+      "3B"
+     ],
+     "window": "3B",
+     "windowZoom": [
+      2.3,
+      1
+     ],
+     "flash": true,
+     "dur": 5.5
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 26
+  },
+  "caption": "Dramatised story. 6C invites the whole building every Friday. Someone has been making sure nobody comes.\n\n#thebuilding #neighbours #shortstory #plottwist",
+  "send_to": "the neighbour you've never actually spoken to",
+  "twist": "He's been taking them out of everyone's post.",
+  "ab": "series-the-building",
+  "experiment": {
+   "name": "series-test",
+   "arm": "the-building",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-rate-11",
+  "account": "brand",
+  "format": "Rate it 1-10",
+  "content_type": "Prompt",
+  "composition": "TextReel",
+  "seconds": 9,
+  "props": {
+   "layout": "scale",
+   "bg": "plain",
+   "title": "How good are you at leaving a friendship that stopped feeling like home?",
+   "cta": "-",
+   "kicker": "Honesty check",
+   "seconds": 9,
+   "seed": 12,
+   "music": {
+    "mood": "nostalgic",
+    "turn": "stopped",
+    "ending": "hang",
+    "style": "old"
+   }
+  },
+  "caption": "outgrowing a friendship you used to call home\n\n#friendship #outgrowing #lettinggo #growth",
+  "ab": "series-baseline",
+  "remix_of": "igb-rate-05",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-sm-05",
+  "account": "brand",
+  "format": "Small Mercies",
+  "series": "Small Mercies",
+  "content_type": "Dramatised story",
+  "composition": "SceneReel",
+  "props": {
+   "cast": {
+    "her": {
+     "skin": "#c68863",
+     "hair": "#2b1a12",
+     "hairStyle": "long",
+     "top": "#e3a03a"
+    },
+    "man": {
+     "skin": "#e0ac83",
+     "hair": "#8b8580",
+     "hairStyle": "short",
+     "top": "#5b4a3a",
+     "grey": true
+    }
+   },
+   "beats": [
+    {
+     "caption": "Thirty years ago, a stranger texted her by mistake: 'I didn't get the job.'",
+     "set": "bedroom",
+     "people": [
+      "her"
+     ],
+     "acts": {
+      "her": {
+       "phone": true
+      }
+     }
+    },
+    {
+     "caption": "She wrote back anyway: 'Their loss. Try again tomorrow.'",
+     "people": [
+      "her"
+     ],
+     "acts": {
+      "her": {
+       "emotion": "happy",
+       "phone": true
+      }
+     }
+    },
+    {
+     "caption": "Every birthday since, a card arrives. Signed 'the wrong number'.",
+     "set": "flat",
+     "people": [
+      "her"
+     ],
+     "acts": {
+      "her": {
+       "emotion": "happy"
+      }
+     },
+     "things": [
+      "envelope"
+     ]
+    },
+    {
+     "caption": "Tonight, her son brings his fiancée's family to dinner.",
+     "set": "dinner",
+     "people": [
+      "her",
+      "man"
+     ],
+     "acts": {
+      "man": {
+       "emotion": "shocked"
+      },
+      "her": {
+       "emotion": "happy"
+      }
+     }
+    },
+    {
+     "caption": "The father shakes her hand and goes pale. 'Their loss,' he whispers. 'Try again tomorrow.'",
+     "people": [
+      "her",
+      "man"
+     ],
+     "acts": {
+      "her": {
+       "emotion": "shocked"
+      },
+      "man": {
+       "emotion": "cry"
+      }
+     },
+     "flash": true,
+     "dur": 5
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 42
+  },
+  "caption": "Dramatised story. One kind reply to a wrong number. Thirty years later, he walked into her dining room.\n\n#smallmercies #kindness #strangers #shortstory",
+  "send_to": "the friend who replies kindly to everyone",
+  "twist": "'Their loss,' he whispers. 'Try again tomorrow.'",
+  "ab": "series-small-mercies",
+  "experiment": {
+   "name": "series-test",
+   "arm": "small-mercies",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-sec-08",
+  "account": "brand",
+  "format": "Story film (tender)",
+  "content_type": "Story",
+  "composition": "SecretsFilm",
+  "props": {
+   "tone": "tender",
+   "hook": "One morning, everyone's biggest secret is floating above their head.",
+   "street": [
+    "I still sleep with my old teddy.",
+    "I sing in the car. Badly.",
+    "I kept every birthday card."
+   ],
+   "people": [
+    {
+     "label": "The bus driver.",
+     "cast": "driver",
+     "bg": "bus",
+     "note": "I wave at every kid. Mine moved away.",
+     "mood": "calm"
+    },
+    {
+     "label": "The barista.",
+     "cast": "barista",
+     "bg": "cafe",
+     "note": "I write your name extra neat on purpose.",
+     "mood": "shy"
+    },
+    {
+     "label": "Your teacher.",
+     "cast": "teacher",
+     "bg": "classroom",
+     "note": "I keep the drawing you gave me in 2014.",
+     "mood": "proud"
+    }
+   ],
+   "you": "You don't look up. You know what yours says.",
+   "reveal": {
+    "cast": "grandma",
+    "setup": "Grandma's folding laundry by the window.",
+    "note": "I only learned to read at 60. Your letters were the first I read alone.",
+    "after": "She doesn't know you can read it.",
+    "look": "Then she looks up. At yours."
+   },
+   "ask": "What would yours say?",
+   "place": "city"
+  },
+  "caption": "grandma kept every letter, and finally read them herself. Dramatised story.\n\n#grandma #family #tender #animation",
+  "parked_reason": "Muneer 30 Nov: no animated posts, text only",
+  "experiment": {
+   "name": "series-test",
+   "arm": "floating-secrets",
+   "role": "test"
+  },
+  "series": "Floating Secrets",
+  "ab": "series-floating-secrets",
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-un-06",
+  "account": "brand",
+  "format": "Unsent",
+  "series": "Unsent",
+  "content_type": "Dramatised story",
+  "composition": "ThreadReel",
+  "props": {
+   "mode": "unsent",
+   "contact": "Ben",
+   "items": [
+    {
+     "from": "them",
+     "text": "We had the baby. A girl."
+    },
+    {
+     "system": "Today 07:15"
+    },
+    {
+     "draft": "I'm sorry I wasn't at your wedding"
+    },
+    {
+     "draft": "I was outside the church the whole time",
+     "hold": 1.8
+    },
+    {
+     "draft": "I couldn't make myself walk in"
+    },
+    {
+     "draft": "congrats on the baby",
+     "send": true
+    },
+    {
+     "from": "them",
+     "text": "Thanks.",
+     "typing": 2
+    },
+    {
+     "from": "them",
+     "text": "I saw you outside the church.",
+     "typing": 1.4
+    },
+    {
+     "from": "them",
+     "text": "We named her after you.",
+     "typing": 1.6
+    }
+   ],
+   "music": {
+    "style": "old"
+   },
+   "seed": 46,
+   "time": "07:15"
+  },
+  "caption": "Dramatised story. He stood outside his brother's wedding and never went in. His brother saw.\n\n#unsent #brothers #family #shortstory",
+  "send_to": "your brother or sister",
+  "twist": "We named her after you.",
+  "ab": "series-unsent",
+  "experiment": {
+   "name": "series-test",
+   "arm": "unsent",
+   "role": "test"
+  },
+  "not_before": "2026-12-23"
+ },
+ {
+  "code": "igb-rate-13",
+  "account": "brand",
+  "content_type": "Prompt",
+  "format": "Rate it 1-10",
+  "composition": "TextReel",
+  "seconds": 9,
+  "props": {
+   "bg": "plain",
+   "seconds": 9,
+   "layout": "scale",
+   "kicker": "Honesty check",
+   "title": "How good are you at saying no without explaining why?",
+   "cta": "Rate it 1 to 10",
+   "seed": 2,
+   "music": {
+    "mood": "bold",
+    "turn": "without",
+    "ending": "resolve",
+    "style": "old"
+   }
+  },
+  "caption": "saying no without a three-paragraph explanation attached. 1 = sorry so sorry, 10 = no. full stop\n\n#boundaries #peoplepleaser #sayingno #selfgrowth",
+  "ab": "series-baseline",
+  "remix_of": "igb-rate-05",
+  "parked_note": "13 Dec: sprint re-ordered (Muneer) - already-measured formats parked",
+  "experiment": {
+   "name": "series-test",
+   "arm": "baseline",
+   "role": "control"
+  },
+  "not_before": "2026-12-23"
+ }
+]

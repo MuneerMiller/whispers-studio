@@ -9,7 +9,12 @@ import { account, ig } from './lib.mjs';
 const name = process.argv[2];
 // Story films have their own lane: `node scripts/next.mjs brand film` gives the next film; without "film" films are skipped.
 const lane = process.argv[3] === 'film';
-const queue = JSON.parse(fs.readFileSync('plan/queue.json', 'utf8')).filter((p) => p.account === name && (['SecretsFilm', 'StoryFilm'].includes(p.composition) && p.ab !== 'sprint-film') === lane); // 11 Dec: films tagged sprint-film rotate with everything else
+// 11 Dec: films tagged sprint-film rotate with everything else; 15 Dec: so do films that belong to a series test.
+const filmLane = (p) => ['SecretsFilm', 'StoryFilm'].includes(p.composition) && p.ab !== 'sprint-film' && !p.series;
+// Dated entries (15 Dec): `not_before` holds a post back until that day, `until` drops it after that day (Johannesburg dates).
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Africa/Johannesburg' });
+const inDate = (p) => (!p.not_before || today >= p.not_before) && (!p.until || today <= p.until);
+const queue = JSON.parse(fs.readFileSync('plan/queue.json', 'utf8')).filter((p) => p.account === name && filmLane(p) === lane && inDate(p));
 const done = new Set((fs.existsSync('log/posts.jsonl') ? fs.readFileSync('log/posts.jsonl', 'utf8').split('\n').filter(Boolean) : []).map((l) => JSON.parse(l).code));
 
 // Compare the start of the caption only, so small changes Instagram makes at the end (hashtags) don't matter.
