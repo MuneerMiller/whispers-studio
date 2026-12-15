@@ -33,3 +33,9 @@ test('every series episode has a twist and a person to send it to', () => {
   const q = JSON.parse(fs.readFileSync('plan/series-test.json', 'utf8'));
   for (const p of q.filter((p) => ['ThreadReel', 'SceneReel'].includes(p.composition))) { assert.ok(p.twist?.length > 8, p.code); assert.ok(p.send_to?.length > 8, p.code); }
 });
+test('no swish sound on scene changes (Muneer, 15 Dec)', async () => {
+  const { soundCues } = await import('../../remotion/src/storyboard-timing.mjs');
+  const q = JSON.parse(fs.readFileSync('plan/series-test.json', 'utf8'));
+  for (const p of q.filter((p) => p.composition === 'SceneReel')) assert.ok(!sceneTiming(p.props).cues.some((c) => c.kind === 'whoosh'), p.code);
+  assert.ok(!soundCues([{ type: 'slam', text: 'a' }, { type: 'versus', text: 'b' }]).some((c) => c.kind === 'whoosh'));
+});

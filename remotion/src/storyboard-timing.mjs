@@ -38,14 +38,14 @@ export const totalSeconds = (scenes) => { const tl = timeline(scenes); return tl
 export const soundCues = (scenes) => {
   const cues = [];
   for (const s of timeline(scenes)) {
-    if (s.start > 0 && s.transition !== 'cut') cues.push({ t: s.start, kind: 'whoosh' });
+    // no swish between scenes (Muneer, 15 Dec)
     const words = (s.text ?? '').split(/\s+/).filter(Boolean);
     if (s.type === 'slam' && s.start === 0 && s.instant !== false) cues.push({ t: 0.05, kind: 'boom' });
     else if (s.type === 'slam') words.forEach((_, i) => cues.push({ t: s.start + 0.12 + i * 0.28, kind: i === words.length - 1 ? 'boom' : 'tick' }));
     if (s.type === 'clock') cues.push({ t: s.start + 0.05, kind: 'buzz' }, { t: s.start + 0.65, kind: 'tick' }, { t: s.start + 1.0, kind: 'boom' });
     if (s.type === 'meme') cues.push({ t: s.start + 0.1, kind: 'pop' }, { t: s.start + 1.1, kind: 'boom' });
     if (s.type === 'emoji') cues.push({ t: s.start + 0.05, kind: 'pop' });
-    if (s.type === 'versus') cues.push({ t: s.start + 0.1, kind: 'whoosh' }, { t: s.start + 0.9, kind: 'boom' });
+    if (s.type === 'versus') cues.push({ t: s.start + 0.9, kind: 'boom' });
     if (s.type === 'redact') cues.push({ t: s.start + s.dur * 0.55, kind: 'ding' });
     if (s.type === 'list') (s.items ?? []).forEach((_, i) => cues.push({ t: s.start + 0.6 + i * 0.9, kind: 'pop' }));
     if (s.type === 'glitch') cues.push({ t: s.start + 0.05, kind: 'glitch' });

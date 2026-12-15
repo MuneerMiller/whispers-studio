@@ -34,11 +34,11 @@ export const sceneTiming = (props) => {
   let lastSet = null;
   beats.forEach((b, i) => {
     const at = tl[i].at;
-    if (i > 0 && b.set && b.set !== lastSet) cues.push({ t: at, kind: 'whoosh' });
+    // no swish on a change of scene (Muneer, 15 Dec): the cut itself is enough
     if (b.set) lastSet = b.set;
     if (b.phone) cues.push({ t: at + 0.3, kind: 'pop' });
     if (b.shake || b.flash) cues.push({ t: at + 0.02, kind: 'boom' });
-    if (b.split) cues.push({ t: at + 0.1, kind: 'whoosh' }, { t: at + 0.6, kind: 'ding' });
+    if (b.split) cues.push({ t: at + 0.6, kind: 'ding' });
   });
   // the countdown ticks once a second from the beat where it starts
   const ti = beats.findIndex((b) => b.timer);
