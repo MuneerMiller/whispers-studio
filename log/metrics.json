@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-15T07:41:00.626Z",
+  "updated": "2026-12-16T05:41:23.241Z",
   "posts": [
+    {
+      "code": "ig-lst-04",
+      "account": "stories",
+      "format": "List",
+      "media_id": "18158621221466894",
+      "posted_at": "2026-12-15T16:42:23+0000",
+      "permalink": "https://www.instagram.com/reel/Dg-e3vmMh3S/",
+      "views": 80,
+      "reach": 64,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 3.8,
+      "skip_rate": 56.9,
+      "likes": 1,
+      "comments": 0,
+      "follows": null,
+      "profile_visits": null,
+      "vs_median": 0.6,
+      "outlier": false
+    },
+    {
+      "code": "ig-notes-05",
+      "account": "stories",
+      "format": "Notes",
+      "media_id": "18103907774423110",
+      "posted_at": "2026-12-15T07:45:42+0000",
+      "permalink": "https://www.instagram.com/reel/Dg9hc9SN1u7/",
+      "views": 122,
+      "reach": 103,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 6,
+      "skip_rate": 52.4,
+      "likes": 1,
+      "comments": 0,
+      "follows": null,
+      "profile_visits": null,
+      "vs_median": 0.92,
+      "outlier": false
+    },
     {
       "code": "ig-rct-04",
       "account": "stories",
@@ -8,18 +50,18 @@
       "media_id": "17896202076686379",
       "posted_at": "2026-12-14T16:42:30+0000",
       "permalink": "https://www.instagram.com/reel/Dg76GWdztCx/",
-      "views": 18,
-      "reach": 7,
+      "views": 132,
+      "reach": 102,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 7.5,
-      "skip_rate": 66.7,
-      "likes": 0,
+      "avg_watch_s": 4,
+      "skip_rate": 65.4,
+      "likes": 2,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.14,
+      "vs_median": 0.99,
       "outlier": false
     },
     {
@@ -1569,7 +1611,7 @@
       "reposts": null,
       "avg_watch_s": 7.3,
       "skip_rate": 42.5,
-      "likes": 1,
+      "likes": 0,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
@@ -1611,7 +1653,7 @@
       "reposts": null,
       "avg_watch_s": 3.2,
       "skip_rate": 64.2,
-      "likes": 2,
+      "likes": 1,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
@@ -1632,7 +1674,7 @@
       "reposts": null,
       "avg_watch_s": 4.1,
       "skip_rate": 51.5,
-      "likes": 2,
+      "likes": 1,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
@@ -1758,7 +1800,7 @@
       "reposts": null,
       "avg_watch_s": 3.1,
       "skip_rate": 60,
-      "likes": 1,
+      "likes": 0,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
@@ -2039,24 +2081,66 @@
       "outlier": false
     },
     {
+      "code": "igb-lst-04",
+      "account": "brand",
+      "format": "List",
+      "media_id": "18036261869686058",
+      "posted_at": "2026-12-15T18:43:06+0000",
+      "permalink": "https://www.instagram.com/reel/Dg-srhaCFFf/",
+      "views": 97,
+      "reach": 81,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 3.1,
+      "skip_rate": 68.7,
+      "likes": 0,
+      "comments": 0,
+      "follows": null,
+      "profile_visits": null,
+      "vs_median": 0.76,
+      "outlier": false
+    },
+    {
+      "code": "igb-notes-05",
+      "account": "brand",
+      "format": "Notes",
+      "media_id": "18156908725544406",
+      "posted_at": "2026-12-15T10:43:29+0000",
+      "permalink": "https://www.instagram.com/reel/Dg91zD8JB2s/",
+      "views": 68,
+      "reach": 63,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 2.7,
+      "skip_rate": 77.8,
+      "likes": 1,
+      "comments": 0,
+      "follows": null,
+      "profile_visits": null,
+      "vs_median": 0.54,
+      "outlier": false
+    },
+    {
       "code": "igb-rct-04",
       "account": "brand",
       "format": "Receipt",
       "media_id": "17999834778117963",
       "posted_at": "2026-12-14T18:42:44+0000",
       "permalink": "https://www.instagram.com/reel/Dg8H2ViBZQ5/",
-      "views": 16,
-      "reach": 15,
+      "views": 40,
+      "reach": 37,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 2.1,
-      "skip_rate": 75,
+      "avg_watch_s": 2.7,
+      "skip_rate": 67.6,
       "likes": 0,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.12,
+      "vs_median": 0.31,
       "outlier": false
     },
     {
@@ -2067,17 +2151,17 @@
       "posted_at": "2026-12-14T10:42:15+0000",
       "permalink": "https://www.instagram.com/reel/Dg7Q4V6gdHX/",
       "views": 30,
-      "reach": 28,
+      "reach": 29,
       "shares": 0,
       "saves": 0,
       "reposts": null,
       "avg_watch_s": 2.4,
-      "skip_rate": 75.9,
+      "skip_rate": 79.3,
       "likes": 1,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.23,
+      "vs_median": 0.24,
       "outlier": false
     },
     {
@@ -2098,7 +2182,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.9,
+      "vs_median": 0.94,
       "outlier": false
     },
     {
@@ -2119,7 +2203,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.22,
+      "vs_median": 1.28,
       "outlier": false
     },
     {
@@ -2140,7 +2224,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.92,
+      "vs_median": 0.96,
       "outlier": false
     },
     {
@@ -2161,7 +2245,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.95,
+      "vs_median": 1,
       "outlier": false
     },
     {
@@ -2182,7 +2266,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.86,
+      "vs_median": 0.91,
       "outlier": false
     },
     {
@@ -2203,7 +2287,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.01,
+      "vs_median": 1.06,
       "outlier": false
     },
     {
@@ -2224,7 +2308,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.36,
+      "vs_median": 1.43,
       "outlier": false
     },
     {
@@ -2245,7 +2329,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.83,
+      "vs_median": 0.87,
       "outlier": false
     },
     {
@@ -2308,7 +2392,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.07,
+      "vs_median": 1.12,
       "outlier": false
     },
     {
@@ -2329,7 +2413,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.46,
+      "vs_median": 0.48,
       "outlier": false
     },
     {
@@ -2371,7 +2455,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.82,
+      "vs_median": 0.86,
       "outlier": false
     },
     {
@@ -2413,7 +2497,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.7,
+      "vs_median": 0.73,
       "outlier": false
     },
     {
@@ -2434,7 +2518,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.89,
+      "vs_median": 0.93,
       "outlier": false
     },
     {
@@ -2455,7 +2539,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.48,
+      "vs_median": 0.5,
       "outlier": false
     },
     {
@@ -2476,7 +2560,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.53,
+      "vs_median": 0.55,
       "outlier": false
     },
     {
@@ -2497,7 +2581,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.59,
+      "vs_median": 0.61,
       "outlier": false
     },
     {
@@ -2518,7 +2602,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.92,
+      "vs_median": 0.97,
       "outlier": false
     },
     {
@@ -2539,7 +2623,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.78,
+      "vs_median": 0.82,
       "outlier": false
     },
     {
@@ -2560,7 +2644,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.24,
+      "vs_median": 1.3,
       "outlier": false
     },
     {
@@ -2581,7 +2665,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.17,
+      "vs_median": 1.23,
       "outlier": false
     },
     {
@@ -2602,7 +2686,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.69,
+      "vs_median": 1.77,
       "outlier": false
     },
     {
@@ -2623,7 +2707,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.65,
+      "vs_median": 1.72,
       "outlier": false
     },
     {
@@ -2644,7 +2728,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.56,
+      "vs_median": 0.59,
       "outlier": false
     },
     {
@@ -2665,7 +2749,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.66,
+      "vs_median": 1.74,
       "outlier": false
     },
     {
@@ -2707,7 +2791,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.3,
+      "vs_median": 0.31,
       "outlier": false
     },
     {
@@ -2728,7 +2812,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.77,
+      "vs_median": 1.85,
       "outlier": false
     },
     {
@@ -2749,7 +2833,7 @@
       "comments": 2,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.77,
+      "vs_median": 1.85,
       "outlier": false
     },
     {
@@ -2770,7 +2854,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.56,
+      "vs_median": 1.64,
       "outlier": false
     },
     {
@@ -2791,7 +2875,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.41,
+      "vs_median": 1.48,
       "outlier": false
     },
     {
@@ -2812,7 +2896,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.56,
+      "vs_median": 1.63,
       "outlier": false
     },
     {
@@ -2833,7 +2917,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.93,
+      "vs_median": 0.98,
       "outlier": false
     },
     {
@@ -2854,7 +2938,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 2.02,
+      "vs_median": 2.12,
       "outlier": true
     },
     {
@@ -2875,7 +2959,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.28,
+      "vs_median": 0.29,
       "outlier": false
     },
     {
@@ -2896,7 +2980,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.35,
+      "vs_median": 0.36,
       "outlier": false
     },
     {
@@ -2917,7 +3001,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.25,
+      "vs_median": 0.26,
       "outlier": false
     },
     {
@@ -2938,7 +3022,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.75,
+      "vs_median": 0.79,
       "outlier": false
     },
     {
@@ -2959,7 +3043,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.59,
+      "vs_median": 1.66,
       "outlier": false
     },
     {
@@ -2980,7 +3064,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.35,
+      "vs_median": 0.37,
       "outlier": false
     },
     {
@@ -3001,7 +3085,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.85,
+      "vs_median": 0.89,
       "outlier": false
     },
     {
@@ -3022,7 +3106,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.33,
+      "vs_median": 0.35,
       "outlier": false
     },
     {
@@ -3043,7 +3127,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.75,
+      "vs_median": 0.79,
       "outlier": false
     },
     {
@@ -3064,7 +3148,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.23,
+      "vs_median": 0.24,
       "outlier": false
     },
     {
@@ -3085,7 +3169,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.69,
+      "vs_median": 0.72,
       "outlier": false
     },
     {
@@ -3106,7 +3190,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.63,
+      "vs_median": 1.71,
       "outlier": false
     },
     {
@@ -3127,7 +3211,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.16,
+      "vs_median": 1.21,
       "outlier": false
     },
     {
@@ -3148,7 +3232,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.79,
+      "vs_median": 1.87,
       "outlier": false
     },
     {
@@ -3169,7 +3253,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.32,
+      "vs_median": 1.39,
       "outlier": false
     },
     {
@@ -3190,7 +3274,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.24,
+      "vs_median": 0.25,
       "outlier": false
     },
     {
@@ -3211,7 +3295,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.14,
+      "vs_median": 1.19,
       "outlier": false
     },
     {
@@ -3232,7 +3316,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.75,
+      "vs_median": 1.83,
       "outlier": false
     },
     {
@@ -3253,7 +3337,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.69,
+      "vs_median": 0.72,
       "outlier": false
     },
     {
@@ -3274,7 +3358,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.76,
+      "vs_median": 1.84,
       "outlier": false
     },
     {
@@ -3295,7 +3379,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.82,
+      "vs_median": 0.86,
       "outlier": false
     },
     {
@@ -3316,7 +3400,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.8,
+      "vs_median": 0.83,
       "outlier": false
     },
     {
@@ -3337,7 +3421,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.68,
+      "vs_median": 1.76,
       "outlier": false
     },
     {
@@ -3358,7 +3442,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.47,
+      "vs_median": 1.54,
       "outlier": false
     },
     {
@@ -3379,7 +3463,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.61,
+      "vs_median": 1.69,
       "outlier": false
     },
     {
@@ -3400,7 +3484,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.29,
+      "vs_median": 0.31,
       "outlier": false
     },
     {
@@ -3421,7 +3505,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.71,
+      "vs_median": 0.75,
       "outlier": false
     },
     {
@@ -3442,7 +3526,7 @@
       "comments": 1,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.95,
+      "vs_median": 1,
       "outlier": false
     },
     {
@@ -3463,7 +3547,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.27,
+      "vs_median": 1.33,
       "outlier": false
     },
     {
@@ -3484,7 +3568,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.44,
+      "vs_median": 1.5,
       "outlier": false
     },
     {
@@ -3505,7 +3589,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.15,
+      "vs_median": 1.2,
       "outlier": false
     },
     {
@@ -3526,7 +3610,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.23,
+      "vs_median": 1.29,
       "outlier": false
     },
     {
@@ -3547,7 +3631,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.07,
+      "vs_median": 1.12,
       "outlier": false
     },
     {
@@ -3568,7 +3652,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.14,
+      "vs_median": 1.2,
       "outlier": false
     },
     {
@@ -3589,7 +3673,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.29,
+      "vs_median": 1.35,
       "outlier": false
     },
     {
@@ -3610,7 +3694,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.2,
+      "vs_median": 1.26,
       "outlier": false
     },
     {
@@ -3631,7 +3715,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.62,
+      "vs_median": 0.65,
       "outlier": false
     },
     {
@@ -3652,7 +3736,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.23,
+      "vs_median": 1.29,
       "outlier": false
     },
     {
@@ -3673,7 +3757,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.64,
+      "vs_median": 0.67,
       "outlier": false
     },
     {
@@ -3694,7 +3778,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.4,
+      "vs_median": 1.46,
       "outlier": false
     },
     {
@@ -3715,7 +3799,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.09,
+      "vs_median": 1.14,
       "outlier": false
     },
     {
@@ -3736,7 +3820,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.14,
+      "vs_median": 1.2,
       "outlier": false
     },
     {
@@ -3799,7 +3883,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.22,
+      "vs_median": 1.28,
       "outlier": false
     },
     {
@@ -3820,7 +3904,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.17,
+      "vs_median": 1.22,
       "outlier": false
     },
     {
@@ -3841,7 +3925,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.03,
+      "vs_median": 1.08,
       "outlier": false
     },
     {
@@ -3862,7 +3946,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.62,
+      "vs_median": 1.7,
       "outlier": false
     },
     {
@@ -3883,7 +3967,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.11,
+      "vs_median": 1.16,
       "outlier": false
     },
     {
@@ -3925,7 +4009,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.62,
+      "vs_median": 1.7,
       "outlier": false
     },
     {
@@ -3988,7 +4072,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.04,
+      "vs_median": 1.09,
       "outlier": false
     },
     {
@@ -4009,7 +4093,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.14,
+      "vs_median": 1.19,
       "outlier": false
     },
     {
@@ -4030,7 +4114,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.11,
+      "vs_median": 1.17,
       "outlier": false
     },
     {
@@ -4051,7 +4135,7 @@
       "comments": 1,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.34,
+      "vs_median": 1.4,
       "outlier": false
     },
     {
@@ -4072,7 +4156,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1,
+      "vs_median": 1.05,
       "outlier": false
     }
   ]
