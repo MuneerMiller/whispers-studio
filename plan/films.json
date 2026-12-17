@@ -1,0 +1,16 @@
+{
+ "note": "Daily explainer films (the how-it-works format: 3D bedroom shots + soft cross-section diagrams + narration). One posts a day on the stories account (@whispers_anon) from the 18:40 run. The videos wait in the private repo MuneerMiller/whispers-films and are deleted from it after posting. post-film.mjs adds the app line, sources and hashtags to each caption. Non-fiction: no 'dramatised' tag, but every fact needs a source.",
+ "films": [
+  {
+   "code": "ig-exp-01",
+   "title": "Why does a secret feel so heavy?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-01.mp4",
+   "not_before": "2026-12-17",
+   "caption": "It's not the hiding that makes a secret heavy. It's the replaying.\n\nAlmost everyone is carrying one, about 13 on average. We think about them twice as often as we ever have to hide them. Naming the feeling quiets the alarm, and writing it down counts.\n\nWhat's the one you keep going back to? You don't have to say it here.",
+   "sources": "Slepian et al. 2017 (Columbia); Lieberman et al. 2007 (UCLA); Pennebaker, expressive writing studies",
+   "hashtags": "#psychology #mentalhealth #overthinking #selfdiscovery #secrets"
+  }
+ ]
+}

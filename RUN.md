@@ -2,11 +2,13 @@
 
 Each run starts on a fresh machine and follows this file from top to bottom. CLAUDE.md's rules apply throughout. Never print, log or commit a key value.
 
-## ⛔ POSTING PAUSED (Muneer, 15 Dec 2026, 23:43: "Let's pause all posting. Let's figure out where we want the content to go first")
-Until Muneer says to resume (and this block is removed):
-- **Don't post anything** on either account: skip step 3 (post) and 3c (remix) entirely, and don't call render.mjs, publish.mjs or phone-job.mjs.
-- **Don't write or refill posts** (skip step 4) and don't touch `plan/queue.json`.
-- **Do keep:** step 1 (setup and checks), step 2 (the 07:40 metrics refresh) and step 3b (reply to comments, including the SADAG line and the URGENT flag for anyone at risk). Report "posting paused" in each run's summary.
+## ▶ DAILY FILMS ONLY (Muneer, 17 Dec 2026: "delete all posts on both accounts and post videos like this once a day on the alternate account. Make sure the content and the marketing work in tandem so that it pushes people to the app. We're starting the live part on friday")
+This block overrides steps 3, 3c and 4 below until Muneer changes it.
+- **One post a day, on @whispers_anon (stories) only, on the 18:40 run:** `node scripts/post-film.mjs`. It picks the next film in `plan/films.json`, fetches it from the private repo `whispers-films` (with GITHUB_TOKEN), adds the app line from `plan/launch.json`, the sources and hashtags, publishes it, and deletes the file from whispers-films. Before it posts, check the film's frames at 0s, 1.5s, the middle and the end (`ffmpeg -ss`) once it is in `work/`; post-film.mjs prints the film code first. Run it once only: if it errors after "PUBLISHED", don't run it again; report.
+- If it prints `QUEUE EMPTY` or `MISSING`, post nothing else and put it at the top of the report: Muneer needs new episodes.
+- **Nothing else is posted on either account:** no `next.mjs`, no `render.mjs` queue posts, no remixes, no phone jobs, no refilling `plan/queue.json`. @whispers_app stays empty until the app's own pipeline posts real whispers.
+- **Keep:** step 1 (setup and checks), step 2 (the 07:40 metrics) and step 3b (comment replies, the SADAG line, URGENT flags) on every run.
+- **Launch (from Fri 18 Dec):** once `plan/launch.json` has `app_url` filled in, comment replies that fit may end with "You can say yours anonymously on Whispers, link in bio." (at most one reply in three; never under a comment from someone at risk: those only get the SADAG line). Until `app_url` is filled in, never write "link in bio" or "download the app".
 
 ## 1. Setup and checks
 1. `python3 -m pip install --break-system-packages -q -r audio/requirements.txt`, then `cd remotion && npm ci && cd ..`.
