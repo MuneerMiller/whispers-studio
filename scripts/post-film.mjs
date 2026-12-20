@@ -25,7 +25,19 @@ if (!film) { console.log('QUEUE EMPTY: no film waiting. Tell Muneer: the daily f
 
 // the caption: the film's own text, then the line that points to the app (before launch: opening soon)
 const live = launch.live_from && launch.live_from <= today && launch.app_url;
-const early = !live && !!launch.early_access_url; // the bio links to the early-access page
+// early access: only when the account's bio link really points to the early-access page (checked live on Instagram)
+let early = false;
+if (!live && launch.early_access_url) {
+  const key = film.account === 'brand' ? 'IG_BRAND' : 'IG_STORIES';
+  const tok = process.env[key + '_ACCESS_TOKEN'];
+  const host = new URL(launch.early_access_url).host.replace(/^www\./, '');
+  try {
+    const r = await fetch(`https://graph.instagram.com/v24.0/me?fields=website,biography&access_token=${encodeURIComponent(tok || '')}`);
+    const j = await r.json();
+    early = !!tok && typeof j.website === 'string' && j.website.includes(host);
+    if (!early) console.log(`Early access: the ${film.account} bio has no link to ${host} yet, so the caption keeps the "opens soon" line.`);
+  } catch { console.log('Early access: could not read the bio link, so the caption keeps the "opens soon" line.'); }
+}
 const tail = live ? launch.caption_line_live : early ? launch.caption_line_early_access : launch.caption_line_prelaunch;
 const caption = [film.caption.trim(), tail, film.sources ? 'Sources: ' + film.sources : '', film.hashtags || ''].filter(Boolean).join('\n\n');
 if (/link in bio/i.test(caption) && !live && !early) throw new Error('Caption says "link in bio" but there is no link in the bio yet');
