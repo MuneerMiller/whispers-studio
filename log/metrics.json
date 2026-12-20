@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:41:17.451Z",
+  "updated": "2026-12-20T07:41:23.330Z",
   "posts": [
     {
       "code": "ig-exp-02",
@@ -8,14 +8,14 @@
       "media_id": "18118382360155163",
       "posted_at": "2026-12-19T16:42:26+0000",
       "permalink": "https://www.instagram.com/reel/DhIyBG6zNqO/",
-      "views": 484,
-      "reach": 425,
+      "views": 535,
+      "reach": 467,
       "shares": 0,
       "saves": 1,
       "reposts": null,
-      "avg_watch_s": 8.8,
-      "skip_rate": 44.7,
-      "likes": 4,
+      "avg_watch_s": 9.1,
+      "skip_rate": 44.2,
+      "likes": 6,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
@@ -40,7 +40,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.21,
+      "vs_median": 0.19,
       "outlier": false
     }
   ]
