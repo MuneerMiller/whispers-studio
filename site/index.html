@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whispers: say what you can't say out loud</title>
+<meta name="description" content="Whispers is a place to say the things you've never told anyone, anonymously. Opening soon. Get early access.">
+<link rel="canonical" href="https://whispersapp.org/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://whispersapp.org/">
+<meta property="og:title" content="Whispers">
+<meta property="og:description" content="Say what you can't say out loud. Anonymously. Opening soon.">
+<meta name="theme-color" content="#0a0d18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0d18'/%3E%3Cpath d='M16 36c6-8 12-8 16 0s10 8 16 0' stroke='%23e2b964' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0a0d18;
+    --ink-2: #121828;
+    --cream: #f6efe2;
+    --cream-dim: rgba(246, 239, 226, .68);
+    --cream-faint: rgba(246, 239, 226, .38);
+    --brass: #e2b964;
+    --brass-deep: #c9a45c;
+    --line: rgba(246, 239, 226, .14);
+    --error: #f2a7b0;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--ink);
+    color: var(--cream);
+    font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  canvas#waves {
+    position: fixed; inset: 0; width: 100%; height: 100%;
+    z-index: 0; display: block;
+  }
+  .veil {
+    position: fixed; inset: 0; z-index: 1; pointer-events: none;
+    background: radial-gradient(120% 80% at 50% 45%, rgba(10,13,24,0) 0%, rgba(10,13,24,.55) 70%, rgba(10,13,24,.9) 100%);
+  }
+  main {
+    position: relative; z-index: 2;
+    min-height: 100svh;
+    display: flex; flex-direction: column; justify-content: center;
+    max-width: 640px; margin: 0 auto; padding: 72px 24px 40px;
+  }
+  .mark {
+    font-family: Newsreader, Georgia, serif; font-style: italic;
+    font-size: 20px; color: var(--brass); letter-spacing: .02em;
+    margin: 0 0 40px;
+  }
+  h1 {
+    font-family: Newsreader, Georgia, serif; font-weight: 400;
+    font-size: clamp(42px, 9vw, 72px); line-height: 1.02;
+    letter-spacing: -.02em; margin: 0 0 22px; text-wrap: balance;
+  }
+  h1 em { color: var(--brass); }
+  .lede {
+    font-size: clamp(17px, 2.4vw, 19px); line-height: 1.6;
+    color: var(--cream-dim); margin: 0 0 40px; max-width: 32em;
+  }
+  form { display: flex; gap: 10px; flex-wrap: wrap; max-width: 520px; }
+  .field { flex: 1 1 240px; position: relative; }
+  label.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  input[type=email] {
+    width: 100%; height: 54px; padding: 0 18px;
+    font: inherit; font-size: 16px; color: var(--cream);
+    background: rgba(246,239,226,.06);
+    border: 1px solid var(--line); border-radius: 14px;
+    outline: none; transition: border-color .2s, background .2s;
+  }
+  input[type=email]::placeholder { color: var(--cream-faint); }
+  input[type=email]:focus { border-color: var(--brass); background: rgba(246,239,226,.09); }
+  .hp { position: absolute; left: -9999px; }
+  button {
+    height: 54px; padding: 0 24px; border: 0; border-radius: 14px;
+    font: inherit; font-weight: 600; font-size: 16px;
+    color: var(--ink); background: var(--brass); cursor: pointer;
+    transition: transform .15s, background .2s;
+  }
+  button:hover { background: #ecc878; }
+  button:active { transform: scale(.98); }
+  button[disabled] { opacity: .6; cursor: default; }
+  .note { font-size: 14px; color: var(--cream-faint); margin: 14px 0 0; line-height: 1.5; }
+  .msg { font-size: 15px; margin: 14px 0 0; min-height: 1.5em; }
+  .msg.err { color: var(--error); }
+  .done {
+    display: none; max-width: 520px;
+    font-family: Newsreader, Georgia, serif; font-size: 24px; line-height: 1.4;
+  }
+  .done small { display: block; margin-top: 10px; font-family: Inter, system-ui, sans-serif; font-size: 15px; color: var(--cream-dim); }
+  .sent form, .sent .note { display: none; }
+  .sent .done { display: block; }
+  .points {
+    list-style: none; padding: 0; margin: 64px 0 0;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 22px;
+    border-top: 1px solid var(--line); padding-top: 28px;
+  }
+  .points li { font-size: 15px; line-height: 1.5; color: var(--cream-dim); }
+  .points b { display: block; color: var(--cream); font-weight: 500; margin-bottom: 4px; }
+  footer {
+    position: relative; z-index: 2;
+    max-width: 640px; margin: 0 auto; padding: 0 24px 32px;
+    font-size: 13px; color: var(--cream-faint); line-height: 1.7;
+  }
+  footer a { color: var(--cream-dim); text-decoration: none; border-bottom: 1px solid var(--line); }
+  footer a:hover { color: var(--brass); border-color: var(--brass); }
+  @media (max-width: 520px) {
+    main { padding-top: 48px; }
+    button { width: 100%; }
+    .points { grid-template-columns: 1fr; gap: 16px; margin-top: 48px; }
+  }
+  @media (prefers-reduced-motion: reduce) { canvas#waves { display: none; } }
+</style>
+</head>
+<body>
+<canvas id="waves" aria-hidden="true"></canvas>
+<div class="veil"></div>
+
+<main id="top">
+  <p class="mark">Whispers</p>
+  <h1>Say what you can't say <em>out loud.</em></h1>
+  <p class="lede">The things you've never told anyone don't go away. Whispers is a place to finally say them, anonymously, and to read what other people have never said either. We're opening soon.</p>
+
+  <form id="signup" method="POST" target="sink"
+        action="https://692fbb7a.sibforms.com/serve/MUIFAMJJuU9KFVM0sjlXmQ4f5WR7HUCicgYFF1zgva6eVSK6Eqq_tGntoA8bYM63hLeKlSNd3IR_Bi6naeBj3tATW5901Sx2iaAHDHTNH57jKSzi1MeotthvZhFGVN8KFa0m57VuZWENQNRK2Rj2D5mimhaWEiJQXSUumbqQwrKi5A74ebr0FDXbqUzHY9lRhvgjqUSFKSD7MGxbjw==">
+    <div class="field">
+      <label class="sr" for="EMAIL">Email address</label>
+      <input type="email" id="EMAIL" name="EMAIL" autocomplete="email" placeholder="Your email" required>
+    </div>
+    <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input type="hidden" name="locale" value="en">
+    <input type="hidden" name="html_type" value="simple">
+    <button type="submit" id="go">Be first in</button>
+  </form>
+  <p class="msg" id="msg" role="status" aria-live="polite"></p>
+  <p class="note">One email when Whispers opens. Nothing else, and you can unsubscribe any time.</p>
+  <div class="done" role="status">You're on the list.<small>We'll email you once, when the doors open. Until then, follow <a href="https://www.instagram.com/whispers_anon/">@whispers_anon</a>.</small></div>
+
+  <ul class="points">
+    <li><b>Anonymous</b>No names, no faces. Just what you've been carrying.</li>
+    <li><b>Kind by design</b>Whispers are moderated, and anyone can report anything that crosses a line.</li>
+    <li><b>For everyone</b>Wherever you are, whatever you're holding.</li>
+  </ul>
+</main>
+
+<footer>
+  <a href="https://www.instagram.com/whispers_anon/">Instagram</a> &nbsp;·&nbsp; <a href="mailto:support@whispersapp.org">support@whispersapp.org</a><br>
+  We only use your email to tell you when Whispers opens. If you're going through something heavy right now, please reach out to someone you trust or a local helpline.
+</footer>
+
+<iframe name="sink" title="" style="display:none" aria-hidden="true"></iframe>
+
+<script>
+  // Sign-up: post to Brevo through a hidden frame, then show the thank-you.
+  (function () {
+    var form = document.getElementById('signup');
+    var btn = document.getElementById('go');
+    var msg = document.getElementById('msg');
+    var email = document.getElementById('EMAIL');
+    var waiting = false;
+    form.addEventListener('submit', function (e) {
+      msg.textContent = ''; msg.className = 'msg';
+      var v = email.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) {
+        e.preventDefault();
+        msg.textContent = 'That email doesn\u2019t look right. Check it and try again.';
+        msg.className = 'msg err';
+        email.focus();
+        return;
+      }
+      btn.disabled = true; btn.textContent = 'Adding you\u2026'; waiting = true;
+    });
+    document.querySelector('iframe[name=sink]').addEventListener('load', function () {
+      if (!waiting) return;
+      waiting = false;
+      document.body.classList.add('sent');
+    });
+  })();
+
+  // Slow, soft waves in brass and cream.
+  (function () {
+    var c = document.getElementById('waves');
+    if (!c || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var x = c.getContext('2d'), w, h, dpr;
+    function size() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = c.clientWidth; h = c.clientHeight;
+      c.width = w * dpr; c.height = h * dpr;
+      x.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    size(); window.addEventListener('resize', size);
+    var lines = [
+      { y: .62, a: 38, f: .0042, s: .00022, c: 'rgba(226,185,100,.20)', lw: 1.4 },
+      { y: .66, a: 52, f: .0031, s: .00016, c: 'rgba(226,185,100,.12)', lw: 1.1 },
+      { y: .70, a: 30, f: .0055, s: .00028, c: 'rgba(246,239,226,.08)', lw: 1 },
+      { y: .74, a: 64, f: .0024, s: .00012, c: 'rgba(201,164,92,.10)', lw: 1.6 },
+      { y: .79, a: 44, f: .0038, s: .0002,  c: 'rgba(246,239,226,.05)', lw: 1 }
+    ];
+    function frame(t) {
+      x.clearRect(0, 0, w, h);
+      for (var i = 0; i < lines.length; i++) {
+        var L = lines[i], base = L.y * h;
+        x.beginPath();
+        for (var px = -10; px <= w + 10; px += 6) {
+          var py = base
+            + Math.sin(px * L.f + t * L.s * 6 + i) * L.a
+            + Math.sin(px * L.f * .47 - t * L.s * 4) * L.a * .6;
+          if (px === -10) x.moveTo(px, py); else x.lineTo(px, py);
+        }
+        x.strokeStyle = L.c; x.lineWidth = L.lw; x.stroke();
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  })();
+</script>
+</body>
+</html>
