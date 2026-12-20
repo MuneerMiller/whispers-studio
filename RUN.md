@@ -8,7 +8,7 @@ This block overrides steps 3, 3c and 4 below until Muneer changes it.
 - If it prints `QUEUE EMPTY` or `MISSING`, post nothing else and put it at the top of the report: Muneer needs new episodes.
 - **Nothing else is posted on either account:** no `next.mjs`, no `render.mjs` queue posts, no remixes, no phone jobs, no refilling `plan/queue.json`. @whispers_app stays empty until the app's own pipeline posts real whispers.
 - **Keep:** step 1 (setup and checks), step 2 (the 07:40 metrics) and step 3b (comment replies, the SADAG line, URGENT flags) on every run.
-- **Launch (from Fri 18 Dec):** once `plan/launch.json` has `app_url` filled in, comment replies that fit may end with "You can say yours anonymously on Whispers, link in bio." (at most one reply in three; never under a comment from someone at risk: those only get the SADAG line). Until `app_url` is filled in, never write "link in bio" or "download the app".
+- **Launch (from Fri 18 Dec):** once `plan/launch.json` has `app_url` filled in, comment replies that fit may end with "You can say yours anonymously on Whispers, link in bio." (at most one reply in three; never under a comment from someone at risk: those only get the SADAG line). Until then (early access, from 20 Dec): a reply that fits may end with "you can get early access, link in bio 🤫" (same limits), because the @whispers_anon bio links to whispersapp.org. Never "download the app", and never "link in bio" from @whispers_app (no link there).
 
 ## 1. Setup and checks
 1. `python3 -m pip install --break-system-packages -q -r audio/requirements.txt`, then `cd remotion && npm ci && cd ..`.
@@ -45,7 +45,7 @@ For the account whose slot this is:
    - **Keep the thread going.** End with a short follow-up question about half the time ("ok but would you actually say it to their face?"). Replies that start conversations count most.
    - Never repeat the same reply twice in a run, never post links, never ask people to DM, and never promise anything.
    - Never claim to be a real person who did something. If someone asks whether it's a bot, say honestly that the page is run by the Whispers team with AI help.
-   - About the app: "opening soon, follow so you're first in 🤫". Never "link in bio".
+   - About the app: "opening soon, early access is in our bio 🤫" on @whispers_anon. On @whispers_app: "opening soon, follow so you're first in 🤫", never "link in bio".
    - Never repeat or quote back anything personal someone shared; just respond to it.
 
 ## Note on labels

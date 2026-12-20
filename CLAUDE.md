@@ -41,7 +41,8 @@ The scheduled task's prompt only says to clone this repo and follow `RUN.md`. To
 - Never present invented confessions as real users' whispers. Fiction formats carry a small, quiet "dramatised" tag on screen (the templates add it) and "Dramatised story." in the caption.
 - No other labels on screen (Muneer, Nov 2026): no WHISPERS wordmark, no format names ("Deep question", "POV", "Tier list", "Bingo"), no call-to-action pills, no "swipe" or "opening soon". Posts should feel organic. Put the invitation to comment in the caption instead.
 - Don't use fake whisper numbers, fake countries or fake counts.
-- Pre-launch (now): the app isn't open yet. Don't say "link in bio" or "download the app". Use "Opening soon. Follow to be first in" and invite answers in the comments.
+- Pre-launch: the app isn't open yet. Never say "download the app".
+- Early access (from 20 Dec 2026, Muneer): the @whispers_anon bio links to the early-access page at https://whispersapp.org (sign-ups go to the Brevo list "Whispers early access"). Film captions may say "Get early access, link in bio" (`plan/launch.json` sets the line). Only say "link in bio" on an account whose bio actually has the link.
 - Never repost a comment or DM as a confession. Every DM gets the same reply: the app link (once it's live) plus the SADAG line, 0800 567 567, for anyone who sounds at risk.
 - If a comment sounds like someone is in danger, reply with the SADAG line and tell Muneer straight away.
 - Every caption must start differently from every other caption (`next.mjs` recognises posted items by the first 80 characters).

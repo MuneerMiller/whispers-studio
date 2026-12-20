@@ -25,10 +25,11 @@ if (!film) { console.log('QUEUE EMPTY: no film waiting. Tell Muneer: the daily f
 
 // the caption: the film's own text, then the line that points to the app (before launch: opening soon)
 const live = launch.live_from && launch.live_from <= today && launch.app_url;
-const tail = live ? launch.caption_line_live : launch.caption_line_prelaunch;
+const early = !live && !!launch.early_access_url; // the bio links to the early-access page
+const tail = live ? launch.caption_line_live : early ? launch.caption_line_early_access : launch.caption_line_prelaunch;
 const caption = [film.caption.trim(), tail, film.sources ? 'Sources: ' + film.sources : '', film.hashtags || ''].filter(Boolean).join('\n\n');
-if (/link in bio/i.test(caption) && !live) throw new Error('Caption says "link in bio" before the app is live');
-console.log(`Film: ${film.code} (${film.title}) for ${film.account}; app live: ${!!live}`);
+if (/link in bio/i.test(caption) && !live && !early) throw new Error('Caption says "link in bio" but there is no link in the bio yet');
+console.log(`Film: ${film.code} (${film.title}) for ${film.account}; app live: ${!!live}; early access: ${early}`);
 if (dry) { console.log('--- caption ---\n' + caption); process.exit(0); }
 
 // fetch the film from the drop box (token never printed: git reads it from the URL, and errors are scrubbed)

@@ -1,7 +1,9 @@
 {
- "note": "The app goes live on Friday 18 Dec 2026 (Muneer). Until app_url is filled in, captions keep the pre-launch line: never say 'link in bio' without a link in the bio.",
+ "note": "Three stages. Before early access: 'opens soon' line, never 'link in bio'. Early access (early_access_url set, app not live): the bio links to the early-access page at whispersapp.org. Live (live_from reached and app_url set): the live line.",
  "live_from": "2026-12-18",
  "app_url": null,
+ "early_access_url": "https://whispersapp.org",
  "caption_line_prelaunch": "Whispers opens soon. Follow to be first in.",
+ "caption_line_early_access": "Whispers opens soon. Get early access, link in bio.",
  "caption_line_live": "Say yours anonymously on Whispers. Link in bio."
 }
