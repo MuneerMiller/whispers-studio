@@ -47,3 +47,14 @@ The scheduled task's prompt only says to clone this repo and follow `RUN.md`. To
 - If a comment sounds like someone is in danger, reply with the SADAG line and tell Muneer straight away.
 - Every caption must start differently from every other caption (`next.mjs` recognises posted items by the first 80 characters).
 - Write for everyone, wherever they are. Don't target one country.
+
+## Fictional characters in films (Muneer, 21 Dec 2026)
+
+Applies to both accounts and every future film that uses a fictional character.
+- The character is a narrative lens, not a decoration. If a character is in the film, their journey carries a real part of it: what happened to them, what they did about it, how it shaped their behaviour and relationships, how they changed (or failed to), and what we can learn.
+- Use real events, scenes and turning points from the source, with the title and year on screen. Research the character properly first.
+- Never invent events, motivations or dialogue. Keep canon apart from interpretation (say "the way I read it" or keep interpretation in our own voice). At most one short quote per film.
+- Connect the journey to the topic without diagnosing the character.
+- Some films are mostly the character; others weave the character with research and real life. Either way, give them enough depth to justify being there.
+- Length: up to 120 s. Use what the story needs (45, 75 or 120 s). Never squeeze a journey into a passing mention to stay short. The first seconds must still hook, and every extra second must move the story forward.
+- Characters are discussed and named, never drawn. Our own plain figures stand in. Captions end "Characters belong to their creators."
