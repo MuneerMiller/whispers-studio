@@ -1,0 +1,325 @@
+{
+ "used": [
+  "Bruce Banner",
+  "Kaguya Shinomiya & Miyuki Shirogane",
+  "Zuko & Iroh",
+  "Naruto & Sasuke",
+  "Makoto Niijima",
+  "Kratos",
+  "Sam & Frodo"
+ ],
+ "topics": [
+  {
+   "id": "rosy",
+   "title": "Why do you miss a time that wasn't even happy?",
+   "themes": [
+    "past",
+    "nostalgia"
+   ],
+   "study": "Mitchell, Thompson, Peterson & Cronk (1997), rosy view",
+   "fits": [
+    "Spike Spiegel",
+    "Jay Gatsby"
+   ]
+  },
+  {
+   "id": "selfsabotage",
+   "title": "Why do you ruin things right when they go well?",
+   "themes": [
+    "self-sabotage",
+    "worth"
+   ],
+   "study": "Berglas & Jones (1978), self-handicapping",
+   "fits": [
+    "BoJack Horseman"
+   ]
+  },
+  {
+   "id": "useful",
+   "title": "Do they love you, or do they need you?",
+   "themes": [
+    "worth",
+    "approval",
+    "family"
+   ],
+   "study": "Crocker & Wolfe (2001), contingencies of self-worth",
+   "fits": [
+    "Shinji Ikari",
+    "Theon Greyjoy"
+   ]
+  },
+  {
+   "id": "revenge",
+   "title": "Why doesn't revenge feel like you thought it would?",
+   "themes": [
+    "revenge",
+    "anger"
+   ],
+   "study": "Carlsmith, Wilson & Gilbert (2008), revenge",
+   "fits": [
+    "Thorfinn",
+    "Ellie"
+   ]
+  },
+  {
+   "id": "rationalise",
+   "title": "Why do you defend the choice that hurt you?",
+   "themes": [
+    "rationalising",
+    "pride"
+   ],
+   "study": "Festinger & Carlsmith (1959), cognitive dissonance",
+   "fits": [
+    "Walter White",
+    "Anakin Skywalker"
+   ]
+  },
+  {
+   "id": "positivity",
+   "title": "Why does 'stay positive' make it worse?",
+   "themes": [
+    "masking",
+    "grief"
+   ],
+   "study": "Ford, Lam, John & Mauss (2018), accepting negative emotions",
+   "fits": [
+    "Ted Lasso",
+    "Wanda Maximoff"
+   ]
+  },
+  {
+   "id": "parasocial",
+   "title": "Why does a fictional character feel like a real friend?",
+   "themes": [
+    "loneliness",
+    "attachment"
+   ],
+   "study": "Derrick, Gabriel & Hugenberg (2009), social surrogacy",
+   "fits": [
+    "K and Joi"
+   ]
+  },
+  {
+   "id": "envy",
+   "title": "Why does their win feel like your loss?",
+   "themes": [
+    "envy",
+    "comparison"
+   ],
+   "study": "Festinger (1954) and upward comparison research",
+   "fits": [
+    "Salieri",
+    "Vegeta"
+   ]
+  },
+  {
+   "id": "drift",
+   "title": "Why do you miss who you were around them?",
+   "themes": [
+    "friendship",
+    "past"
+   ],
+   "study": "Aron et al. (1991), self in other",
+   "fits": [
+    "Gojo & Geto"
+   ]
+  },
+  {
+   "id": "hated",
+   "title": "How do you become the thing you hated?",
+   "themes": [
+    "anger",
+    "family",
+    "rationalising"
+   ],
+   "study": "Bandura (1999), moral disengagement",
+   "fits": [
+    "Anakin Skywalker",
+    "Jinx & Vi"
+   ]
+  },
+  {
+   "id": "toolate",
+   "title": "Why do you only understand someone after they're gone?",
+   "themes": [
+    "grief",
+    "past"
+   ],
+   "study": "Sheldon & Lyubomirsky (2012), appreciating what you have",
+   "fits": [
+    "Frieren"
+   ]
+  }
+ ],
+ "characters": [
+  {
+   "name": "Spike Spiegel",
+   "from": "Cowboy Bebop (1998)",
+   "media": "anime",
+   "themes": [
+    "past",
+    "nostalgia"
+   ]
+  },
+  {
+   "name": "Jay Gatsby",
+   "from": "The Great Gatsby (1925)",
+   "media": "book",
+   "themes": [
+    "past",
+    "nostalgia",
+    "worth"
+   ]
+  },
+  {
+   "name": "Frieren",
+   "from": "Frieren: Beyond Journey's End (2023)",
+   "media": "anime",
+   "themes": [
+    "past",
+    "friendship",
+    "grief"
+   ]
+  },
+  {
+   "name": "BoJack Horseman",
+   "from": "BoJack Horseman (2014-2020)",
+   "media": "series",
+   "themes": [
+    "self-sabotage",
+    "worth"
+   ]
+  },
+  {
+   "name": "Shinji Ikari",
+   "from": "Neon Genesis Evangelion (1995)",
+   "media": "anime",
+   "themes": [
+    "worth",
+    "approval",
+    "family"
+   ]
+  },
+  {
+   "name": "Theon Greyjoy",
+   "from": "Game of Thrones (2011-2019)",
+   "media": "series",
+   "themes": [
+    "approval",
+    "family",
+    "worth"
+   ]
+  },
+  {
+   "name": "Thorfinn",
+   "from": "Vinland Saga (2019-2023)",
+   "media": "anime",
+   "themes": [
+    "revenge",
+    "anger"
+   ]
+  },
+  {
+   "name": "Ellie",
+   "from": "The Last of Us Part II (2020)",
+   "media": "game",
+   "themes": [
+    "revenge",
+    "grief"
+   ]
+  },
+  {
+   "name": "Walter White",
+   "from": "Breaking Bad (2008-2013)",
+   "media": "series",
+   "themes": [
+    "rationalising",
+    "pride"
+   ]
+  },
+  {
+   "name": "Arthur Morgan",
+   "from": "Red Dead Redemption 2 (2018)",
+   "media": "game",
+   "themes": [
+    "rationalising",
+    "worth"
+   ]
+  },
+  {
+   "name": "Ted Lasso",
+   "from": "Ted Lasso (2020-2023)",
+   "media": "series",
+   "themes": [
+    "masking",
+    "grief"
+   ]
+  },
+  {
+   "name": "Wanda Maximoff",
+   "from": "WandaVision (2021)",
+   "media": "series",
+   "themes": [
+    "grief",
+    "masking"
+   ]
+  },
+  {
+   "name": "K and Joi",
+   "from": "Blade Runner 2049 (2017)",
+   "media": "movie",
+   "themes": [
+    "loneliness",
+    "attachment"
+   ]
+  },
+  {
+   "name": "Vegeta",
+   "from": "Dragon Ball Z (1989)",
+   "media": "anime",
+   "themes": [
+    "envy",
+    "comparison",
+    "pride"
+   ]
+  },
+  {
+   "name": "Salieri",
+   "from": "Amadeus (1984)",
+   "media": "movie",
+   "themes": [
+    "envy",
+    "comparison"
+   ]
+  },
+  {
+   "name": "Gojo & Geto",
+   "from": "Jujutsu Kaisen: Hidden Inventory (2023)",
+   "media": "anime",
+   "themes": [
+    "friendship",
+    "past"
+   ]
+  },
+  {
+   "name": "Anakin Skywalker",
+   "from": "Star Wars prequels (1999-2005)",
+   "media": "movie",
+   "themes": [
+    "anger",
+    "family",
+    "rationalising"
+   ]
+  },
+  {
+   "name": "Jinx & Vi",
+   "from": "Arcane (2021-2024)",
+   "media": "series",
+   "themes": [
+    "family",
+    "worth",
+    "anger"
+   ]
+  }
+ ]
+}
