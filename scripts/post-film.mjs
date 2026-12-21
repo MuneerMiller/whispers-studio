@@ -20,7 +20,7 @@ const posted = new Set(fs.readFileSync(path.join(ROOT, 'log/posts.jsonl'), 'utf8
 const postedToday = fs.readFileSync(path.join(ROOT, 'log/posts.jsonl'), 'utf8').split('\n').filter(Boolean).map(l => { try { return JSON.parse(l); } catch { return {}; } })
   .some(p => films.films.some(f => f.code === p.code) && p.posted_at && new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Johannesburg' }).format(new Date(p.posted_at)) === today);
 if (postedToday) { console.log('A film already posted today. Nothing to do.'); process.exit(0); }
-const film = films.films.find(f => !posted.has(f.code) && (!f.not_before || f.not_before <= today));
+const film = films.films.find(f => !posted.has(f.code) && !f.hold && (!f.not_before || f.not_before <= today));
 if (!film) { console.log('QUEUE EMPTY: no film waiting. Tell Muneer: the daily film queue needs new episodes.'); process.exit(0); }
 
 // the caption: the film's own text, then the line that points to the app (before launch: opening soon)
