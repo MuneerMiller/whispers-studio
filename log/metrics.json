@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-20T07:41:23.330Z",
+  "updated": "2026-12-21T05:41:47.200Z",
   "posts": [
+    {
+      "code": "ig-exp-03",
+      "account": "stories",
+      "format": "Explainer film",
+      "media_id": "18111970241363017",
+      "posted_at": "2026-12-20T16:42:55+0000",
+      "permalink": "https://www.instagram.com/reel/DhLW4sxhvvE/",
+      "views": 111,
+      "reach": 95,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 5.9,
+      "skip_rate": 68.7,
+      "likes": 2,
+      "comments": 0,
+      "follows": null,
+      "profile_visits": null,
+      "vs_median": 1,
+      "outlier": false
+    },
     {
       "code": "ig-exp-02",
       "account": "stories",
@@ -8,19 +29,19 @@
       "media_id": "18118382360155163",
       "posted_at": "2026-12-19T16:42:26+0000",
       "permalink": "https://www.instagram.com/reel/DhIyBG6zNqO/",
-      "views": 535,
-      "reach": 467,
-      "shares": 0,
-      "saves": 1,
+      "views": 1036,
+      "reach": 927,
+      "shares": 1,
+      "saves": 5,
       "reposts": null,
-      "avg_watch_s": 9.1,
-      "skip_rate": 44.2,
-      "likes": 6,
+      "avg_watch_s": 18.9,
+      "skip_rate": 37.4,
+      "likes": 26,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1,
-      "outlier": false
+      "vs_median": 9.33,
+      "outlier": true
     },
     {
       "code": "ig-exp-01",
@@ -40,7 +61,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.19,
+      "vs_median": 0.94,
       "outlier": false
     }
   ]
