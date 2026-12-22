@@ -1,115 +1,192 @@
 {
-  "note": "Daily explainer films (the how-it-works format: 3D bedroom shots + soft cross-section diagrams + narration). One posts a day on the stories account (@whispers_anon) from the 18:40 run. The videos wait in the private repo MuneerMiller/whispers-films and are deleted from it after posting. post-film.mjs adds the app line, sources and hashtags to each caption. Non-fiction: no 'dramatised' tag, but every fact needs a source.",
-  "films": [
-    {
-      "code": "ig-exp-01",
-      "title": "Why does a secret feel so heavy?",
-      "account": "stories",
-      "format": "Explainer film",
-      "file": "ig-exp-01.mp4",
-      "not_before": "2026-12-18",
-      "caption": "It's not the hiding that makes a secret heavy. It's the replaying.\n\nAlmost everyone is carrying one, about 13 on average. We think about them twice as often as we ever have to hide them. Naming the feeling quiets the alarm, and writing it down counts.\n\nWhat's the one you keep going back to? You don't have to say it here.",
-      "sources": "Slepian et al. 2017 (Columbia); Lieberman et al. 2007 (UCLA); Pennebaker, expressive writing studies",
-      "hashtags": "#psychology #mentalhealth #overthinking #selfdiscovery #secrets"
-    },
-    {
-      "code": "ig-exp-02",
-      "title": "Why is it easier to tell a stranger?",
-      "account": "stories",
-      "format": "Explainer film",
-      "file": "ig-exp-02.mp4",
-      "not_before": "2026-12-19",
-      "caption": "You tell a stranger on a train what you've never told your best friend. It's not trust. It's cost.\n\nPeople who know you will remember. A stranger gets off at the next stop. And in twelve experiments, deep talks with strangers felt closer and far less awkward than anyone expected.\n\nWhat would you tell a stranger tonight?",
-      "sources": "Kardas, Kumar & Epley 2021 (Journal of Personality and Social Psychology); Suler 2004, the online disinhibition effect",
-      "hashtags": "#psychology #mentalhealth #selfdiscovery #deepconversations #strangers"
-    },
-    {
-      "code": "ig-exp-03",
-      "title": "Why do you replay conversations at 2am?",
-      "account": "stories",
-      "format": "Explainer film",
-      "file": "ig-exp-03.mp4",
-      "not_before": "2026-12-20",
-      "caption": "That thing you said at lunch was fine at lunch. At 2am it's a disaster.\n\nWhen you're tired, the front of your brain loosens its grip on worry, and the alarm gets louder: in one study, over 60% more reactive after a sleepless night. What helps: five minutes writing tomorrow's to-do list before bed. People who did fell asleep faster.\n\nWhat's the conversation you keep replaying?",
-      "sources": "Yoo, Walker et al. 2007 (UC Berkeley, Current Biology); Scullin et al. 2018 (Baylor, Journal of Experimental Psychology: General)",
-      "hashtags": "#overthinking #psychology #sleep #mentalhealth #anxiety"
-    },
-    {
-      "code": "ig-exp-04",
-      "title": "Why do you say \"I'm fine\" when you're not?",
-      "account": "stories",
-      "format": "Explainer film",
-      "file": "ig-exp-04.mp4",
-      "not_before": "2026-12-22",
-      "caption": "Eleven years of \"fine\", and then: \"That's my secret, Captain. I'm always angry.\"\n\nBruce Banner hid his anger to keep people alive. Most of our \"I'm fine\" protects nobody. In one experiment, when a stranger quietly hid her feelings during a conversation, blood pressure rose in both people, and they connected less.\n\nWhat would you say if someone asked twice?\n\nCharacters belong to their creators.",
-      "sources": "Butler et al. 2003, Emotion (doi 10.1037/1528-3542.3.1.48)",
-      "hashtags": "#imfine #brucebanner #marvel #mentalhealth #psychology"
-    },
-    {
-      "code": "ig-exp-05",
-      "title": "Why does saying it first feel like losing?",
-      "account": "stories",
-      "format": "Explainer film",
-      "file": "ig-exp-05.mp4",
-      "not_before": "2026-12-23",
-      "caption": "Kaguya and Shirogane spent three seasons trying to make the other one confess first.\n\nIn their heads, saying it first meant losing. Across seven studies, people rated their own vulnerability as weakness, and the same move from someone else as courage. Researchers call it the beautiful mess effect.\n\nWhat are you waiting for them to say first?\n\nCharacters belong to their creators.",
-      "sources": "Bruk, Scholl & Bless 2018, Journal of Personality and Social Psychology 115(2), 192-205",
-      "hashtags": "#kaguyasama #loveiswar #anime #vulnerability #psychology"
-    },
-    {
-      "code": "ig-exp-06",
-      "title": "The thank-you you never sent",
-      "account": "stories",
-      "format": "Explainer film",
-      "file": "ig-exp-06.mp4",
-      "not_before": "2026-12-24",
-      "caption": "Zuko took most of three seasons to say it to Iroh. Iroh just hugged him.\n\nPeople who wrote a short thank-you letter expected it to feel awkward and mean little. The people who got them were happier and more surprised than the writers guessed, and they cared about the warmth, not the wording.\n\nWho stayed when you didn't deserve it?\n\nCharacters belong to their creators.",
-      "sources": "Kumar & Epley 2018, Psychological Science (doi 10.1177/0956797618772506)",
-      "hashtags": "#avatarthelastairbender #zuko #iroh #gratitude #psychology"
-    },
-    {
-      "code": "ig-exp-07",
-      "title": "Should you keep reaching for someone who walks away?",
-      "account": "stories",
-      "format": "Explainer film",
-      "file": "ig-exp-07.mp4",
-      "not_before": "2026-12-25",
-      "caption": "Naruto never gave up on Sasuke. In a story that's loyalty. In real life it can be a reason to stop.\n\nThe research is about something gentler: one message to someone you simply drifted from. Across experiments with more than 5,000 people, senders underestimated how much it was appreciated. If they walked away, let them. If you just drifted, you might be more welcome than you think.\n\nWho did you drift from, without anyone saying goodbye?\n\nCharacters belong to their creators.",
-      "sources": "Liu, Rim, Min & Min 2023, Journal of Personality and Social Psychology (doi 10.1037/pspi0000402)",
-      "hashtags": "#naruto #sasuke #friendshipbreakup #friendship #psychology"
-    },
-    {
-      "code": "ig-exp-08",
-      "title": "Why does nobody say what everyone's thinking?",
-      "account": "stories",
-      "format": "Explainer film",
-      "file": "ig-exp-08.mp4",
-      "not_before": "2026-12-26",
-      "caption": "A whole kingdom praised clothes nobody could see. Every one of them thought they were the only one.\n\nPsychologists call it pluralistic ignorance. Princeton students thought everyone else was more comfortable with campus drinking than they were. Over a semester, the men started to shift towards the norm they had only imagined.\n\nWhat's the thing everyone's pretending not to see?\n\nCharacters belong to their creators.",
-      "sources": "Prentice & Miller 1993, Journal of Personality and Social Psychology (doi 10.1037/0022-3514.64.2.243); Andersen, The Emperor's New Clothes (1837)",
-      "hashtags": "#emperorsnewclothes #pluralisticignorance #groupthink #socialanxiety #psychology"
-    },
-    {
-      "code": "ig-exp-09",
-      "title": "What do you do with the worst thing you've done?",
-      "account": "stories",
-      "format": "Explainer film",
-      "file": "ig-exp-09.mp4",
-      "not_before": "2026-12-27",
-      "caption": "\"Don't be sorry. Be better.\" Kratos said it to his son. It was the order he was giving himself.\n\nGuilt says: I did a bad thing. Shame says: I am bad. In the studies reviewed, guilt tends to go with making amends, and shame with hiding, denial and blame. Tendencies, not rules.\n\nWhat would better look like for you?\n\nCharacters belong to their creators.",
-      "sources": "Tangney, Stuewig & Mashek 2007, Annual Review of Psychology (doi 10.1146/annurev.psych.56.091103.070145)",
-      "hashtags": "#godofwar #kratos #guilt #shame #psychology"
-    },
-    {
-      "code": "ig-exp-10",
-      "title": "Why does telling one person change everything?",
-      "account": "stories",
-      "format": "Explainer film",
-      "file": "ig-exp-10.mp4",
-      "not_before": "2026-12-28",
-      "caption": "Sam couldn't carry the Ring for Frodo. He offered to carry him instead.\n\nAcross more than 10,000 secrets from more than 800 people, those who had confided in someone reported better well-being, partly because the secret came to mind less often. A link, not proof. And some things don't heal, even then.\n\nWho's the one person you'd tell?\n\nCharacters belong to their creators.",
-      "sources": "Slepian & Moulton-Tetlock 2019, Social Psychological and Personality Science (doi 10.1177/1948550618765069)",
-      "hashtags": "#lordoftherings #frodo #samwisegamgee #secrets #psychology"
-    }
-  ]
+ "note": "Daily explainer films (the how-it-works format: 3D bedroom shots + soft cross-section diagrams + narration). One posts a day on the stories account (@whispers_anon) from the 18:40 run. The videos wait in the private repo MuneerMiller/whispers-films and are deleted from it after posting. post-film.mjs adds the app line, sources and hashtags to each caption. Non-fiction: no 'dramatised' tag, but every fact needs a source.",
+ "films": [
+  {
+   "code": "ig-exp-01",
+   "title": "Why does a secret feel so heavy?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-01.mp4",
+   "not_before": "2026-12-18",
+   "caption": "It's not the hiding that makes a secret heavy. It's the replaying.\n\nAlmost everyone is carrying one, about 13 on average. We think about them twice as often as we ever have to hide them. Naming the feeling quiets the alarm, and writing it down counts.\n\nWhat's the one you keep going back to? You don't have to say it here.",
+   "sources": "Slepian et al. 2017 (Columbia); Lieberman et al. 2007 (UCLA); Pennebaker, expressive writing studies",
+   "hashtags": "#psychology #mentalhealth #overthinking #selfdiscovery #secrets"
+  },
+  {
+   "code": "ig-exp-02",
+   "title": "Why is it easier to tell a stranger?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-02.mp4",
+   "not_before": "2026-12-19",
+   "caption": "You tell a stranger on a train what you've never told your best friend. It's not trust. It's cost.\n\nPeople who know you will remember. A stranger gets off at the next stop. And in twelve experiments, deep talks with strangers felt closer and far less awkward than anyone expected.\n\nWhat would you tell a stranger tonight?",
+   "sources": "Kardas, Kumar & Epley 2021 (Journal of Personality and Social Psychology); Suler 2004, the online disinhibition effect",
+   "hashtags": "#psychology #mentalhealth #selfdiscovery #deepconversations #strangers"
+  },
+  {
+   "code": "ig-exp-03",
+   "title": "Why do you replay conversations at 2am?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-03.mp4",
+   "not_before": "2026-12-20",
+   "caption": "That thing you said at lunch was fine at lunch. At 2am it's a disaster.\n\nWhen you're tired, the front of your brain loosens its grip on worry, and the alarm gets louder: in one study, over 60% more reactive after a sleepless night. What helps: five minutes writing tomorrow's to-do list before bed. People who did fell asleep faster.\n\nWhat's the conversation you keep replaying?",
+   "sources": "Yoo, Walker et al. 2007 (UC Berkeley, Current Biology); Scullin et al. 2018 (Baylor, Journal of Experimental Psychology: General)",
+   "hashtags": "#overthinking #psychology #sleep #mentalhealth #anxiety"
+  },
+  {
+   "code": "ig-exp-04",
+   "title": "Why do you say \"I'm fine\" when you're not?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-04.mp4",
+   "not_before": "2026-12-22",
+   "caption": "Eleven years of \"fine\", and then: \"That's my secret, Captain. I'm always angry.\"\n\nBruce Banner hid his anger to keep people alive. Most of our \"I'm fine\" protects nobody. In one experiment, when a stranger quietly hid her feelings during a conversation, blood pressure rose in both people, and they connected less.\n\nWhat would you say if someone asked twice?\n\nCharacters belong to their creators.",
+   "sources": "Butler et al. 2003, Emotion (doi 10.1037/1528-3542.3.1.48)",
+   "hashtags": "#imfine #brucebanner #marvel #mentalhealth #psychology"
+  },
+  {
+   "code": "ig-exp-05",
+   "title": "Why does saying it first feel like losing?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-05.mp4",
+   "not_before": "2026-12-23",
+   "caption": "Kaguya and Shirogane spent three seasons trying to make the other one confess first.\n\nIn their heads, saying it first meant losing. Across seven studies, people rated their own vulnerability as weakness, and the same move from someone else as courage. Researchers call it the beautiful mess effect.\n\nWhat are you waiting for them to say first?\n\nCharacters belong to their creators.",
+   "sources": "Bruk, Scholl & Bless 2018, Journal of Personality and Social Psychology 115(2), 192-205",
+   "hashtags": "#kaguyasama #loveiswar #anime #vulnerability #psychology"
+  },
+  {
+   "code": "ig-exp-06",
+   "title": "The thank-you you never sent",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-06.mp4",
+   "not_before": "2026-12-24",
+   "caption": "Zuko took most of three seasons to say it to Iroh. Iroh just hugged him.\n\nPeople who wrote a short thank-you letter expected it to feel awkward and mean little. The people who got them were happier and more surprised than the writers guessed, and they cared about the warmth, not the wording.\n\nWho stayed when you didn't deserve it?\n\nCharacters belong to their creators.",
+   "sources": "Kumar & Epley 2018, Psychological Science (doi 10.1177/0956797618772506)",
+   "hashtags": "#avatarthelastairbender #zuko #iroh #gratitude #psychology"
+  },
+  {
+   "code": "ig-exp-07",
+   "title": "Should you keep reaching for someone who walks away?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-07.mp4",
+   "not_before": "2026-12-25",
+   "caption": "Naruto never gave up on Sasuke. In a story that's loyalty. In real life it can be a reason to stop.\n\nThe research is about something gentler: one message to someone you simply drifted from. Across experiments with more than 5,000 people, senders underestimated how much it was appreciated. If they walked away, let them. If you just drifted, you might be more welcome than you think.\n\nWho did you drift from, without anyone saying goodbye?\n\nCharacters belong to their creators.",
+   "sources": "Liu, Rim, Min & Min 2023, Journal of Personality and Social Psychology (doi 10.1037/pspi0000402)",
+   "hashtags": "#naruto #sasuke #friendshipbreakup #friendship #psychology"
+  },
+  {
+   "code": "ig-exp-08",
+   "title": "Why does nobody say what everyone's thinking?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-08.mp4",
+   "not_before": "2026-12-26",
+   "caption": "A whole kingdom praised clothes nobody could see. Every one of them thought they were the only one.\n\nPsychologists call it pluralistic ignorance. Princeton students thought everyone else was more comfortable with campus drinking than they were. Over a semester, the men started to shift towards the norm they had only imagined.\n\nWhat's the thing everyone's pretending not to see?\n\nCharacters belong to their creators.",
+   "sources": "Prentice & Miller 1993, Journal of Personality and Social Psychology (doi 10.1037/0022-3514.64.2.243); Andersen, The Emperor's New Clothes (1837)",
+   "hashtags": "#emperorsnewclothes #pluralisticignorance #groupthink #socialanxiety #psychology"
+  },
+  {
+   "code": "ig-exp-09",
+   "title": "What do you do with the worst thing you've done?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-09.mp4",
+   "not_before": "2026-12-27",
+   "caption": "\"Don't be sorry. Be better.\" Kratos said it to his son. It was the order he was giving himself.\n\nGuilt says: I did a bad thing. Shame says: I am bad. In the studies reviewed, guilt tends to go with making amends, and shame with hiding, denial and blame. Tendencies, not rules.\n\nWhat would better look like for you?\n\nCharacters belong to their creators.",
+   "sources": "Tangney, Stuewig & Mashek 2007, Annual Review of Psychology (doi 10.1146/annurev.psych.56.091103.070145)",
+   "hashtags": "#godofwar #kratos #guilt #shame #psychology"
+  },
+  {
+   "code": "ig-exp-10",
+   "title": "Why does telling one person change everything?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-10.mp4",
+   "not_before": "2026-12-28",
+   "caption": "Sam couldn't carry the Ring for Frodo. He offered to carry him instead.\n\nAcross more than 10,000 secrets from more than 800 people, those who had confided in someone reported better well-being, partly because the secret came to mind less often. A link, not proof. And some things don't heal, even then.\n\nWho's the one person you'd tell?\n\nCharacters belong to their creators.",
+   "sources": "Slepian & Moulton-Tetlock 2019, Social Psychological and Personality Science (doi 10.1177/1948550618765069)",
+   "hashtags": "#lordoftherings #frodo #samwisegamgee #secrets #psychology"
+  },
+  {
+   "code": "ig-exp-11",
+   "title": "Can you love who someone was?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-11.mp4",
+   "not_before": "2026-12-29",
+   "caption": "Gojo let his best friend walk away in a crowded street. Ten years later, he was the one who had to end it.\n\nPsychologist Arthur Aron described closeness as including the other in the self: the people we're close to become part of how we see ourselves. It's a theory, and some of its early evidence was small. But it explains why cutting someone off can feel like cutting off part of you.\n\nIs there someone you still love as they used to be?\n\nSpoilers for Jujutsu Kaisen season 2 and Jujutsu Kaisen 0.\n\nCharacters belong to their creators.",
+   "sources": "Aron, Aron, Tudor & Nelson 1991, Journal of Personality and Social Psychology 60(2) 241-253 (doi 10.1037/0022-3514.60.2.241)",
+   "hashtags": "#jujutsukaisen #gojo #geto #friendship #psychology"
+  },
+  {
+   "code": "ig-exp-12",
+   "title": "How do you become what you hated?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-12.mp4",
+   "not_before": "2026-12-30",
+   "caption": "Nobody becomes the villain in one step. Anakin had five reasons, and every one of them sounded good to him.\n\nAlbert Bandura called it moral disengagement: a noble purpose, someone else to blame, victims who stop feeling like people. It's a theory built from many studies, not a single experiment.\n\nWhich of the five reasons would have worked on you?\n\nSpoilers for the Star Wars prequels.\n\nCharacters belong to their creators.",
+   "sources": "Bandura 1999, Personality and Social Psychology Review 3(3) 193-209 (doi 10.1207/s15327957pspr0303_3)",
+   "hashtags": "#starwars #anakinskywalker #darthvader #psychology #morality"
+  },
+  {
+   "code": "ig-exp-13",
+   "title": "Why doesn't revenge feel like you thought it would?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-13.mp4",
+   "not_before": "2026-12-31",
+   "caption": "Ellie crossed half a country for one moment on a beach. Then she let go.\n\nIn a lab money game, people who got to punish a cheater expected to feel better. They felt worse, and kept thinking about the cheater. A few dollars in a lab, not a life, but it matches what the story shows.\n\nHas getting even ever felt like you expected?\n\nSpoilers for The Last of Us Part II.\n\nCharacters belong to their creators.",
+   "sources": "Carlsmith, Wilson & Gilbert 2008, Journal of Personality and Social Psychology 95(6) 1316-1324 (doi 10.1037/a0012165)",
+   "hashtags": "#thelastofus #tlou2 #ellie #revenge #psychology"
+  },
+  {
+   "code": "ig-exp-14",
+   "title": "Why does a fictional character feel like a real friend?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-14.mp4",
+   "not_before": "2027-01-01",
+   "caption": "K knew Joi was a product. He chose to love her anyway.\n\nIn one set of studies, thinking about a favourite TV show helped protect people's self-esteem and mood after a threat to a close relationship. The researchers called it social surrogacy, and warned it might soothe the need for connection without really meeting it.\n\nWhich character got you through something?\n\nSpoilers for Blade Runner 2049.\n\nCharacters belong to their creators.",
+   "sources": "Derrick, Gabriel & Hugenberg 2009, Journal of Experimental Social Psychology 45(2) 352-362 (doi 10.1016/j.jesp.2008.12.003)",
+   "hashtags": "#bladerunner2049 #joi #officerk #loneliness #psychology"
+  },
+  {
+   "code": "ig-exp-15",
+   "title": "When does being positive become a hiding place?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-15.mp4",
+   "not_before": "2027-01-02",
+   "caption": "Ted Lasso forgave everyone, fast. He was much slower with himself.\n\nPeople who tend to accept their bad feelings instead of judging them reported better psychological health and less intense bad feelings during everyday stress. A link, not proof.\n\nKindness and a wall can both be real at once. Which one do people see in you?\n\nIf you're struggling, talk to someone. In South Africa, the SADAG helpline is 0800 567 567.\n\nSpoilers for Ted Lasso seasons 1 and 2.\n\nCharacters belong to their creators.",
+   "sources": "Ford, Lam, John & Mauss 2018, Journal of Personality and Social Psychology 115(6) 1075-1092 (doi 10.1037/pspp0000157)",
+   "hashtags": "#tedlasso #mentalhealth #panicattacks #therapy #psychology"
+  },
+  {
+   "code": "ig-exp-16",
+   "title": "Why do you miss a time that never existed?",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-16.mp4",
+   "not_before": "2027-01-03",
+   "caption": "Gatsby built a mansion across the water from one green light. When he finally got close, it was just a light on a dock.\n\nNo study this time, just the book. The way I read it, he wasn't chasing Daisy. He was chasing the man he thought he'd be with her.\n\nWhat's your green light?\n\nSpoilers for The Great Gatsby.\n\nCharacters belong to their creators.",
+   "sources": "F. Scott Fitzgerald, The Great Gatsby (1925)",
+   "hashtags": "#thegreatgatsby #gatsby #fscottfitzgerald #nostalgia #books"
+  },
+  {
+   "code": "ig-exp-17",
+   "title": "How to ruin everything you've ever wanted",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-17.mp4",
+   "not_before": "2027-01-04",
+   "caption": "BoJack got the role he'd wanted his whole life. Then he followed every one of these five steps.\n\nPsychologists call one version of this self-handicapping: setting yourself up with an excuse before you can fail. A limited 1978 finding, and it's not the same as self-destruction. BoJack's choices hurt real people in his story, and the show never lets him off.\n\nWhich step do you catch yourself on?\n\nIf any of this feels close to home, talk to someone. In South Africa, the SADAG helpline is 0800 567 567.\n\nSpoilers for BoJack Horseman season 3.\n\nCharacters belong to their creators.",
+   "sources": "Berglas & Jones 1978, Journal of Personality and Social Psychology 36(4) 405-417 (doi 10.1037/0022-3514.36.4.405)",
+   "hashtags": "#bojackhorseman #bojack #selfsabotage #mentalhealth #psychology"
+  }
+ ]
 }

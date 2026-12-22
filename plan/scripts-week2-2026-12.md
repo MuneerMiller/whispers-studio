@@ -79,7 +79,7 @@ Sources: Ted Lasso S1-2 (2020-21). Ford, Lam, John & Mauss 2018, JPSP 115(6), do
 - `t3` And it works. The kindness is real, and it changes the people around him.
 - `t3b` The club's owner, Rebecca, hired him hoping he'd fail, to hurt her ex-husband. When she finally confesses, Ted forgives her on the spot.
 - `t4` But his marriage is ending, and he barely talks about it. He just smiles harder.
-- `t4b` The divorce papers arrive. That night, at a karaoke bar, he has his first panic attack and stumbles out into the street. When Rebecca finds him, he says he's fine to go back alone.
+- `t4b` He's carrying divorce papers he hasn't signed. One night, at a karaoke bar, he has the first panic attack we see and stumbles out into the street. When Rebecca finds him, he tells her he can get back alone.
 - `t5` In season two, it happens again, in the middle of a big match. This time, he walks off the pitch.
 - `t6` The club has a therapist, Doctor Sharon. Ted dodges her, and jokes that therapy isn't for him.
 - `r1` Outside the story, researchers looked at people who tend to accept their bad feelings instead of judging them.
