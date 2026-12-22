@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:41:14.459Z",
+  "updated": "2026-12-22T05:41:21.707Z",
   "posts": [
     {
       "code": "ig-exp-03",
@@ -29,18 +29,18 @@
       "media_id": "18118382360155163",
       "posted_at": "2026-12-19T16:42:26+0000",
       "permalink": "https://www.instagram.com/reel/DhIyBG6zNqO/",
-      "views": 1036,
-      "reach": 927,
+      "views": 1045,
+      "reach": 930,
       "shares": 1,
       "saves": 5,
       "reposts": null,
-      "avg_watch_s": 18.9,
-      "skip_rate": 37.4,
+      "avg_watch_s": 19,
+      "skip_rate": 37.5,
       "likes": 26,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 9.09,
+      "vs_median": 9.17,
       "outlier": true
     },
     {
@@ -50,18 +50,18 @@
       "media_id": "17974054992199411",
       "posted_at": "2026-12-18T16:42:13+0000",
       "permalink": "https://www.instagram.com/reel/DhGNOXKsjMm/",
-      "views": 104,
+      "views": 105,
       "reach": 96,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 8.9,
-      "skip_rate": 49,
+      "avg_watch_s": 9.1,
+      "skip_rate": 48.5,
       "likes": 1,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.91,
+      "vs_median": 0.92,
       "outlier": false
     }
   ]
