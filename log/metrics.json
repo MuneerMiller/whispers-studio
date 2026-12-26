@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-25T05:40:51.315Z",
+  "updated": "2026-12-26T05:40:57.464Z",
   "posts": [
+    {
+      "code": "ig-exp-07",
+      "account": "stories",
+      "format": "Explainer film",
+      "media_id": "18137346625696448",
+      "posted_at": "2026-12-25T16:42:23+0000",
+      "permalink": "https://www.instagram.com/reel/DhYOyCqO6-5/",
+      "views": 19,
+      "reach": 15,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 12.2,
+      "skip_rate": 56.3,
+      "likes": 0,
+      "comments": 0,
+      "follows": null,
+      "profile_visits": null,
+      "vs_median": 0.26,
+      "outlier": false
+    },
     {
       "code": "ig-exp-06",
       "account": "stories",
@@ -8,18 +29,18 @@
       "media_id": "18002076435058905",
       "posted_at": "2026-12-24T16:42:34+0000",
       "permalink": "https://www.instagram.com/reel/DhVqAt7IlbD/",
-      "views": 4,
-      "reach": 4,
+      "views": 6,
+      "reach": 6,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 6.4,
-      "skip_rate": 75,
+      "avg_watch_s": 4.9,
+      "skip_rate": 83.3,
       "likes": 0,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.04,
+      "vs_median": 0.08,
       "outlier": false
     },
     {
@@ -40,7 +61,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.7,
+      "vs_median": 1,
       "outlier": false
     },
     {
@@ -61,7 +82,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.13,
+      "vs_median": 0.19,
       "outlier": false
     },
     {
@@ -82,7 +103,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.1,
+      "vs_median": 1.57,
       "outlier": false
     },
     {
@@ -103,7 +124,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 10,
+      "vs_median": 14.19,
       "outlier": true
     },
     {
@@ -124,7 +145,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1,
+      "vs_median": 1.42,
       "outlier": false
     }
   ]
