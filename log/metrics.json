@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-27T05:41:01.288Z",
+  "updated": "2026-12-28T05:41:07.422Z",
   "posts": [
+    {
+      "code": "ig-exp-09",
+      "account": "stories",
+      "format": "Explainer film",
+      "media_id": "18219778366364267",
+      "posted_at": "2026-12-27T16:43:03+0000",
+      "permalink": "https://www.instagram.com/reel/DhdYb7zCwy9/",
+      "views": 3,
+      "reach": 3,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 5.8,
+      "skip_rate": 33.3,
+      "likes": 0,
+      "comments": 0,
+      "follows": null,
+      "profile_visits": null,
+      "vs_median": 0.14,
+      "outlier": false
+    },
     {
       "code": "ig-exp-08",
       "account": "stories",
@@ -8,18 +29,18 @@
       "media_id": "18127460201058911",
       "posted_at": "2026-12-26T16:43:04+0000",
       "permalink": "https://www.instagram.com/reel/Dhazn43JaIU/",
-      "views": 3,
-      "reach": 3,
+      "views": 4,
+      "reach": 4,
       "shares": 0,
       "saves": 0,
       "reposts": null,
-      "avg_watch_s": 19.6,
-      "skip_rate": 33.3,
+      "avg_watch_s": 14.9,
+      "skip_rate": 50,
       "likes": 0,
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.04,
+      "vs_median": 0.19,
       "outlier": false
     },
     {
@@ -40,7 +61,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.28,
+      "vs_median": 1,
       "outlier": false
     },
     {
@@ -61,7 +82,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.08,
+      "vs_median": 0.29,
       "outlier": false
     },
     {
@@ -82,8 +103,8 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1,
-      "outlier": false
+      "vs_median": 3.52,
+      "outlier": true
     },
     {
       "code": "ig-exp-04",
@@ -103,7 +124,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 0.19,
+      "vs_median": 0.67,
       "outlier": false
     },
     {
@@ -124,8 +145,8 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.57,
-      "outlier": false
+      "vs_median": 5.52,
+      "outlier": true
     },
     {
       "code": "ig-exp-02",
@@ -145,7 +166,7 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 14.19,
+      "vs_median": 50,
       "outlier": true
     },
     {
@@ -166,8 +187,8 @@
       "comments": 0,
       "follows": null,
       "profile_visits": null,
-      "vs_median": 1.42,
-      "outlier": false
+      "vs_median": 5,
+      "outlier": true
     }
   ]
 }
