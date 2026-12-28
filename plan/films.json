@@ -148,6 +148,96 @@
    }
   },
   {
+   "code": "ig-exp-13b",
+   "title": "Getting even",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-13b.mp4",
+   "not_before": "2026-12-31",
+   "caption": "Revenge doesn't close the door. It keeps you standing in it.\n\nIn a study by Carlsmith, Wilson and Gilbert, people who punished someone who'd cheated their group expected to feel better. They kept thinking about that person, and felt worse than people who never got the chance. One lab study, small stakes.\n\nWhat would actually let you stop thinking about them?",
+   "sources": "Carlsmith, Wilson & Gilbert 2008, Journal of Personality and Social Psychology 95(6) 1316-1324 (doi 10.1037/a0012881)",
+   "hashtags": "#psychology #revenge #lettinggo #overthinking #healing",
+   "experiment": {
+    "arm": "A",
+    "slot": "A2",
+    "replaces": "ig-exp-13",
+    "runtime_s": 37.9,
+    "hook": "You've already written the comeback."
+   }
+  },
+  {
+   "code": "ig-exp-15b",
+   "title": "Always fine",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-15b.mp4",
+   "not_before": "2027-01-01",
+   "caption": "The funny one is usually the last one anyone checks on.\n\nTed Lasso hid a panic attack at karaoke, then walked out of a match blaming his stomach, and finally booked the appointment he'd avoided all season. Gross and John found that people who habitually hide their feelings report less closeness and lower well-being. A correlation, not proof.\n\nWho would notice if you stopped being fine?\n\nSpoilers for Ted Lasso seasons 1 and 2.\n\nCharacters belong to their creators.",
+   "sources": "Gross & John 2003, Journal of Personality and Social Psychology 85(2) 348-362 (doi 10.1037/0022-3514.85.2.348)",
+   "hashtags": "#tedlasso #mentalhealth #psychology #anxiety #imfine",
+   "experiment": {
+    "arm": "B",
+    "slot": "B2",
+    "replaces": "ig-exp-15",
+    "runtime_s": 54.7,
+    "hook": "You make everyone laugh. Nobody asks how you are."
+   }
+  },
+  {
+   "code": "ig-exp-14b",
+   "title": "The show that feels like company",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-14b.mp4",
+   "not_before": "2027-01-02",
+   "caption": "Some nights the characters feel more like company than anyone in your phone.\n\nDerrick, Gabriel and Hugenberg called it social surrogacy: thinking about a favourite show made people feel less lonely. A real comfort, nothing to be embarrassed about. But the show can't notice when you go quiet.\n\nWhat's the show you always go back to?",
+   "sources": "Derrick, Gabriel & Hugenberg 2009, Journal of Experimental Social Psychology 45(2) 352-362 (doi 10.1016/j.jesp.2008.12.003)",
+   "hashtags": "#psychology #comfortshow #loneliness #rewatch #tv",
+   "experiment": {
+    "arm": "A",
+    "slot": "A3",
+    "replaces": "ig-exp-14",
+    "runtime_s": 33.0,
+    "hook": "You've rewatched that show five times."
+   }
+  },
+  {
+   "code": "ig-exp-16b",
+   "title": "Feel like that again",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-16b.mp4",
+   "not_before": "2027-01-03",
+   "caption": "That ache when an old song comes on.\n\nWildschut and colleagues found that people often turn nostalgic when they feel lonely, and that nostalgia leaves them feeling more connected, not less. The ache might be proof you can still feel that close to people.\n\nWho's one person from back then you could actually message?",
+   "sources": "Wildschut, Sedikides, Arndt & Routledge 2006, Journal of Personality and Social Psychology 91(5) 975-993 (doi 10.1037/0022-3514.91.5.975)",
+   "hashtags": "#nostalgia #psychology #friendship #memories #lonely",
+   "experiment": {
+    "arm": "A",
+    "slot": "A4",
+    "replaces": "ig-exp-16",
+    "runtime_s": 31.6,
+    "hook": "You don't want to go back. You just want to feel like that again."
+   }
+  },
+  {
+   "code": "ig-exp-17b",
+   "title": "So it wasn't really you",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-17b.mp4",
+   "not_before": "2027-01-04",
+   "caption": "Up late before the big day, on purpose.\n\nIn a small 1978 study, Berglas and Jones found that people unsure they could succeed again chose a drug they were told would hurt their performance. Self-handicapping protects your pride, and costs you the result.\n\nWhat would you try this week if failing didn't say anything about you?",
+   "sources": "Berglas & Jones 1978, Journal of Personality and Social Psychology 36(4) 405-417 (doi 10.1037/0022-3514.36.4.405)",
+   "hashtags": "#psychology #selfsabotage #procrastination #fearoffailure #growth",
+   "experiment": {
+    "arm": "A",
+    "slot": "A5",
+    "replaces": "ig-exp-17",
+    "runtime_s": 34.3,
+    "hook": "You didn't study. So if you fail, it wasn't really you."
+   }
+  },
+  {
    "code": "ig-exp-11",
    "title": "Can you love who someone was?",
    "account": "stories",
