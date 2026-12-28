@@ -112,6 +112,24 @@
    "hashtags": "#lordoftherings #frodo #samwisegamgee #secrets #psychology"
   },
   {
+   "code": "ig-exp-12b",
+   "title": "The reason you just used",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-12b.mp4",
+   "not_before": "2026-12-29",
+   "caption": "Every excuse sounds fair from the inside.\n\nThe psychologist Albert Bandura called it moral disengagement: a good reason, a softer word, someone else to blame, a harm that sounds smaller. It's a theory built from many studies, not one experiment.\n\nWhich one did you use this week?",
+   "sources": "Bandura 1999, Personality and Social Psychology Review 3(3) 193-209 (doi 10.1207/s15327957pspr0303_3)",
+   "hashtags": "#psychology #excuses #selfawareness #morality #honesty",
+   "experiment": {
+    "arm": "A",
+    "slot": "A1",
+    "replaces": "ig-exp-12",
+    "runtime_s": 43.8,
+    "hook": "You'd never accept from a friend the reason you just gave yourself."
+   }
+  },
+  {
    "code": "ig-exp-11",
    "title": "Can you love who someone was?",
    "account": "stories",
