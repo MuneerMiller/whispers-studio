@@ -112,39 +112,39 @@
    "hashtags": "#lordoftherings #frodo #samwisegamgee #secrets #psychology"
   },
   {
-   "code": "ig-exp-11b",
-   "title": "You still open the chat",
-   "account": "stories",
-   "format": "Explainer film",
-   "file": "ig-exp-11b.mp4",
-   "not_before": "2026-12-29",
-   "caption": "You don't miss them. You miss who you were next to them.\n\nGojo and Geto were the strongest pair in Jujutsu Kaisen, until one walked away and the other let him. Psychologist Arthur Aron found that the people we're close to become part of how we see ourselves. In one study, married people were slower to answer about themselves wherever they differed from their partner.\n\nWho did you get to be, around them?\n\nSpoilers for Jujutsu Kaisen season 2 and Jujutsu Kaisen 0.\n\nCharacters belong to their creators.",
-   "sources": "Aron, Aron, Tudor & Nelson 1991, Journal of Personality and Social Psychology 60(2) 241-253 (doi 10.1037/0022-3514.60.2.241)",
-   "hashtags": "#jujutsukaisen #gojo #geto #friendship #psychology",
-   "experiment": {
-    "arm": "B",
-    "slot": "B1",
-    "replaces": "ig-exp-11",
-    "runtime_s": 51.5,
-    "hook": "You still open the chat. You don't type anything."
-   }
-  },
-  {
    "code": "ig-exp-12b",
-   "title": "The reason you just used",
+   "title": "You said you wouldn't tell",
    "account": "stories",
    "format": "Explainer film",
    "file": "ig-exp-12b.mp4",
-   "not_before": "2026-12-30",
-   "caption": "Every excuse sounds fair from the inside.\n\nThe psychologist Albert Bandura called it moral disengagement: a good reason, a softer word, someone else to blame, a harm that sounds smaller. It's a theory built from many studies, not one experiment.\n\nWhich one did you use this week?",
+   "not_before": "2026-12-29",
+   "caption": "An excuse can feel reasonable until you're on the receiving end.\n\nThe psychologist Albert Bandura described moral disengagement: reframing the harm, spreading the responsibility, making the damage sound small. Our standards stay the same; we make our own choice feel like the exception. A theory from many studies, used here as an illustration, not a diagnosis.\n\nWould it sound like a good reason if it happened to you?",
    "sources": "Bandura 1999, Personality and Social Psychology Review 3(3) 193-209 (doi 10.1207/s15327957pspr0303_3)",
    "hashtags": "#psychology #excuses #selfawareness #morality #honesty",
    "experiment": {
     "arm": "A",
     "slot": "A1",
     "replaces": "ig-exp-12",
-    "runtime_s": 43.8,
-    "hook": "You'd never accept from a friend the reason you just gave yourself."
+    "runtime_s": 42.2,
+    "hook": "You said you wouldn't tell anyone."
+   }
+  },
+  {
+   "code": "ig-exp-11b",
+   "title": "You still open the chat",
+   "account": "stories",
+   "format": "Explainer film",
+   "file": "ig-exp-11b.mp4",
+   "not_before": "2026-12-30",
+   "caption": "You don't miss them. You miss who you were next to them.\n\nGojo and Geto were the strongest students in Jujutsu Kaisen, and close friends. After a mission went wrong, they drifted, until Gojo let Geto walk away on a Shinjuku street. In a small study of married students, Arthur Aron found people took longer to judge traits they didn't share with their spouse: our sense of self can overlap with someone else's.\n\nWho did you get to be, around them?\n\nSpoilers for Jujutsu Kaisen season 2 and Jujutsu Kaisen 0.\n\nCharacters belong to their creators.",
+   "sources": "Aron, Aron, Tudor & Nelson 1991, Journal of Personality and Social Psychology 60(2) 241-253 (doi 10.1037/0022-3514.60.2.241)",
+   "hashtags": "#jujutsukaisen #gojo #geto #friendship #psychology",
+   "experiment": {
+    "arm": "B",
+    "slot": "B1",
+    "replaces": "ig-exp-11",
+    "runtime_s": 55.1,
+    "hook": "You still open the chat. You don't type anything."
    }
   },
   {
