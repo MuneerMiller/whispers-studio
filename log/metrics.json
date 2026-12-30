@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-29T05:40:56.848Z",
+  "updated": "2026-12-30T05:41:02.321Z",
   "posts": [
+    {
+      "code": "ig-exp-12b",
+      "account": "stories",
+      "format": "Explainer film",
+      "media_id": "18078612911489362",
+      "posted_at": "2026-12-29T16:42:37+0000",
+      "permalink": "https://www.instagram.com/reel/DhiiBjivSen/",
+      "views": 114,
+      "reach": 106,
+      "shares": 0,
+      "saves": 0,
+      "reposts": null,
+      "avg_watch_s": 9.9,
+      "skip_rate": 43,
+      "likes": 1,
+      "comments": 0,
+      "follows": null,
+      "profile_visits": null,
+      "vs_median": 5.43,
+      "outlier": true
+    },
     {
       "code": "ig-exp-10",
       "account": "stories",
@@ -179,7 +200,7 @@
       "views": 1050,
       "reach": 935,
       "shares": 1,
-      "saves": 5,
+      "saves": 4,
       "reposts": null,
       "avg_watch_s": 19,
       "skip_rate": 37.4,
